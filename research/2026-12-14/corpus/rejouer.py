@@ -13,8 +13,27 @@ for line in (here/'EMPREINTES.txt').read_text(encoding='utf8').splitlines():
 def run(script,*args):
     print(script,flush=True)
     subprocess.run([sys.executable,'-B',here/(script+'.py'),out,*args],env=env,check=True)
-run('origine',repo)
-for s in ('initial','bornes','validation','prediction','secantes','alternatives','placebo','ordinal','decimal_check','chiffres','verification'):run(s)
+from concurrent.futures import ThreadPoolExecutor
+def ordinal():
+    run('ordinal')
+    run('decimal_check')
+def main_tables():
+    run('validation')
+def more_tables():
+    run('prediction')
+    run('alternatives')
+    run('secantes')
+    run('placebo')
+    run('chiffres')
+def previous():
+    run('origine',repo)
+    run('initial')
+    run('bornes')
+    run('explorateur')
+with ThreadPoolExecutor(max_workers=3) as pool:
+    jobs=[pool.submit(k) for k in (main_tables,more_tables,ordinal,previous)]
+    for job in jobs:job.result()
+run('verification')
 run('figures',out)
 def same(a,b):
     if a==b:return True

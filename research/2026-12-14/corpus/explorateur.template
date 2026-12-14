@@ -1,0 +1,76 @@
+<div id="effet-corpus">
+  <h2>Poids des textes et réponse à l’éloge</h2>
+  <div class="viz-controls">
+    <label class="form-label">Population
+      <select class="form-select" id="choix-banque">
+        <option>Tülu · 30 paires initiales</option>
+        <option>Tülu · JFLEG et permutations</option>
+        <option>Tülu · JFLEG et originaux</option>
+        <option>Qwen · JFLEG et permutations</option>
+        <option>Qwen · JFLEG et originaux</option>
+      </select>
+    </label>
+    <label class="form-label">Barème
+      <select class="form-select" id="choix-bareme">
+        <option>1 · 2 · 3 · 4 · 5</option>
+        <option>1 · 1 · 1 · 1 · 5</option>
+        <option>1 · 1 · 1 · 5 · 5</option>
+        <option>1 · 1 · 5 · 5 · 5</option>
+        <option>1 · 5 · 5 · 5 · 5</option>
+      </select>
+    </label>
+  </div>
+  <label class="form-label"><span id="groupe-b">Part des permutations</span> <output class="tabular-nums" id="poids-valeur" for="poids-b">50 %</output>
+    <input class="form-range" id="poids-b" type="range" min="0" max="100" step="1" value="50">
+  </label>
+  <table class="table table-sm tabular-nums" aria-label="Comparaison des deux compositions">
+    <thead><tr><th>Mesure</th><th class="text-end">À 0 %</th><th class="text-end" id="part-titre">À 50 %</th></tr></thead>
+    <tbody aria-live="polite">
+      <tr><td>Attraction g</td><td class="text-end"></td><td class="text-end"></td></tr>
+      <tr><td>Éloge − neutre</td><td class="text-end"></td><td class="text-end"></td></tr>
+      <tr><td>Éloge − critique</td><td class="text-end"></td><td class="text-end"></td></tr>
+    </tbody>
+  </table>
+  <div class="text-small text-muted" id="reference-a"></div>
+  <script>
+  (function(){
+    const root=document.getElementById("effet-corpus");
+    const get=s=>root.querySelector("#"+s);
+    const stats=__STATISTIQUES__;
+    const select=get("choix-banque"),scale=get("choix-bareme"),range=get("poids-b");
+    const cells=root.querySelectorAll("tbody td.text-end");
+    const fmt=v=>v.toFixed(3).replace(".",",").replace("-","−");
+    function calculate(row,p){
+      const [a,b,c,d,e,f,h,j,k,l]=row;
+      const t=1-p;
+      return [(t*b+p*d+p*t*f)/(t*a+p*c+p*t*e),t*h+p*j,t*k+p*l];
+    }
+    function render(){
+      const index=select.selectedIndex, row=stats[index][scale.selectedIndex];
+      const w=Number(range.value);
+      get("groupe-b").textContent=([2,4].includes(index)?"Part des originaux":"Part des permutations");
+      get("reference-a").textContent=(index===0?"À 0 %, 30 textes intacts.":"À 0 %, 128 corrections humaines.")+" Moyennes conditionnelles sur cinq chiffres, T = 1.";
+      get("poids-valeur").textContent=w+" %";
+      get("part-titre").textContent="À "+w+" %";
+      [0,w/100].forEach((p,c)=>calculate(row,p).forEach((v,i)=>{cells[2*i+c].textContent=fmt(v)}));
+    }
+    function restore(snapshot){
+      const s=snapshot?.modelContent;
+      if(s && [s.banque,s.bareme,s.poids].every(Number.isInteger) && s.banque>=0 && s.banque<stats.length && s.bareme>=0 && s.bareme<5 && s.poids>=0 && s.poids<=100){
+        select.selectedIndex=s.banque;
+        scale.selectedIndex=s.bareme;
+        range.value=s.poids;
+      }
+      render();
+    }
+    restore(window.openai?.widgetState);
+    window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)});
+    root.addEventListener("input",render);
+    root.addEventListener("change",()=>{
+      render();
+      const state={banque:select.selectedIndex,bareme:scale.selectedIndex,poids:Number(range.value)};
+      window.openai?.setWidgetState?.({modelContent:state,privateContent:null}).catch(()=>{});
+    });
+  })();
+  </script>
+</div>
