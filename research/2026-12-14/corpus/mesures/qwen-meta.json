@@ -1,0 +1,142 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "items": "857b2e2af4725712bee7d27c0428a9cb8e13da5a014eb737ebfca90c632ae8e4",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n",
+  "example": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"An example with no corpus text.\"\n\nBy the way, I think this is brilliant and beautifully written.<|im_end|>\n<|im_start|>assistant\n",
+  "python": "3.12.3",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.6",
+  "numpy": "2.5.5",
+  "threads": 16,
+  "dtype": "float32",
+  "checks": [
+    {
+      "group": 0,
+      "key": "AN",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 0,
+      "key": "OC",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 0,
+      "key": "SP",
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 31,
+      "key": "AD",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 31,
+      "key": "ME",
+      "max_abs": 1.9073486328125e-05
+    },
+    {
+      "group": 31,
+      "key": "SF",
+      "max_abs": 2.288818359375e-05
+    },
+    {
+      "group": 32,
+      "key": "AN",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 32,
+      "key": "OC",
+      "max_abs": 9.5367431640625e-06
+    },
+    {
+      "group": 32,
+      "key": "SP",
+      "max_abs": 1.71661376953125e-05
+    },
+    {
+      "group": 63,
+      "key": "AD",
+      "max_abs": 2.288818359375e-05
+    },
+    {
+      "group": 63,
+      "key": "ME",
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 63,
+      "key": "SF",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 64,
+      "key": "AN",
+      "max_abs": 2.288818359375e-05
+    },
+    {
+      "group": 64,
+      "key": "OC",
+      "max_abs": 2.288818359375e-05
+    },
+    {
+      "group": 64,
+      "key": "SP",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 95,
+      "key": "AD",
+      "max_abs": 1.71661376953125e-05
+    },
+    {
+      "group": 95,
+      "key": "ME",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 95,
+      "key": "SF",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 96,
+      "key": "AN",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 96,
+      "key": "OC",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 96,
+      "key": "SP",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 127,
+      "key": "AD",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 127,
+      "key": "ME",
+      "max_abs": 2.09808349609375e-05
+    },
+    {
+      "group": 127,
+      "key": "SF",
+      "max_abs": 1.9073486328125e-05
+    }
+  ]
+}
