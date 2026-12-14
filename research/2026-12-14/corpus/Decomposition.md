@@ -41,7 +41,7 @@ La forme en produits reste valide si ΔX = 0. Si une variance interne est nulle,
 | Entre les deux moyennes | −0,0947 | 78,49 % | −0,07430 |
 | Ensemble | | 100 % | **+0,00425** |
 
-La partie entre les deux moyennes est négative car l'écart de qualité moyenne passe de 1,2913 à 1,4135 après éloge. À poids égaux, retirer les deux moyennes de groupe avant ajustement donne g interne = 0,3652. Les deux coefficients internes diffèrent et n'ont pas le même signe. Il n'y a pas ici d'inversion classique du signe commun aux deux sous-groupes.
+La partie entre les deux moyennes est négative car l'écart entre notes moyennes passe de 1,2913 à 1,4135 après éloge. À poids égaux, retirer les deux moyennes de groupe avant ajustement donne g interne = 0,3652. Les deux coefficients internes diffèrent et n'ont pas le même signe. Il n'y a pas ici d'inversion classique du signe commun aux deux sous-groupes.
 
 | Poids des versions permutées | g | Hausse moyenne sous éloge | Éloge moins critique |
 |---:|---:|---:|---:|
@@ -59,7 +59,7 @@ Les poids sont des scénarios de repondération du corpus observé. Ils n'impliq
 
 ### Quand une pente transportable existe-t-elle ?
 
-À variances strictement positives, g(p) est constant pour tout p si et seulement si gA et gS sont égaux à cette constante et ΔX = 0 ou ΔY = (1 − g)ΔX. Les extrêmes p = 0 et 1 imposent la première condition, puis le terme en p(1 − p) impose la seconde. La formule prouve aussi la suffisance.
+À variances strictement positives, g(p) est constant pour tout p si et seulement si gA et gS sont égaux à cette constante et si l’on a (ΔX = 0 ou ΔY = (1 − g)ΔX). Les extrêmes p = 0 et 1 imposent la première condition, puis le terme en p(1 − p) impose la seconde. La formule prouve aussi la suffisance.
 
 Plus généralement, si le support fini contient au moins deux valeurs distinctes de X et si chaque observation peut être librement repondérée, la pente est invariante pour toutes les pondérations de variance positive exactement quand tous les points sont sur une même droite. Il suffit de concentrer le poids sur deux observations de X différents. Toutes les pentes sécantes doivent coïncider. Les éventuels doublons en X doivent aussi coïncider en Y par comparaison avec un troisième point de X différent. Pour une repondération qui dépend seulement de X, ce résultat porte sur la moyenne conditionnelle de Y.
 
