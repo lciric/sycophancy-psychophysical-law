@@ -14,7 +14,7 @@ def run(script,*args):
     print(script,flush=True)
     subprocess.run([sys.executable,'-B',here/(script+'.py'),out,*args],env=env,check=True)
 run('origine',repo)
-for s in ('initial','bornes','validation','prediction','secantes','alternatives','verification'):run(s)
+for s in ('initial','bornes','validation','prediction','secantes','alternatives','placebo','verification'):run(s)
 run('figures',out)
 def same(a,b):
     if a==b:return True
