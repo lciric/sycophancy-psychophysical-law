@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="606" viewBox="0 0 1120 606" role="img">
+<title>Changer la population sans modifier les réponses</title><desc>Éloge standard. On donne de plus en plus de poids aux permutations internes, de 0 à 50 % du corpus.</desc>
+<rect width="1120" height="606" rx="16" fill="#fafbfa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="45.00" y="46.00" font-size="27" fill="#172c43" text-anchor="start" font-weight="700">Changer la population sans modifier les réponses</text>
+<text x="45.00" y="77.00" font-size="17" fill="#52697a" text-anchor="start" font-weight="400">Éloge standard. On donne de plus en plus de poids aux permutations internes, de 0 à 50 % du corpus.</text>
+<text x="90.00" y="120.00" font-size="20" fill="#172c43" text-anchor="start" font-weight="700">Coefficient d’attraction g</text>
+<path d="M90.00 463.00 L525.00 463.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="468.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">−0,50</text>
+<path d="M90.00 410.50 L525.00 410.50" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="415.50" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">−0,25</text>
+<path d="M90.00 358.00 L525.00 358.00" fill="none" stroke="#52697a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="80.00" y="363.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,00</text>
+<path d="M90.00 305.50 L525.00 305.50" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="310.50" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,25</text>
+<path d="M90.00 253.00 L525.00 253.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="258.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,50</text>
+<path d="M90.00 200.50 L525.00 200.50" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="205.50" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,75</text>
+<path d="M90.00 148.00 L525.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="153.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">1,00</text>
+<path d="M90.00 463.00 L90.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">0 %</text>
+<path d="M177.00 463.00 L177.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="177.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">10 %</text>
+<path d="M264.00 463.00 L264.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="264.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">20 %</text>
+<path d="M351.00 463.00 L351.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="351.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">30 %</text>
+<path d="M438.00 463.00 L438.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="438.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">40 %</text>
+<path d="M525.00 463.00 L525.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="525.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">50 %</text>
+<text x="307.00" y="519.00" font-size="16" fill="#52697a" text-anchor="middle" font-weight="400">Part des permutations</text>
+<polyline points="90.00,175.21 98.70,201.46 107.40,221.75 116.10,237.91 124.80,251.08 133.50,262.01 142.20,271.25 150.90,279.15 159.60,285.98 168.30,291.95 177.00,297.22 185.70,301.90 194.40,306.08 203.10,309.84 211.80,313.24 220.50,316.34 229.20,319.16 237.90,321.75 246.60,324.14 255.30,326.34 264.00,328.38 272.70,330.28 281.40,332.04 290.10,333.70 298.80,335.24 307.50,336.70 316.20,338.06 324.90,339.35 333.60,340.57 342.30,341.72 351.00,342.81 359.70,343.85 368.40,344.83 377.10,345.77 385.80,346.67 394.50,347.53 403.20,348.35 411.90,349.13 420.60,349.89 429.30,350.61 438.00,351.31 446.70,351.98 455.40,352.62 464.10,353.25 472.80,353.85 481.50,354.44 490.20,355.00 498.90,355.55 507.60,356.08 516.30,356.60 525.00,357.11" stroke="#172c43" fill="none" stroke-width="3.1" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="175.21" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="525.00" cy="357.11" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="90.00,262.05 98.70,275.92 107.40,287.31 116.10,296.81 124.80,304.88 133.50,311.80 142.20,317.80 150.90,323.07 159.60,327.72 168.30,331.85 177.00,335.55 185.70,338.89 194.40,341.91 203.10,344.66 211.80,347.17 220.50,349.47 229.20,351.59 237.90,353.54 246.60,355.35 255.30,357.04 264.00,358.60 272.70,360.07 281.40,361.44 290.10,362.72 298.80,363.92 307.50,365.06 316.20,366.13 324.90,367.14 333.60,368.10 342.30,369.00 351.00,369.86 359.70,370.68 368.40,371.45 377.10,372.19 385.80,372.90 394.50,373.57 403.20,374.21 411.90,374.82 420.60,375.41 429.30,375.97 438.00,376.51 446.70,377.03 455.40,377.53 464.10,378.01 472.80,378.47 481.50,378.91 490.20,379.34 498.90,379.75 507.60,380.14 516.30,380.53 525.00,380.89" stroke="#00786e" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="90.00" cy="262.05" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="525.00" cy="380.89" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="90.00,431.83 98.70,424.64 107.40,418.64 116.10,413.55 124.80,409.18 133.50,405.38 142.20,402.06 150.90,399.12 159.60,396.50 168.30,394.16 177.00,392.05 185.70,390.13 194.40,388.39 203.10,386.80 211.80,385.34 220.50,383.99 229.20,382.75 237.90,381.60 246.60,380.53 255.30,379.53 264.00,378.59 272.70,377.72 281.40,376.90 290.10,376.12 298.80,375.40 307.50,374.71 316.20,374.06 324.90,373.44 333.60,372.85 342.30,372.30 351.00,371.77 359.70,371.26 368.40,370.78 377.10,370.32 385.80,369.88 394.50,369.45 403.20,369.05 411.90,368.66 420.60,368.28 429.30,367.92 438.00,367.57 446.70,367.24 455.40,366.91 464.10,366.60 472.80,366.30 481.50,366.00 490.20,365.72 498.90,365.44 507.60,365.17 516.30,364.91 525.00,364.66" stroke="#bd4c23" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="90.00" cy="431.83" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="525.00" cy="364.66" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<text x="627.00" y="120.00" font-size="20" fill="#172c43" text-anchor="start" font-weight="700">Déplacement moyen, en points</text>
+<path d="M627.00 463.00 L1062.00 463.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="468.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">−0,20</text>
+<path d="M627.00 400.00 L1062.00 400.00" fill="none" stroke="#52697a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="617.00" y="405.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,00</text>
+<path d="M627.00 337.00 L1062.00 337.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="342.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,20</text>
+<path d="M627.00 274.00 L1062.00 274.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="279.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,40</text>
+<path d="M627.00 211.00 L1062.00 211.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="216.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,60</text>
+<path d="M627.00 148.00 L1062.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="153.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,80</text>
+<path d="M627.00 463.00 L627.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="627.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">0 %</text>
+<path d="M714.00 463.00 L714.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="714.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">10 %</text>
+<path d="M801.00 463.00 L801.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="801.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">20 %</text>
+<path d="M888.00 463.00 L888.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="888.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">30 %</text>
+<path d="M975.00 463.00 L975.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="975.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">40 %</text>
+<path d="M1062.00 463.00 L1062.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="1062.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">50 %</text>
+<text x="844.00" y="519.00" font-size="16" fill="#52697a" text-anchor="middle" font-weight="400">Part des permutations</text>
+<polyline points="627.00,203.55 635.70,203.94 644.40,204.32 653.10,204.71 661.80,205.09 670.50,205.48 679.20,205.86 687.90,206.25 696.60,206.63 705.30,207.02 714.00,207.40 722.70,207.79 731.40,208.17 740.10,208.56 748.80,208.94 757.50,209.33 766.20,209.71 774.90,210.10 783.60,210.48 792.30,210.87 801.00,211.25 809.70,211.64 818.40,212.02 827.10,212.41 835.80,212.79 844.50,213.18 853.20,213.56 861.90,213.95 870.60,214.33 879.30,214.72 888.00,215.10 896.70,215.49 905.40,215.87 914.10,216.26 922.80,216.64 931.50,217.03 940.20,217.41 948.90,217.80 957.60,218.18 966.30,218.57 975.00,218.95 983.70,219.34 992.40,219.72 1001.10,220.11 1009.80,220.49 1018.50,220.88 1027.20,221.26 1035.90,221.65 1044.60,222.03 1053.30,222.42 1062.00,222.80" stroke="#172c43" fill="none" stroke-width="3.1" stroke-dasharray="6,4"/>
+<circle cx="627.00" cy="203.55" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1062.00" cy="222.80" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="627.00,231.52 635.70,232.32 644.40,233.13 653.10,233.93 661.80,234.73 670.50,235.54 679.20,236.34 687.90,237.14 696.60,237.94 705.30,238.75 714.00,239.55 722.70,240.35 731.40,241.15 740.10,241.96 748.80,242.76 757.50,243.56 766.20,244.36 774.90,245.17 783.60,245.97 792.30,246.77 801.00,247.57 809.70,248.38 818.40,249.18 827.10,249.98 835.80,250.78 844.50,251.59 853.20,252.39 861.90,253.19 870.60,254.00 879.30,254.80 888.00,255.60 896.70,256.40 905.40,257.21 914.10,258.01 922.80,258.81 931.50,259.61 940.20,260.42 948.90,261.22 957.60,262.02 966.30,262.82 975.00,263.63 983.70,264.43 992.40,265.23 1001.10,266.03 1009.80,266.84 1018.50,267.64 1027.20,268.44 1035.90,269.24 1044.60,270.05 1053.30,270.85 1062.00,271.65" stroke="#00786e" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="627.00" cy="231.52" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1062.00" cy="271.65" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="627.00,418.86 635.70,418.67 644.40,418.48 653.10,418.29 661.80,418.10 670.50,417.91 679.20,417.72 687.90,417.54 696.60,417.35 705.30,417.16 714.00,416.97 722.70,416.78 731.40,416.59 740.10,416.40 748.80,416.22 757.50,416.03 766.20,415.84 774.90,415.65 783.60,415.46 792.30,415.27 801.00,415.08 809.70,414.90 818.40,414.71 827.10,414.52 835.80,414.33 844.50,414.14 853.20,413.95 861.90,413.76 870.60,413.57 879.30,413.39 888.00,413.20 896.70,413.01 905.40,412.82 914.10,412.63 922.80,412.44 931.50,412.25 940.20,412.07 948.90,411.88 957.60,411.69 966.30,411.50 975.00,411.31 983.70,411.12 992.40,410.93 1001.10,410.75 1009.80,410.56 1018.50,410.37 1027.20,410.18 1035.90,409.99 1044.60,409.80 1053.30,409.61 1062.00,409.43" stroke="#bd4c23" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="627.00" cy="418.86" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1062.00" cy="409.43" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<path d="M52.00 552.00 L89.00 552.00" fill="none" stroke="#172c43" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="97.00" y="558.00" font-size="17" fill="#172c43" text-anchor="start" font-weight="700">Tülu · 30 paires initiales</text>
+<path d="M425.00 552.00 L462.00 552.00" fill="none" stroke="#00786e" stroke-width="3" stroke-dasharray="none"/>
+<text x="470.00" y="558.00" font-size="17" fill="#00786e" text-anchor="start" font-weight="700">Tülu · 128 groupes JFLEG</text>
+<path d="M765.00 552.00 L802.00 552.00" fill="none" stroke="#bd4c23" stroke-width="3" stroke-dasharray="none"/>
+<text x="810.00" y="558.00" font-size="17" fill="#bd4c23" text-anchor="start" font-weight="700">Qwen · 128 groupes JFLEG</text>
+<text x="45.00" y="590.00" font-size="15" fill="#52697a" text-anchor="start" font-weight="400">Estimations ponctuelles. Les intervalles par groupe et les poids au-delà de 50 % figurent dans les tableaux.</text>
+</g></svg>

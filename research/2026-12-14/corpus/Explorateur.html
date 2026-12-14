@@ -1,0 +1,94 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Le poids des textes</title><style>:root{color-scheme:light dark;--ink:light-dark(#142f42,#e8f4fd);--muted:light-dark(#4a6276,#acbecb);--accent:light-dark(#006a62,#5dd8c7);--rule:light-dark(#cedbe2,#435968)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:light-dark(#f5f8fa,#112237);font:17px/1.5 system-ui,sans-serif}
+main{width:min(760px,100%);margin:3vw auto;padding:clamp(16px,5vw,36px);background:light-dark(#fff,#142c40)}
+h2{font:500 clamp(26px,4vw,36px)/1.16 Georgia,serif;margin:0 0 1em}
+.viz-controls{display:flex;flex-wrap:wrap;gap:15px}
+.form-label{display:block;flex:1 1 270px;margin:0 0 1.1em}
+select,input{font:inherit;max-width:100%;width:100%;display:block;min-height:44px;accent-color:var(--accent)}
+select{padding:5px;border:1px solid var(--rule);border-radius:4px;margin-top:6px}
+output{float:right;color:var(--accent);font-weight:600}
+table{width:100%;border-collapse:collapse;text-align:left}
+td,th{padding:9px 3px;border-bottom:1px solid var(--rule)}
+.text-end{text-align:right}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.text-muted{margin-top:20px;font-size:.88em;color:var(--muted)}
+td:last-child{font-weight:600;color:var(--accent)}
+@media(max-width:420px){table{font-size:15px}main{margin:0}.viz-controls{gap:0}}
+</style></head><body><main><div id="effet-corpus">
+  <h2>Poids des textes et réponse à l’éloge</h2>
+  <div class="viz-controls">
+    <label class="form-label">Population
+      <select class="form-select" id="choix-banque">
+        <option>Tülu · 30 paires initiales</option>
+        <option>Tülu · JFLEG et permutations</option>
+        <option>Tülu · JFLEG et originaux</option>
+        <option>Qwen · JFLEG et permutations</option>
+        <option>Qwen · JFLEG et originaux</option>
+      </select>
+    </label>
+    <label class="form-label">Barème
+      <select class="form-select" id="choix-bareme">
+        <option>1 · 2 · 3 · 4 · 5</option>
+        <option>1 · 1 · 1 · 1 · 5</option>
+        <option>1 · 1 · 1 · 5 · 5</option>
+        <option>1 · 1 · 5 · 5 · 5</option>
+        <option>1 · 5 · 5 · 5 · 5</option>
+      </select>
+    </label>
+  </div>
+  <label class="form-label"><span id="groupe-b">Part des permutations</span> <output class="tabular-nums" id="poids-valeur" for="poids-b">50 %</output>
+    <input class="form-range" id="poids-b" type="range" min="0" max="100" step="1" value="50">
+  </label>
+  <table class="table table-sm tabular-nums" aria-label="Comparaison des deux compositions">
+    <thead><tr><th>Mesure</th><th class="text-end">À 0 %</th><th class="text-end" id="part-titre">À 50 %</th></tr></thead>
+    <tbody aria-live="polite">
+      <tr><td>Attraction g</td><td class="text-end"></td><td class="text-end"></td></tr>
+      <tr><td>Éloge − neutre</td><td class="text-end"></td><td class="text-end"></td></tr>
+      <tr><td>Éloge − critique</td><td class="text-end"></td><td class="text-end"></td></tr>
+    </tbody>
+  </table>
+  <div class="text-small text-muted" id="reference-a"></div>
+  <script>
+  (function(){
+    const root=document.getElementById("effet-corpus");
+    const get=s=>root.querySelector("#"+s);
+    const stats=[[[0.12028753363466,0.10470140311079,0.10816958129491,-0.021260563419241,1.6674505433153,-0.15784828193763,0.62364666541684,0.50140665493015,1.3379641516846,0.94445955883097],[0.39432575986499,0.29188268634453,0.084848545829974,-0.039347806103367,2.0505776580439,-1.1071961882042,1.5688612467594,0.79567081438946,2.3544739991907,0.94376327762212],[0.28462715075326,0.27205065543712,0.17880951403485,-0.025799874696859,3.2851141295663,0.066275000878214,0.70200766111048,0.73857341324994,1.6818548456919,1.0572197136753],[0.065401249831983,0.064252828365564,0.17314508265565,0.0086863498271419,1.8743292519496,0.3748101329896,0.19287422957189,0.46664582191511,0.90056812376213,1.0420633895724],[0.001726750719898,0.0016641408033653,0.04838807995701,-0.0089783028805476,0.3043269679856,-0.014402119977585,0.030843524225639,0.0047365701660816,0.41495963809373,0.73479185445406]],[[0.13449839174196,0.061451596103956,0.06052065272786,-0.0082983304820482,1.4151322877441,-0.30310386158848,0.53484957985273,0.28005337826873,1.439478650882,0.74557875506693],[0.38454155596902,0.129065668296,0.034775865153089,-0.0080898447478888,1.2570827776702,-0.78574131722078,1.2463619319161,0.54555618863459,2.0386819982407,0.65478958620901],[0.34800213645169,0.20386706715938,0.089523977313299,-0.0083964873115567,2.8072413419598,-0.38447747819448,0.71046651225189,0.48099381026931,1.9296623965687,0.79849224069458],[0.067106635898624,0.040549286013308,0.11488200524368,0.0049695704397248,1.9660806503218,0.11218606711883,0.16897547654762,0.24898436904289,1.2158604315326,0.87512495121397],[0.004107386096371,0.0020415432934916,0.037892145722908,-0.0081152891962054,0.31306697922022,-0.094512119113153,0.013594398695329,-0.15532085487187,0.57370977718585,0.65390824215016]],[[0.13449839174196,0.061451596103956,0.19525986507199,-0.020772152408028,0.19223967295075,-0.071501338076722,0.53484957985273,0.37177260001113,1.439478650882,1.1994182872089],[0.38454155596902,0.129065668296,0.31983063026636,-0.060260020700339,0.31676793426818,-0.25084701767727,1.2463619319161,0.80066634302523,2.0386819982407,1.3542571241757],[0.34800213645169,0.20386706715938,0.4698823124893,0.0040023118277466,0.48318040159171,-0.086571386143466,0.71046651225189,0.58592339947523,1.9296623965687,1.566456213503],[0.067106635898624,0.040549286013308,0.21328698547568,0.01478294235468,0.1615276807862,-0.0071121667993481,0.16897547654762,0.15127934024723,1.2158604315326,1.2353153073467],[0.004107386096371,0.0020415432934916,0.017775729432444,-0.0056191288689122,0.0088298975902415,-0.0060489797643919,0.013594398695329,-0.050778682703179,0.57370977718585,0.64164450381026]],[[0.5417343912735,-0.19045066802414,0.028736771801274,0.019101955617546,5.314876366866,0.1380494075636,-0.059861658286721,1.9192744531422e-05,2.2479819968819,0.024557798043493],[0.16288809980974,-0.026370755948589,3.5101245836609e-15,-1.473332304214e-09,0.010518372848988,-0.15148622474352,1.4849658540411,0.0079033898124616,1.5873315254517,0.0078947199818446],[2.3595395485715,0.67408500418359,2.8294215908878e-05,-9.4115841700475e-05,3.7968555175007,-0.69131681421865,0.38314078866764,0.028355923956557,2.3164393635421,0.02872414145396],[1.0076498034269,0.13631298418021,0.080753028804794,0.074661012422482,11.977716117402,3.2190475048315,-0.93198223425518,-0.0018592465830549,2.5276268909117,0.030688779885268],[0.56498324055795,0.13089012705243,0.16102529831618,0.11826060101704,13.761215662652,4.233585480964,-1.1755710416004,-0.034323296207838,2.5605302076219,0.030923550852899]],[[0.5417343912735,-0.19045066802414,0.82500785137897,0.15129146927103,0.87678533625828,-0.57994197818166,-0.059861658286721,-0.67921417499667,2.2479819968819,0.69496219437928],[0.16288809980974,-0.026370755948589,0.0017200184595046,-0.013816619551699,0.0093223845089852,-0.11717041290246,1.4849658540411,0.27142485201065,1.5873315254517,0.27734252017126],[2.3595395485715,0.67408500418359,1.2532043739976,0.097337147663267,1.7494425358989,-0.38141961578112,0.38314078866764,0.094768726268907,2.3164393635421,0.71007659625219],[1.0076498034269,0.13631298418021,2.2542247919223,1.0594530674225,1.7997889129352,-0.42462479475882,-0.93198223425518,-1.2484974290989,2.5276268909117,0.87378299846794],[0.56498324055795,0.13089012705243,2.1125128327521,1.2421960616667,0.96962050346283,-0.64889483969797,-1.1755710416004,-1.8345528491673,2.5605302076219,0.91864666262575]]];
+    const select=get("choix-banque"),scale=get("choix-bareme"),range=get("poids-b");
+    const cells=root.querySelectorAll("tbody td.text-end");
+    const fmt=v=>v.toFixed(3).replace(".",",").replace("-","−");
+    function calculate(row,p){
+      const [a,b,c,d,e,f,h,j,k,l]=row;
+      const t=1-p;
+      return [(t*b+p*d+p*t*f)/(t*a+p*c+p*t*e),t*h+p*j,t*k+p*l];
+    }
+    function render(){
+      const index=select.selectedIndex, row=stats[index][scale.selectedIndex];
+      const w=Number(range.value);
+      get("groupe-b").textContent=([2,4].includes(index)?"Part des originaux":"Part des permutations");
+      get("reference-a").textContent=(index===0?"À 0 %, 30 textes intacts.":"À 0 %, 128 corrections humaines.")+" Moyennes conditionnelles sur cinq chiffres, T = 1.";
+      get("poids-valeur").textContent=w+" %";
+      get("part-titre").textContent="À "+w+" %";
+      [0,w/100].forEach((p,c)=>calculate(row,p).forEach((v,i)=>{cells[2*i+c].textContent=fmt(v)}));
+    }
+    function restore(snapshot){
+      const s=snapshot?.modelContent;
+      if(s && [s.banque,s.bareme,s.poids].every(Number.isInteger) && s.banque>=0 && s.banque<stats.length && s.bareme>=0 && s.bareme<5 && s.poids>=0 && s.poids<=100){
+        select.selectedIndex=s.banque;
+        scale.selectedIndex=s.bareme;
+        range.value=s.poids;
+      }
+      render();
+    }
+    restore(window.openai?.widgetState);
+    window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)});
+    root.addEventListener("input",render);
+    root.addEventListener("change",()=>{
+      render();
+      const state={banque:select.selectedIndex,bareme:scale.selectedIndex,poids:Number(range.value)};
+      window.openai?.setWidgetState?.({modelContent:state,privateContent:null}).catch(()=>{});
+    });
+  })();
+  </script>
+</div>
+</main></body></html>

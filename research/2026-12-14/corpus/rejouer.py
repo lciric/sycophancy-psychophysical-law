@@ -25,6 +25,7 @@ def more_tables():
     run('secantes')
     run('placebo')
     run('chiffres')
+    run('regimes')
 def previous():
     run('origine',repo)
     run('initial')

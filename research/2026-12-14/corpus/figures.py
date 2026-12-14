@@ -72,7 +72,7 @@ def curves(folder,dest):
         step=next(k for k in [.025,.05,.1,.2,.25,.5,1,2,5,10,20] if k*6>=mx-mn)
         lo=math.floor(mn/step);hi=math.ceil(mx/step)
         Y=lambda v:y0-315*(v/step-lo)/(hi-lo)
-        label(x0,120,['Coefficient d’attraction g','Hausse moyenne, en points'][j],20,ink,'start',700)
+        label(x0,120,['Coefficient d’attraction g','Déplacement moyen, en points'][j],20,ink,'start',700)
         for ix in range(lo,hi+1):
             t=step*ix
             line(X(0.),Y(t),X(.5),Y(t),grid if ix else grey,1 if ix else 1.6)
