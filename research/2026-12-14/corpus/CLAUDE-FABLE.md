@@ -12,6 +12,7 @@ Bonjour, Lazar demande une contre-lecture de cette étude. Le [manuscrit](Articl
 4. **Plancher et polarisation.** Dans Qwen, distinguer la polarisation des corrections du quasi-plancher des permutations. Recalculer les 512 modes sous critique et tester le remplacement des permutations par une note constante de 1. Ne pas en déduire un mécanisme d'entraînement. [Plancher](calculs/jf_plancher.csv)
 5. **Transport.** Vérifier les pertes sur les seuls 64 groupes test, les choix sur dev, le coût en lectures et l'information supplémentaire éventuellement utilisée. Chercher une fuite des cibles test dans les ajustements et des contre-exemples aux effets communs. Refaire l'analyse sur le sous-ensemble sans permutations. [Pertes](calculs/jf_risque.csv)
 6. **Retour au dépôt.** Vérifier le R² de la loi de la campagne initiale sur R4 et la correction des produits croisés entre graines. Séparer lecture par juge et probabilités de chiffres. Le travail réalisé ne constitue pas l'exécution de R8. [Origine](Origine.md)
+7. **Nouveauté.** Confronter la portée de l’étude aux prépublications de [Yang et coll.](https://arxiv.org/abs/2611.10045), [Huang et Cai](https://arxiv.org/abs/2610.26655) et [Yao et coll.](https://arxiv.org/abs/2610.37788). La revendication à examiner est la dépendance de g au corpus, le contrôle naturel et le certificat ordinal. La présence de complaisance après SFT est déjà documentée.
 
 ## Historique utile
 
