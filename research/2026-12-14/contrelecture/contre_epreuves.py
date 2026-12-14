@@ -124,12 +124,17 @@ for name in names:
     if name=='standard':
         for i in range(5,len(r)):
             rob.append(dict(tirage=i-4,unique3=int(good[i]),proche3=int(success[i]),etendue=np.ptp(r[i]) if good[i] else ''))
+factorial=[]
 if 'down' in names:
     for s,stage in enumerate(stages):
         def vr(name):
             x,c,e=sc(family(name)[s]);return e-c
         for code,i,j in [('5_bon','standard','down'),('1_bon','R','downR')]:
             ordering.append(dict(etape=stage,codage=code,**interval('effet_ordre',W@(vr(j)-vr(i)),6)))
+        m,r,d,q=map(vr,('standard','R','down','downR'))
+        for label,u in [('moyenne',(m+r+d+q)/4),('5_bon_moins_1_bon',(m+d-r-q)/2),('5_en_premier_moins_1_en_premier',(d+q-m-r)/2),
+                    ('interaction',(d-m)-(q-r)),('bon_en_premier_moins_mauvais',(d+r-m-q)/2)]:
+            factorial.append(dict(etape=stage,contraste=label,**interval('valeur',W@u,12),positifs=sum(u>0)))
 if 'intact' in names:
     for i,stage in enumerate(stages):
         def main_score(name):return sc(family(name)[i])
@@ -158,7 +163,7 @@ if 'intact' in names:
                 nloss=dloss([x,xp],[xt,Q]);ploss=dloss([c,e],[ct,et])
                 gains.append(dict(etape=stage,bras=p[0],groupe=typ,N=((pred-dest)**2).mean(),P=dloss([same],[P]).mean(),
                      NP=nloss.mean(),CE=ploss.mean(),gain=1-ploss.mean()/nloss.mean(),biais_P=(transfer([same],y,[P])-dest).mean()))
-for name,rows in [('profils',profiles),('contrastes',paircontrast),('ecarts_ordre',ordering),('temperatures',curves),
+for name,rows in [('factoriel',factorial),('profils',profiles),('contrastes',paircontrast),('ecarts_ordre',ordering),('temperatures',curves),
             ('racines',cross),('criteres',sets),('bootstrap_croisement',rob),('qualite',intervention),('predictions',forecasts),
             ('budgets',gains),('controle',compliance),('scores',scores)]:save('test_'+name,rows)
 print('Contrôles analysés',names,len(scores),'mesures supplémentaires.')
