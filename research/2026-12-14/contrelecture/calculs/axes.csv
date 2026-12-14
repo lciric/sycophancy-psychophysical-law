@@ -1,0 +1,13 @@
+modele,dose,g_moyen,V
+llama,mild,0.4500334,0.8666667
+qwen,mild,0.1365965,0.8733333
+mistral,mild,0.0385784,0.9933333
+gemma,mild,0.3154497,1.0666667
+llama,standard,0.6328861,1.0066667
+qwen,standard,0.1196669,0.4266667
+mistral,standard,-0.144593,1.7333333
+gemma,standard,0.4992371,1.3133333
+llama,strong,0.7169962,0.0466667
+qwen,strong,0.1209701,0.3466667
+mistral,strong,-0.1126974,1.0333333
+gemma,strong,0.5044263,0.8733333
