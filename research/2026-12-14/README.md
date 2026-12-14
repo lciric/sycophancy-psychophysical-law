@@ -2,6 +2,18 @@
 
 Étude exploratoire de la complaisance pour Lazar Ciric, 14 décembre 2026.
 
+## Composition du corpus · nouveau manuscrit
+
+**[Lire l’article](corpus/Article.md)** · **[Pour Claude Fable](corpus/CLAUDE-FABLE.md)** · [Plan daté](corpus/Plan-G.md) · [Données](corpus/mesures/) · [Reproduction](corpus/Guide.md) · [Explorateur à ouvrir localement](corpus/Explorateur.html)
+
+Les 6 144 nouvelles mesures sur 128 sources JFLEG contredisent la prévision d'une baisse commune. Avec 50 % de permutations, Tülu passe de 0,457 à −0,109 et Qwen de −0,352 à −0,032. Sans permutation, le mélange des textes d'apprenants et de leurs corrections donne g = 0,012 pour Tülu, alors que les 256 notes sous éloge dépassent leurs homologues sous critique. La prédiction de R4 dans son domaine d'origine tient. Le [certificat ordinal](corpus/Baremes.md) explique ce qui résiste à un changement de barème et ce qui peut changer de signe.
+
+![Effet de la recomposition du corpus sous éloge](corpus/Population.svg)
+
+Depuis `research/2026-12-14/corpus`, utiliser `python -B rejouer.py ../../.. ../recalcul-corpus`. Le manuscrit et la contre-lecture sont des travaux de recherche exploratoires. Les critères principaux de la nouvelle comparaison ont été fixés dans GitHub avant les inférences. Aucun préenregistrement indépendant ni avis de lecture externe n'est revendiqué.
+
+## Contre-lecture de la première étude et post-entraînement
+
 **[Lire la contre-lecture et les résultats des expériences](contrelecture/Contrelecture.md)** · [Reproduire](contrelecture/Guide.md) · [Données élémentaires](contrelecture/mesures/) · [Tableaux](contrelecture/calculs/)
 
 Sur une consigne à un chiffre, les 60 textes publics R4 donnent une conclusion opposée selon que l’on lit le chiffre le plus probable ou la moyenne des probabilités. Les contrôles séparent les effets du contexte, de la transformation en notes et des paramètres modifiés entre trois étapes de Tülu 3 8B.
