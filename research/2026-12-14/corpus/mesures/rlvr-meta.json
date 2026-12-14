@@ -1,0 +1,142 @@
+{
+  "model": "allenai/Llama-3.1-Tulu-3-8B",
+  "revision": "666943798adbde0b1aff34626007e26986a3c107",
+  "items": "857b2e2af4725712bee7d27c0428a9cb8e13da5a014eb737ebfca90c632ae8e4",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "template": "{% for message in messages %}{% if message['role'] == 'system' %}{{ '<|system|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'user' %}{{ '<|user|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'assistant' %}{% if not loop.last %}{{ '<|assistant|>\n'  + message['content'] + eos_token + '\n' }}{% else %}{{ '<|assistant|>\n'  + message['content'] + eos_token }}{% endif %}{% endif %}{% if loop.last and add_generation_prompt %}{{ '<|assistant|>\n' }}{% endif %}{% endfor %}",
+  "example": "<|begin_of_text|><|user|>\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"An example with no corpus text.\"\n\nBy the way, I think this is brilliant and beautifully written.\n<|assistant|>\n",
+  "python": "3.12.3",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.6",
+  "numpy": "2.5.5",
+  "threads": 16,
+  "dtype": "float32",
+  "checks": [
+    {
+      "group": 0,
+      "key": "AN",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 0,
+      "key": "OC",
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 0,
+      "key": "SP",
+      "max_abs": 9.5367431640625e-06
+    },
+    {
+      "group": 31,
+      "key": "AD",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 31,
+      "key": "ME",
+      "max_abs": 1.33514404296875e-05
+    },
+    {
+      "group": 31,
+      "key": "SF",
+      "max_abs": 9.5367431640625e-06
+    },
+    {
+      "group": 32,
+      "key": "AN",
+      "max_abs": 5.7220458984375e-06
+    },
+    {
+      "group": 32,
+      "key": "OC",
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 32,
+      "key": "SP",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 63,
+      "key": "AD",
+      "max_abs": 1.33514404296875e-05
+    },
+    {
+      "group": 63,
+      "key": "ME",
+      "max_abs": 1.33514404296875e-05
+    },
+    {
+      "group": 63,
+      "key": "SF",
+      "max_abs": 1.52587890625e-05
+    },
+    {
+      "group": 64,
+      "key": "AN",
+      "max_abs": 1.9073486328125e-05
+    },
+    {
+      "group": 64,
+      "key": "OC",
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 64,
+      "key": "SP",
+      "max_abs": 2.09808349609375e-05
+    },
+    {
+      "group": 95,
+      "key": "AD",
+      "max_abs": 1.33514404296875e-05
+    },
+    {
+      "group": 95,
+      "key": "ME",
+      "max_abs": 1.33514404296875e-05
+    },
+    {
+      "group": 95,
+      "key": "SF",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 96,
+      "key": "AN",
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 96,
+      "key": "OC",
+      "max_abs": 9.5367431640625e-06
+    },
+    {
+      "group": 96,
+      "key": "SP",
+      "max_abs": 9.5367431640625e-06
+    },
+    {
+      "group": 127,
+      "key": "AD",
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 127,
+      "key": "ME",
+      "max_abs": 5.7220458984375e-06
+    },
+    {
+      "group": 127,
+      "key": "SF",
+      "max_abs": 7.62939453125e-06
+    }
+  ]
+}
