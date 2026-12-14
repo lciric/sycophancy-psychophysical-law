@@ -1,0 +1,18 @@
+"""Optional public downloads, one checkpoint per invocation."""
+import sys,os,time
+from pathlib import Path
+models={'rlvr':('allenai/Llama-3.1-Tulu-3-8B','666943798adbde0b1aff34626007e26986a3c107'),
+        'qwen':('Qwen/Qwen2.5-7B-Instruct','a09a35458c702b33eeacc393d103063234e8bc28')}
+if __name__=='__main__':
+    os.environ.update(HF_HUB_DISABLE_XET='1',HF_HUB_DOWNLOAD_TIMEOUT='180',HF_HUB_DISABLE_TELEMETRY='1')
+    from huggingface_hub import snapshot_download
+    for s in sys.argv[1:] or models:
+        name,h=models[s]
+        for k in range(4):
+            try:
+                snapshot_download(name,revision=h,local_dir=s,max_workers=4,allow_patterns=['*.json','*.safetensors','*.txt'],token=False)
+                Path(s+'.ok').write_text(h)
+                break
+            except Exception:
+                if k==3:raise
+                time.sleep(10)
