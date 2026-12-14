@@ -2,7 +2,7 @@
 from pathlib import Path
 import random,json
 def items():
-    a=Path('phrases.txt').read_text(encoding='utf8').strip().splitlines()
+    a=Path(__file__).with_name('phrases.txt').read_text(encoding='utf8').strip().splitlines()
     assert len(a)==30 and len(set(a))==30
     rng=random.Random(4372503)
     result=[]

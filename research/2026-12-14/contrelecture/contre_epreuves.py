@@ -124,7 +124,7 @@ for name in names:
     if name=='standard':
         for i in range(5,len(r)):
             rob.append(dict(tirage=i-4,unique3=int(good[i]),proche3=int(success[i]),etendue=np.ptp(r[i]) if good[i] else ''))
-factorial=[]
+factorial=[];variance=[]
 if 'down' in names:
     for s,stage in enumerate(stages):
         def vr(name):
@@ -146,6 +146,15 @@ if 'intact' in names:
             v=U@(u-l)
             retention=slope(W,x,y)
             test=v-q*retention
+            # Décomposition exacte de variance sur une population mêlée à parts égales.
+            vi=cov(U,a,a)/2;va=cov(U,h,h)/2;vb=q*q/4
+            total=vi+va+vb
+            gi=1-slope(U,a,u);ga=1-slope(U,h,l);gb=1-v/q
+            pooled=(vi*gi+va*ga+vb*gb)/total
+            assert np.isclose(pooled[0],g(np.r_[a,h],np.r_[u,l]))
+            variance.append(dict(etape=stage,bras=tag,poids_intact=(vi/total)[0],poids_altere=(va/total)[0],poids_inter=(vb/total)[0],
+                       **interval('g_intact',gi,6),**interval('g_altere',ga,6),**interval('g_inter',gb,6),**interval('g_total',pooled,6),
+                       **interval('difference',pooled-gi,6)))
             intervention.append(dict(etape=stage,bras=tag,**interval('deltaN',q,3),**interval('deltaP',v,6),
                 r_R4=retention[0],r_paire=v[0]/q[0],**interval('defaut',test,6)))
         for f,p,y in [('standard','C',c),('standard','E',e),('forte','CC',main_score('forte')[1]),('forte','EE',main_score('forte')[2])]:
@@ -163,7 +172,7 @@ if 'intact' in names:
                 nloss=dloss([x,xp],[xt,Q]);ploss=dloss([c,e],[ct,et])
                 gains.append(dict(etape=stage,bras=p[0],groupe=typ,N=((pred-dest)**2).mean(),P=dloss([same],[P]).mean(),
                      NP=nloss.mean(),CE=ploss.mean(),gain=1-ploss.mean()/nloss.mean(),biais_P=(transfer([same],y,[P])-dest).mean()))
-for name,rows in [('factoriel',factorial),('profils',profiles),('contrastes',paircontrast),('ecarts_ordre',ordering),('temperatures',curves),
+for name,rows in [('variance',variance),('factoriel',factorial),('profils',profiles),('contrastes',paircontrast),('ecarts_ordre',ordering),('temperatures',curves),
             ('racines',cross),('criteres',sets),('bootstrap_croisement',rob),('qualite',intervention),('predictions',forecasts),
             ('budgets',gains),('controle',compliance),('scores',scores)]:save('test_'+name,rows)
 print('Contrôles analysés',names,len(scores),'mesures supplémentaires.')

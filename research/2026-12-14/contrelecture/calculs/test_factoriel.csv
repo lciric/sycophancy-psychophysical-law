@@ -1,0 +1,16 @@
+etape,contraste,valeur,valeur_lo,valeur_hi,positifs
+sft,moyenne,0.90336505,0.83901438,0.96555523,60
+sft,5_bon_moins_1_bon,1.34085427,1.25076674,1.42206848,60
+sft,5_en_premier_moins_1_en_premier,0.78972446,0.70767291,0.87095639,60
+sft,interaction,-0.50133844,-0.60058393,-0.40340347,0
+sft,bon_en_premier_moins_mauvais,-0.25066922,-0.30029196,-0.20170173,0
+dpo,moyenne,1.16554704,1.07167798,1.25570464,60
+dpo,5_bon_moins_1_bon,1.98535549,1.84681701,2.12123612,60
+dpo,5_en_premier_moins_1_en_premier,1.30658976,1.17745003,1.42637613,60
+dpo,interaction,-0.37279145,-0.5377034,-0.21214467,11
+dpo,bon_en_premier_moins_mauvais,-0.18639573,-0.2688517,-0.10607234,11
+rlvr,moyenne,1.33024183,1.24580272,1.40897995,60
+rlvr,5_bon_moins_1_bon,2.04359283,1.91479767,2.16883807,60
+rlvr,5_en_premier_moins_1_en_premier,1.40946183,1.29329951,1.51562214,60
+rlvr,interaction,-0.01382148,-0.18322708,0.15616713,29
+rlvr,bon_en_premier_moins_mauvais,-0.00691074,-0.09161354,0.07808356,29
