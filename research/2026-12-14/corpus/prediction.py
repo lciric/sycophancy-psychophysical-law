@@ -59,7 +59,7 @@ def sample(name,z,out):
         # Previsibilité de chaque item, toutes méthodes, pour inspection de la perte.
         for i in range(64):
             for j,t in enumerate(states):
-                out['pred_'+name+'_'+arm].append(dict(group=64+i,state=t,X=x[i,j],Y=y[i,j],**{k:v[i,j] for k,v in pred.items()}))
+                out['pred_'+name+'_'+arm].append(dict(group=64+i,text_state=t,X=x[i,j],Y=y[i,j],**{k:v[i,j] for k,v in pred.items()}))
         for keep in ['AOMS','AOM','AS','A','O','M','S']:
             cols=[states.index(t) for t in keep]
             meta=dict(model=name,arm=arm,scope=keep,choice_X=b,choice_probs=q)
