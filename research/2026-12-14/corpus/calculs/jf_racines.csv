@@ -1,0 +1,16 @@
+model,split,other,arm,n,root1,root2
+rlvr,all,O,E,1,0.5307964649,
+rlvr,all,O,C,0,,
+rlvr,all,O,P,1,0.46828989,
+rlvr,all,O,F,0,,
+rlvr,all,O,D,0,,
+rlvr,all,M,E,1,0.9188371514,
+rlvr,all,M,C,0,,
+rlvr,all,M,P,0,,
+rlvr,all,M,F,0,,
+rlvr,all,M,D,0,,
+rlvr,all,S,E,1,0.1960641356,
+rlvr,all,S,C,0,,
+rlvr,all,S,P,2,0.1393586623,0.8935821928
+rlvr,all,S,F,0,,
+rlvr,all,S,D,0,,
