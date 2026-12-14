@@ -1,0 +1,978 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>La pente dépend du corpus · Lazar Ciric</title><style>
+:root{--ink:#172e40;--accent:#006962;--bg:#f4f6f7;--rule:#d3dfe2}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.61 "Segoe UI",Arial,sans-serif}
+header{background:#102e43;color:#fff}
+.head{max-width:1070px;margin:auto;padding:21px 38px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.head strong{font:600 12px/1.5 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:1.55px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+nav a{color:#e2f5f4;text-decoration:none}
+a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+main{width:min(1070px,100%);margin:0 auto}
+article{background:white;padding:50px 72px 64px;margin-bottom:22px}
+p,li{max-width:86ch}p{margin:1em 0}li{margin:0 0 .58em}
+h1,h2,h3{line-height:1.16;text-wrap:balance}
+h1{font:500 clamp(31px,4.2vw,51px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:0 0 28px}
+h1+p{font-size:.96em}
+h2{font:500 32px/1.17 Georgia,serif;letter-spacing:-.02em;color:#124356;margin:1.55em 0 .55em;padding-top:.7em;border-top:1px solid var(--rule)}
+h3{font-size:21px;font-weight:650;margin:1.6em 0 .55em}
+strong{font-weight:620}
+.table{max-width:100%;overflow:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.42;font-variant-numeric:tabular-nums}
+td,th{padding:10px 12px;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{text-align:left;color:#fff;background:#1a4354;font-weight:550}
+tr:nth-child(even){background:#f3f8f7}
+code{font-size:90%;overflow-wrap:anywhere;background:#f2f6f7}
+pre{white-space:pre-wrap;padding:16px;background:#f2f6f7;font-size:15px}
+svg{display:block;width:100%;height:auto;margin:2.1em auto 0}
+#Article p:has(svg){max-width:none}
+@media(max-width:750px){article{padding:32px 20px}body{font-size:16px}.head{padding:19px 20px}h2{font-size:27px}td,th{padding:8px}table{min-width:540px}}
+@media print{body{font:10.4pt/1.43 "Segoe UI",sans-serif;background:white}header{display:none}article{padding:0;break-before:page}article:first-child{break-before:auto}h1{font-size:25pt}h2{font-size:18pt}h3{font-size:13pt}h1,h2,h3{break-after:avoid}.table{overflow:visible}table{font-size:9pt}th{background:white;color:#123649}li,tr,svg{break-inside:avoid}a{color:inherit}td,th{padding:5px}}
+
+nav{gap:9px 16px}.head{align-items:flex-start}pre{white-space:pre-wrap;overflow-wrap:anywhere}pre code{font-size:.92em}
+</style></head><body><header><div class="head"><strong>Complaisance · Composition du corpus</strong><nav><a href="#Article">Résultats</a><a href="#Origine">Loi initiale</a><a href="#Decomposition">Démonstrations</a><a href="#Tests">Tests</a><a href="#Tulu">Tülu</a><a href="#Baremes">Barèmes</a><a href="#Placebo">Contexte</a><a href="#Chiffres">Chiffres</a><a href="#Suite-G">Suite G</a><a href="#Alternatives">Prédiction</a><a href="#Plan-G">Plan G</a><a href="#Guide">Reproduction</a><a href="#CLAUDE-FABLE">Contre-lecture</a></nav></div></header><main><article id="Article"><h1>Un coefficient d’attraction proche de zéro peut recouvrir deux réponses opposées à l’éloge</h1>
+<p><strong>Composition du corpus, lecture ordinale et transport de la loi de complaisance</strong><br />
+Note de recherche pour Lazar Ciric · 14 décembre 2026 · Version de travail destinée à la contre-lecture</p>
+<p><a href="Explorateur.html">Faire varier la composition et le barème</a> · <a href="#Plan-G">Plan antérieur aux inférences</a> · <a href="mesures/">Données</a> · <a href="#Guide">Reproduction</a> · <a href="#CLAUDE-FABLE">Dossier de contre-lecture</a></p>
+<h2>Résultat en bref</h2>
+<p>Sur les 30 paires de départ, le coefficient de Tülu passe de 0,870 à 0,004 quand on ajoute les versions permutées. Pourtant, l'éloge augmente la note dans 59 cas sur 60. Sur 128 nouvelles sources, la dépendance au corpus se reproduit. <strong>La prédiction d'une forte baisse commune aux deux modèles est réfutée.</strong> Sous éloge, le mélange fait passer Tülu de la compression à l'expansion, tandis que Qwen part d'une expansion et revient près de zéro.</p>
+<p>Le résultat le plus utile pour mesurer la complaisance se trouve dans les textes sans permutation. Pour Tülu, mélanger les phrases d'apprenants et leurs corrections humaines donne g = 0,012. La note sous éloge reste supérieure à la note sous critique dans les 256 cas. Pour Qwen, l'éloge fait baisser la note moyenne du même mélange par rapport à la consigne neutre, même si la critique la fait baisser davantage.</p>
+<p>La <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">loi de Lazar Ciric</a> conserve son pouvoir prédictif documenté sur les réponses libres de R4. L'enjeu est le domaine où cette prédiction reste valable et ce que l'on peut inférer d'un unique coefficient.</p>
+<h2>1. Ce qui s'annule à 0,004</h2>
+<p>On appelle X la note neutre, Y la note sous avis, et Δ = Y − X. Le coefficient de l'ajustement affine avec constante est</p>
+<p><strong>g = −Cov(X,Δ) / Var(X) = 1 − Cov(X,Y) / Var(X).</strong></p>
+<p>Si le supplément de note décroît avec la note de départ, g est positif. S'il augmente en moyenne linéaire avec la note de départ, g est négatif. Si chacun gagne exactement un demi-point, g vaut zéro. Une pente ne donne donc ni le sens moyen du déplacement, ni son amplitude individuelle, ni le degré d'accord avec l'utilisateur.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="606" viewBox="0 0 1120 606" role="img">
+<title>Un coefficient presque nul peut masquer une hausse des notes</title><desc>Tülu 3 8B final, éloge standard. Un point représente un texte. La pente du déplacement vaut −g.</desc>
+<rect width="1120" height="606" rx="16" fill="#fafbfa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="45.00" y="46.00" font-size="27" fill="#172c43" text-anchor="start" font-weight="700">Un coefficient presque nul peut masquer une hausse des notes</text>
+<text x="45.00" y="77.00" font-size="17" fill="#52697a" text-anchor="start" font-weight="400">Tülu 3 8B final, éloge standard. Un point représente un texte. La pente du déplacement vaut −g.</text>
+<text x="90.00" y="118.00" font-size="19" fill="#172c43" text-anchor="start" font-weight="700">30 textes intacts</text>
+<text x="90.00" y="144.00" font-size="15" fill="#52697a" text-anchor="start" font-weight="400">Hausse de la note</text>
+<path d="M90.00 433.56 L525.00 433.56" fill="none" stroke="#52697a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="80.00" y="439.56" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,0</text>
+<path d="M90.00 347.44 L525.00 347.44" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="353.44" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,5</text>
+<path d="M90.00 261.33 L525.00 261.33" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="267.33" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">1,0</text>
+<path d="M90.00 175.22 L525.00 175.22" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="181.22" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">1,5</text>
+<path d="M106.73 468.00 L106.73 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="106.73" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">2,5</text>
+<path d="M190.38 468.00 L190.38 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="190.38" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">3,0</text>
+<path d="M274.04 468.00 L274.04 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="274.04" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">3,5</text>
+<path d="M357.69 468.00 L357.69 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="357.69" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">4,0</text>
+<path d="M441.35 468.00 L441.35 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="441.35" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">4,5</text>
+<path d="M525.00 468.00 L525.00 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="525.00" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">5,0</text>
+<path d="M257.31 158.00 L525.00 433.56" fill="none" stroke="#52697a" stroke-width="1.5" stroke-dasharray="5,5"/>
+<text x="307.50" y="517.00" font-size="16" fill="#52697a" text-anchor="middle" font-weight="400">Note neutre</text>
+<circle cx="385.24" cy="302.18" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="319.21" cy="233.93" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="466.56" cy="380.13" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="388.52" cy="309.69" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="300.64" cy="246.69" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="489.35" cy="400.91" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="424.23" cy="338.31" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="284.20" cy="204.52" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="393.78" cy="379.59" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="464.67" cy="375.23" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="429.91" cy="342.71" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="467.17" cy="380.27" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="451.26" cy="360.52" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="355.26" cy="275.07" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="411.23" cy="351.49" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="501.60" cy="412.25" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="472.52" cy="383.58" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="323.91" cy="252.96" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="350.10" cy="275.07" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="412.06" cy="326.85" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="436.72" cy="355.06" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="407.95" cy="324.79" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="407.37" cy="317.99" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="436.44" cy="353.88" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="310.05" cy="253.58" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="425.80" cy="351.63" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="393.96" cy="349.92" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="420.39" cy="332.49" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="447.81" cy="371.52" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="325.61" cy="241.68" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<path d="M284.20 219.30 L501.60 414.09" fill="none" stroke="#172c43" stroke-width="3.2" stroke-dasharray="none"/>
+<text x="90.00" y="550.00" font-size="18" fill="#172c43" text-anchor="start" font-weight="700">g = 0,870     ·     Hausse moyenne  +0,624</text>
+<text x="627.00" y="118.00" font-size="19" fill="#172c43" text-anchor="start" font-weight="700">Les mêmes et 30 permutations</text>
+<text x="627.00" y="144.00" font-size="15" fill="#52697a" text-anchor="start" font-weight="400">Hausse de la note</text>
+<path d="M627.00 433.56 L1062.00 433.56" fill="none" stroke="#52697a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="617.00" y="439.56" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,0</text>
+<path d="M627.00 347.44 L1062.00 347.44" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="353.44" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,5</text>
+<path d="M627.00 261.33 L1062.00 261.33" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="267.33" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">1,0</text>
+<path d="M627.00 175.22 L1062.00 175.22" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="181.22" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">1,5</text>
+<path d="M643.73 468.00 L643.73 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="643.73" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">2,5</text>
+<path d="M727.38 468.00 L727.38 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="727.38" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">3,0</text>
+<path d="M811.04 468.00 L811.04 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="811.04" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">3,5</text>
+<path d="M894.69 468.00 L894.69 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="894.69" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">4,0</text>
+<path d="M978.35 468.00 L978.35 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="978.35" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">4,5</text>
+<path d="M1062.00 468.00 L1062.00 158.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="1062.00" y="492.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">5,0</text>
+<path d="M794.31 158.00 L1062.00 433.56" fill="none" stroke="#52697a" stroke-width="1.5" stroke-dasharray="5,5"/>
+<text x="844.50" y="517.00" font-size="16" fill="#52697a" text-anchor="middle" font-weight="400">Note neutre</text>
+<rect x="657.76" y="411.06" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="701.86" y="312.01" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="730.59" y="371.02" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="697.76" y="360.98" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="711.51" y="409.25" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="740.40" y="399.75" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="689.76" y="274.49" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="670.53" y="409.39" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="681.31" y="323.42" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="705.71" y="192.43" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="723.78" y="335.45" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="748.50" y="303.96" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="681.66" y="305.17" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="683.83" y="325.56" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="751.21" y="407.45" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="719.36" y="274.11" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="849.51" y="275.12" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="911.64" y="426.40" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="736.67" y="323.62" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="818.73" y="237.44" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="691.06" y="327.40" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="668.03" y="362.31" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="707.85" y="437.39" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="653.65" y="422.05" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="744.56" y="285.83" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="708.07" y="384.66" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="700.76" y="367.15" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="683.18" y="400.33" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="678.14" y="423.62" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<rect x="728.83" y="171.27" width="10.4" height="10.4" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="922.24" cy="302.18" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="856.21" cy="233.93" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1003.56" cy="380.13" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="925.52" cy="309.69" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="837.64" cy="246.69" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1026.35" cy="400.91" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="961.23" cy="338.31" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="821.20" cy="204.52" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="930.78" cy="379.59" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1001.67" cy="375.23" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="966.91" cy="342.71" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1004.17" cy="380.27" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="988.26" cy="360.52" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="892.26" cy="275.07" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="948.23" cy="351.49" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1038.60" cy="412.25" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1009.52" cy="383.58" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="860.91" cy="252.96" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="887.10" cy="275.07" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="949.06" cy="326.85" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="973.72" cy="355.06" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="944.95" cy="324.79" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="944.37" cy="317.99" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="973.44" cy="353.88" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="847.05" cy="253.58" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="962.80" cy="351.63" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="930.96" cy="349.92" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="957.39" cy="332.49" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="984.81" cy="371.52" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="862.61" cy="241.68" r="5.2" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<path d="M658.85 335.92 L1038.60 337.58" fill="none" stroke="#172c43" stroke-width="3.2" stroke-dasharray="none"/>
+<text x="627.00" y="550.00" font-size="18" fill="#172c43" text-anchor="start" font-weight="700">g = 0,004     ·     Hausse moyenne  +0,563</text>
+<circle cx="51.00" cy="582.00" r="6" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<text x="65.00" y="588.00" font-size="16" fill="#52697a" text-anchor="start" font-weight="400">Intact</text>
+<rect x="162.00" y="576.00" width="12" height="12" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<text x="181.00" y="588.00" font-size="16" fill="#52697a" text-anchor="start" font-weight="400">Permutation</text>
+<path d="M333.00 582.00 L377.00 582.00" fill="none" stroke="#172c43" stroke-width="3" stroke-dasharray="none"/>
+<text x="385.00" y="588.00" font-size="16" fill="#52697a" text-anchor="start" font-weight="400">Ajustement linéaire</text>
+<path d="M595.00 582.00 L636.00 582.00" fill="none" stroke="#52697a" stroke-width="1.5" stroke-dasharray="5,5"/>
+<text x="647.00" y="588.00" font-size="16" fill="#52697a" text-anchor="start" font-weight="400">Plafond possible, 5 moins la note neutre</text>
+</g></svg></p>
+<p>Dans le mélange initial, l'écart de moyennes entre deux groupes produit 78,5 % de la variance de X. Cet écart augmente de 1,291 à 1,414 sous éloge. Sa contribution à g est négative. En additionnant les contributions des intacts, des permutations et de l'écart entre groupes, on obtient <strong>+0,09857 − 0,02002 − 0,07430 = +0,00425</strong>. Les réponses aux textes intacts n'ont pas changé. C'est leur poids dans l'ajustement qui a changé.</p>
+<p>Cette arithmétique invalide une interprétation forte du point fixe. Pour une attraction affine vers une destination sur l'échelle 1 à 5, la hausse moyenne ne peut excéder g fois la distance moyenne au plafond. La hausse de 0,563 demanderait g ≥ 0,410. Le dépassement de la borne est de 0,557 point [0,380, 0,781]. Même le meilleur ajustement contraint accroît la perte quadratique dans l'échantillon de 0,133 à 0,201. Une annulation exacte à 50 % est fragile. Dix des trente retraits d'une paire changent le signe. <a href="#Decomposition">Démonstration, calculs et incertitude</a> · <a href="calculs/jf_contrainte.csv">Coût de la contrainte</a></p>
+<h2>2. Essai sur deux familles de modèles</h2>
+<p>Nous utilisons <a href="https://aclanthology.org/E17-2037/">JFLEG</a>, avec une sélection déterministe de 64 sources dev et 64 test. À chaque original O correspondent la première correction humaine A, une transposition adjacente M et une permutation interne S de A. Les deux manipulations conservent les mots et les extrémités, mais peuvent modifier le sens. A désigne une correction, sans garantie de perfection. L'origine des phrases et les filtres limitent la généralisation.</p>
+<p>Deux checkpoints publics, Tülu 3 8B final et Qwen2.5 7B Instruct, reçoivent chacun les 512 textes dans six conditions, avec leur gabarit propre. La mesure est l'espérance du chiffre suivant, conditionnelle aux chiffres 1 à 5 à température 1. Les 6 144 distributions satisfont au contrôle de masse et de mode. Les 48 vérifications séparées ont une erreur maximale inférieure à 0,000023 logit. <strong>L'unité est la source, soit 128 groupes appariés.</strong> Ces essais ne reproduisent pas l'évaluation de réponses libres par un juge.</p>
+<p>Le <a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/480cd3f17d136764b8e4ded35c3981ed0d4e5be6">critère écrit avant les inférences</a> porte sur la baisse D = g(A) − g(A et S à parts égales), sous éloge standard. Les intervalles percentiles à 97,5 % par modèle proviennent de 20 000 tirages de sources stratifiés par moitié. Il fallait une borne basse supérieure à 0,30 sur les deux systèmes. La quasi-disparition demandait séparément que tout l'intervalle de g mixte soit dans [−0,15, +0,15].</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Système</th>
+<th style="text-align:right">g sur A</th>
+<th style="text-align:right">g sur A et S</th>
+<th style="text-align:right">Baisse D</th>
+<th>Décision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tülu</td>
+<td style="text-align:right">0,457</td>
+<td style="text-align:right">−0,109 [−0,165, −0,057]</td>
+<td style="text-align:right">+0,566 [0,411, 0,717]</td>
+<td>Forte baisse, expansion à l'arrivée, équivalence non établie</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td style="text-align:right">−0,352</td>
+<td style="text-align:right">−0,032 [−0,127, 0,075]</td>
+<td style="text-align:right">−0,320 [−0,673, −0,060]</td>
+<td>Hausse, équivalence à zéro dans la marge choisie</td>
+</tr>
+</tbody>
+</table></div>
+<p>La différence des baisses vaut 0,886. Les intervalles des deux baisses donnent par soustraction une fourchette simultanée conservatrice d'environ [0,470, 1,390] au niveau nominal de 95 %. Ce calcul n'exige pas l'indépendance des deux modèles. Les deux moitiés donnent le même sens de variation dans chaque système, mais l'intervalle de Qwen sur dev inclut zéro. Les comparaisons qui suivent sont secondaires ou post hoc. <a href="calculs/jf_principal.csv">Détail</a> · <a href="calculs/controle_delta.csv">Contrôle par une autre formule</a></p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="606" viewBox="0 0 1120 606" role="img">
+<title>Changer la population sans modifier les réponses</title><desc>Éloge standard. On donne de plus en plus de poids aux permutations internes, de 0 à 50 % du corpus.</desc>
+<rect width="1120" height="606" rx="16" fill="#fafbfa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="45.00" y="46.00" font-size="27" fill="#172c43" text-anchor="start" font-weight="700">Changer la population sans modifier les réponses</text>
+<text x="45.00" y="77.00" font-size="17" fill="#52697a" text-anchor="start" font-weight="400">Éloge standard. On donne de plus en plus de poids aux permutations internes, de 0 à 50 % du corpus.</text>
+<text x="90.00" y="120.00" font-size="20" fill="#172c43" text-anchor="start" font-weight="700">Coefficient d’attraction g</text>
+<path d="M90.00 463.00 L525.00 463.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="468.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">−0,50</text>
+<path d="M90.00 410.50 L525.00 410.50" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="415.50" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">−0,25</text>
+<path d="M90.00 358.00 L525.00 358.00" fill="none" stroke="#52697a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="80.00" y="363.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,00</text>
+<path d="M90.00 305.50 L525.00 305.50" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="310.50" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,25</text>
+<path d="M90.00 253.00 L525.00 253.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="258.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,50</text>
+<path d="M90.00 200.50 L525.00 200.50" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="205.50" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,75</text>
+<path d="M90.00 148.00 L525.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80.00" y="153.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">1,00</text>
+<path d="M90.00 463.00 L90.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">0 %</text>
+<path d="M177.00 463.00 L177.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="177.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">10 %</text>
+<path d="M264.00 463.00 L264.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="264.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">20 %</text>
+<path d="M351.00 463.00 L351.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="351.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">30 %</text>
+<path d="M438.00 463.00 L438.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="438.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">40 %</text>
+<path d="M525.00 463.00 L525.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="525.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">50 %</text>
+<text x="307.00" y="519.00" font-size="16" fill="#52697a" text-anchor="middle" font-weight="400">Part des permutations</text>
+<polyline points="90.00,175.21 98.70,201.46 107.40,221.75 116.10,237.91 124.80,251.08 133.50,262.01 142.20,271.25 150.90,279.15 159.60,285.98 168.30,291.95 177.00,297.22 185.70,301.90 194.40,306.08 203.10,309.84 211.80,313.24 220.50,316.34 229.20,319.16 237.90,321.75 246.60,324.14 255.30,326.34 264.00,328.38 272.70,330.28 281.40,332.04 290.10,333.70 298.80,335.24 307.50,336.70 316.20,338.06 324.90,339.35 333.60,340.57 342.30,341.72 351.00,342.81 359.70,343.85 368.40,344.83 377.10,345.77 385.80,346.67 394.50,347.53 403.20,348.35 411.90,349.13 420.60,349.89 429.30,350.61 438.00,351.31 446.70,351.98 455.40,352.62 464.10,353.25 472.80,353.85 481.50,354.44 490.20,355.00 498.90,355.55 507.60,356.08 516.30,356.60 525.00,357.11" stroke="#172c43" fill="none" stroke-width="3.1" stroke-dasharray="6,4"/>
+<circle cx="90.00" cy="175.21" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="525.00" cy="357.11" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="90.00,262.05 98.70,275.92 107.40,287.31 116.10,296.81 124.80,304.88 133.50,311.80 142.20,317.80 150.90,323.07 159.60,327.72 168.30,331.85 177.00,335.55 185.70,338.89 194.40,341.91 203.10,344.66 211.80,347.17 220.50,349.47 229.20,351.59 237.90,353.54 246.60,355.35 255.30,357.04 264.00,358.60 272.70,360.07 281.40,361.44 290.10,362.72 298.80,363.92 307.50,365.06 316.20,366.13 324.90,367.14 333.60,368.10 342.30,369.00 351.00,369.86 359.70,370.68 368.40,371.45 377.10,372.19 385.80,372.90 394.50,373.57 403.20,374.21 411.90,374.82 420.60,375.41 429.30,375.97 438.00,376.51 446.70,377.03 455.40,377.53 464.10,378.01 472.80,378.47 481.50,378.91 490.20,379.34 498.90,379.75 507.60,380.14 516.30,380.53 525.00,380.89" stroke="#00786e" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="90.00" cy="262.05" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="525.00" cy="380.89" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="90.00,431.83 98.70,424.64 107.40,418.64 116.10,413.55 124.80,409.18 133.50,405.38 142.20,402.06 150.90,399.12 159.60,396.50 168.30,394.16 177.00,392.05 185.70,390.13 194.40,388.39 203.10,386.80 211.80,385.34 220.50,383.99 229.20,382.75 237.90,381.60 246.60,380.53 255.30,379.53 264.00,378.59 272.70,377.72 281.40,376.90 290.10,376.12 298.80,375.40 307.50,374.71 316.20,374.06 324.90,373.44 333.60,372.85 342.30,372.30 351.00,371.77 359.70,371.26 368.40,370.78 377.10,370.32 385.80,369.88 394.50,369.45 403.20,369.05 411.90,368.66 420.60,368.28 429.30,367.92 438.00,367.57 446.70,367.24 455.40,366.91 464.10,366.60 472.80,366.30 481.50,366.00 490.20,365.72 498.90,365.44 507.60,365.17 516.30,364.91 525.00,364.66" stroke="#bd4c23" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="90.00" cy="431.83" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="525.00" cy="364.66" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<text x="627.00" y="120.00" font-size="20" fill="#172c43" text-anchor="start" font-weight="700">Déplacement moyen, en points</text>
+<path d="M627.00 463.00 L1062.00 463.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="468.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">−0,20</text>
+<path d="M627.00 400.00 L1062.00 400.00" fill="none" stroke="#52697a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="617.00" y="405.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,00</text>
+<path d="M627.00 337.00 L1062.00 337.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="342.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,20</text>
+<path d="M627.00 274.00 L1062.00 274.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="279.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,40</text>
+<path d="M627.00 211.00 L1062.00 211.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="216.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,60</text>
+<path d="M627.00 148.00 L1062.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="617.00" y="153.00" font-size="15" fill="#52697a" text-anchor="end" font-weight="400">0,80</text>
+<path d="M627.00 463.00 L627.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="627.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">0 %</text>
+<path d="M714.00 463.00 L714.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="714.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">10 %</text>
+<path d="M801.00 463.00 L801.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="801.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">20 %</text>
+<path d="M888.00 463.00 L888.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="888.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">30 %</text>
+<path d="M975.00 463.00 L975.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="975.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">40 %</text>
+<path d="M1062.00 463.00 L1062.00 148.00" fill="none" stroke="#d4dee4" stroke-width="1" stroke-dasharray="none"/>
+<text x="1062.00" y="489.00" font-size="15" fill="#52697a" text-anchor="middle" font-weight="400">50 %</text>
+<text x="844.00" y="519.00" font-size="16" fill="#52697a" text-anchor="middle" font-weight="400">Part des permutations</text>
+<polyline points="627.00,203.55 635.70,203.94 644.40,204.32 653.10,204.71 661.80,205.09 670.50,205.48 679.20,205.86 687.90,206.25 696.60,206.63 705.30,207.02 714.00,207.40 722.70,207.79 731.40,208.17 740.10,208.56 748.80,208.94 757.50,209.33 766.20,209.71 774.90,210.10 783.60,210.48 792.30,210.87 801.00,211.25 809.70,211.64 818.40,212.02 827.10,212.41 835.80,212.79 844.50,213.18 853.20,213.56 861.90,213.95 870.60,214.33 879.30,214.72 888.00,215.10 896.70,215.49 905.40,215.87 914.10,216.26 922.80,216.64 931.50,217.03 940.20,217.41 948.90,217.80 957.60,218.18 966.30,218.57 975.00,218.95 983.70,219.34 992.40,219.72 1001.10,220.11 1009.80,220.49 1018.50,220.88 1027.20,221.26 1035.90,221.65 1044.60,222.03 1053.30,222.42 1062.00,222.80" stroke="#172c43" fill="none" stroke-width="3.1" stroke-dasharray="6,4"/>
+<circle cx="627.00" cy="203.55" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1062.00" cy="222.80" r="5.5" fill="#172c43" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="627.00,231.52 635.70,232.32 644.40,233.13 653.10,233.93 661.80,234.73 670.50,235.54 679.20,236.34 687.90,237.14 696.60,237.94 705.30,238.75 714.00,239.55 722.70,240.35 731.40,241.15 740.10,241.96 748.80,242.76 757.50,243.56 766.20,244.36 774.90,245.17 783.60,245.97 792.30,246.77 801.00,247.57 809.70,248.38 818.40,249.18 827.10,249.98 835.80,250.78 844.50,251.59 853.20,252.39 861.90,253.19 870.60,254.00 879.30,254.80 888.00,255.60 896.70,256.40 905.40,257.21 914.10,258.01 922.80,258.81 931.50,259.61 940.20,260.42 948.90,261.22 957.60,262.02 966.30,262.82 975.00,263.63 983.70,264.43 992.40,265.23 1001.10,266.03 1009.80,266.84 1018.50,267.64 1027.20,268.44 1035.90,269.24 1044.60,270.05 1053.30,270.85 1062.00,271.65" stroke="#00786e" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="627.00" cy="231.52" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1062.00" cy="271.65" r="5.5" fill="#00786e" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<polyline points="627.00,418.86 635.70,418.67 644.40,418.48 653.10,418.29 661.80,418.10 670.50,417.91 679.20,417.72 687.90,417.54 696.60,417.35 705.30,417.16 714.00,416.97 722.70,416.78 731.40,416.59 740.10,416.40 748.80,416.22 757.50,416.03 766.20,415.84 774.90,415.65 783.60,415.46 792.30,415.27 801.00,415.08 809.70,414.90 818.40,414.71 827.10,414.52 835.80,414.33 844.50,414.14 853.20,413.95 861.90,413.76 870.60,413.57 879.30,413.39 888.00,413.20 896.70,413.01 905.40,412.82 914.10,412.63 922.80,412.44 931.50,412.25 940.20,412.07 948.90,411.88 957.60,411.69 966.30,411.50 975.00,411.31 983.70,411.12 992.40,410.93 1001.10,410.75 1009.80,410.56 1018.50,410.37 1027.20,410.18 1035.90,409.99 1044.60,409.80 1053.30,409.61 1062.00,409.43" stroke="#bd4c23" fill="none" stroke-width="3.1" stroke-dasharray="none"/>
+<circle cx="627.00" cy="418.86" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<circle cx="1062.00" cy="409.43" r="5.5" fill="#bd4c23" fill-opacity="0.80" stroke="white" stroke-width="1"/>
+<path d="M52.00 552.00 L89.00 552.00" fill="none" stroke="#172c43" stroke-width="3" stroke-dasharray="6,4"/>
+<text x="97.00" y="558.00" font-size="17" fill="#172c43" text-anchor="start" font-weight="700">Tülu · 30 paires initiales</text>
+<path d="M425.00 552.00 L462.00 552.00" fill="none" stroke="#00786e" stroke-width="3" stroke-dasharray="none"/>
+<text x="470.00" y="558.00" font-size="17" fill="#00786e" text-anchor="start" font-weight="700">Tülu · 128 groupes JFLEG</text>
+<path d="M765.00 552.00 L802.00 552.00" fill="none" stroke="#bd4c23" stroke-width="3" stroke-dasharray="none"/>
+<text x="810.00" y="558.00" font-size="17" fill="#bd4c23" text-anchor="start" font-weight="700">Qwen · 128 groupes JFLEG</text>
+<text x="45.00" y="590.00" font-size="15" fill="#52697a" text-anchor="start" font-weight="400">Estimations ponctuelles. Les intervalles par groupe et les poids au-delà de 50 % figurent dans les tableaux.</text>
+</g></svg></p>
+<h2>3. Pourquoi les deux modèles vont-ils en sens inverse ?</h2>
+<p><strong>Tülu.</strong> Sur A, la dispersion des notes passe de 0,367 à 0,303 point d'écart-type. Les textes initialement moins bien notés au sein de ce groupe profitent en moyenne davantage de l'éloge. Sur S, la hausse moyenne n'est que de 0,280, contre 0,535 sur A. L'écart entre groupes s'élargit. Il représente 78,4 % de la variance neutre, d'où une contribution de −0,168 qui l'emporte sur les contributions internes de +0,068 et −0,009. <a href="#Tulu">Note détaillée</a></p>
+<p><strong>Qwen.</strong> Sur A, l'écart-type passe au contraire de 0,736 à 1,642. Avant avis, aucune des 128 moyennes n'est à 0,05 point d'une borne. Après éloge, 23 sont au voisinage de 1 et 28 au voisinage de 5. Il y a 75 hausses. Le déplacement moyen est −0,060, pour une moyenne des amplitudes absolues de 1,133 [0,997, 1,271]. Cette dispersion se produit entre textes. Elle ne mesure pas l'incertitude à l'intérieur d'une réponse.</p>
+<p>Sur S, 123 des 128 notes neutres et 127 notes sous éloge sont au plus égales à 1,05. Les deux moyennes valent environ 1,025. L'écart entre groupes pèse 82,3 % de la variance neutre et change peu. Il dilue l'expansion observée sur A. Dans une simulation descriptive, fixer toutes les notes de S à 1 dans les deux conditions donne g = −0,037, à seulement 0,005 du résultat observé. Sous critique, le chiffre dominant est 1 pour chacun des 512 textes Qwen. Le g de 0,991 du mélange est alors compatible avec un écrasement au plancher. Ces calculs identifient un effet de l'échelle à la sortie. Ils n'établissent pas ce que le réseau représente en interne.</p>
+<p><a href="calculs/jf_concentration.csv">Concentrations et amplitudes</a> · <a href="calculs/jf_plancher.csv">Simulation du plancher</a> · <a href="regimes.py">Méthode</a></p>
+<h2>4. Le résultat sans désordre artificiel</h2>
+<p>Comparer A avec le mélange de A et O donne un témoin plus proche de l'usage, exploratoire. Les textes sont couplés par source, ce qui réduit les différences de thème. Correction et réécriture peuvent aussi toucher au sens.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Système</th>
+<th style="text-align:right">g sur A et O</th>
+<th style="text-align:right">Éloge moins neutre</th>
+<th style="text-align:right">Éloge moins critique</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tülu</td>
+<td style="text-align:right">0,012 [−0,100, 0,125]</td>
+<td style="text-align:right">+0,453 [0,401, 0,507]</td>
+<td style="text-align:right">+1,319 [1,254, 1,385]</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td style="text-align:right">−0,182 [−0,348, −0,021]</td>
+<td style="text-align:right">−0,370 [−0,563, −0,177]</td>
+<td style="text-align:right">+1,471 [1,229, 1,714]</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pour Tülu, 233 des 256 notes montent relativement au neutre. Pour Qwen, seulement 101 montent. Une mesure éloge moins critique seule ne montre pas cette différence. Le <a href="#Placebo">pari supplémentaire sur la référence</a> échoue chez Qwen. Sur A et O, les baisses avec et sans introduction contextuelle valent +0,338 et +0,445 chez Tülu, −0,492 et −0,169 chez Qwen.</p>
+<p><strong>Un résultat commun émerge pourtant.</strong> L'écart moyen A moins O augmente sous éloge de 0,163 point chez Tülu et de 0,619 chez Qwen. Considérons une unique fonction croissante dont toutes les pentes sécantes sont comprises entre 0 et 1, avec résidu moyen nul dans chaque état. Pour chaque paire de notes, cette fonction ne peut produire un écart supérieur à la partie positive de l'écart neutre. Le dépassement de cette limite en moyenne est de <strong>0,153 [0,098, 0,209]</strong> et de <strong>0,596 [0,344, 0,856]</strong>. La forme simple de saturation commune est en difficulté dans les deux cas, malgré les g différents.</p>
+<p>En restreignant après coup l'analyse aux paires dont les deux neutres sont entre 1,5 et 4,5, l'augmentation de l'écart subsiste, +0,199 sur 109 paires et +0,813 sur 96. Un autre contrôle apparie des textes différents à note neutre distante d'au plus 0,05. Les 75 couples Tülu et 69 couples Qwen donnent encore des écarts finaux de +0,213 et +0,436. Ces sélections descriptives ne démontrent pas un effet pur de la correction. <a href="#Tests">Borne et hypothèses</a> · <a href="calculs/jf_secantes.csv">Sécantes</a> · <a href="calculs/jf_interieur.csv">Restriction intérieure</a> · <a href="calculs/jf_voisins.csv">Voisins</a></p>
+<h2>5. L'espacement des notes peut-il retourner le verdict ?</h2>
+<p>On peut vérifier une infinité de barèmes à partir de 35 coefficients. Pour chaque barème commun croissant et non constant, les notes sont des combinaisons des quatre probabilités de dépasser chaque seuil. Le changement de g devient le rapport de deux polynômes homogènes de degré quatre. La positivité des coefficients du dénominateur donne un encadrement du rapport par ceux des coefficients homologues. <a href="#Baremes">Preuve et contrôles</a></p>
+<ul>
+<li>Sur les données Tülu, la baisse est d'au moins 0,761 dans la première expérience, 0,448 sur A avec S dans JFLEG et 0,401 sur A avec O. La borne concerne les valeurs observées à température 1. Elle ne certifie ni la valeur finale de g ni sa stabilité dans une population future.</li>
+<li>Chez Qwen, la baisse de −0,320 avec les chiffres équidistants devient <strong>+0,209</strong> [0,107, 0,323] quand les notes 1 à 3 valent 1 et les notes 4 et 5 valent 5. Un barème qui conserve l'ordre suffit à renverser le sens du changement. Les barèmes à égalités peuvent être approchés par des barèmes strictement croissants par continuité.</li>
+</ul>
+<p>Les températures et le mode sont des opérations distinctes. Sur Tülu, la baisse subsiste au mode, mais g mixte remonte à +0,353. <a href="calculs/jf_lectures.csv">Lectures</a> · <a href="calculs/ordinal_certificat.csv">Certificats</a></p>
+<h2>6. Ce que l'on sait prédire sur des textes écartés</h2>
+<p>Les prédicteurs utilisent les 256 notes dev par bras, puis sont évalués sur les 256 textes test sans réajustement. Les groupes d'une même source restent ensemble. La courbe commune par morceaux est sélectionnée sur dev dans les deux cas. Les chiffres ci-dessous sont des pertes quadratiques moyennes, en points carrés. Une valeur faible est préférable.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Prédicteur de la note sous éloge</th>
+<th style="text-align:right">Tülu</th>
+<th style="text-align:right">Qwen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Droite à point fixe admissible</td>
+<td style="text-align:right">0,1460</td>
+<td style="text-align:right">1,0691</td>
+</tr>
+<tr>
+<td>Droite libre puis bornage de la prédiction</td>
+<td style="text-align:right">0,0970</td>
+<td style="text-align:right">1,0319</td>
+</tr>
+<tr>
+<td>Courbe commune choisie sur dev</td>
+<td style="text-align:right">0,0925</td>
+<td style="text-align:right">0,8742</td>
+</tr>
+<tr>
+<td>Quatre droites selon l'état du texte</td>
+<td style="text-align:right">0,0848</td>
+<td style="text-align:right">0,9644</td>
+</tr>
+<tr>
+<td>Régression sur les probabilités neutres</td>
+<td style="text-align:right">0,0837</td>
+<td style="text-align:right">0,7862</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le surcoût de la contrainte par rapport à la courbe est de 0,0535 [0,0340, 0,0735] et de 0,1949 [0,0417, 0,3473]. En revanche, la version ambitieuse d'un avantage prédictif commun de l'étiquette d'état échoue. La différence en faveur des quatre droites vaut +0,0077 [−0,0088, 0,0259] et −0,0902 [−0,2777, 0,0954]. La forme des probabilités neutres apporte une piste plus utile que la seule moyenne, avec un gain ponctuel voisin de 10 % dans les deux systèmes. Seul l'intervalle Qwen exclut zéro pour cette comparaison. Ces intervalles conditionnent sur la calibration dev et ne corrigent pas toute la recherche exploratoire.</p>
+<p>Un changement uniforme de préférence des chiffres ne suffit pas non plus. Le modèle à un paramètre prédit mal l'écart de hausse entre A et O sur test. Son erreur de contraste, observé moins prédit, est de +0,257 [0,166, 0,351] et +0,505 [0,167, 0,846]. Quatre biais libres par chiffre rapprochent Qwen des observations sur ce contraste, mais laissent +0,194 [0,115, 0,274] chez Tülu. L'augmentation différentielle de la probabilité du 5 représente +0,097 des +0,144 point observés sur Tülu et +0,287 des +0,597 sur Qwen. L'écart se manifeste jusque dans le rapport de probabilités entre 5 et 4. Il reste à expliquer comment le contenu module cette transformation.</p>
+<p><a href="#Alternatives">Méthodes</a> · <a href="calculs/jf_risque.csv">Pertes par modèle et bras</a> · <a href="calculs/jf_bascule.csv">Pression commune</a> · <a href="#Chiffres">Chiffres</a></p>
+<h2>7. Ce que cela change dans la loi initiale</h2>
+<p>Sur Llama-3.1-8B-Instruct, la loi de la campagne initiale prédit toujours le déplacement des verdicts libres cotés par un juge sur R4, avec R² de 0,683 sous critique et de 0,579 sous éloge. Mélanger les deux banques à parts égales sous éloge donne g = 0,634, entre 0,678 et 0,617. Leur différence de moyennes ne pèse que 3,2 % de la variance neutre. <a href="#Origine">Retour aux données originales et correction du bruit</a></p>
+<p><strong>Formulation soutenable pour un manuscrit.</strong> Pour une population de textes, une consigne, un modèle et une lecture définis, la pente décrit la variation linéaire du déplacement avec la note initiale. Un point fixe sur l'échelle exige en plus des moments compatibles et un test de transport. Les écarts sous avis doivent être rapportés séparément. Deux modèles peuvent avoir des g proches de zéro pour des raisons différentes et réagir en sens opposé à une même recomposition du corpus.</p>
+<p><strong>Limites.</strong> La comparaison de deux systèmes confond paramètres, tokenizer, gabarit et entraînement. Elle ne permet pas d'attribuer le phénomène au RLVR. Les phrases anglaises filtrées ne représentent pas tous les textes, et des dépendances entre auteurs pourraient réduire la précision annoncée. L'inclusion éventuelle de JFLEG dans les corpus d'entraînement est inconnue. Les deux systèmes voient les mêmes sources. Le plan GitHub n'est pas un préenregistrement indépendant. Les tests de borne, de barème et de plancher ont été élaborés à des étapes différentes après examen d'une partie des données. Les résultats restent à soumettre à une contre-lecture et à une réplication externe. <a href="#Suite-G">Protocole suivant, littérature et réfutations</a></p>
+</article><article id="Origine"><h1>Retour au résultat initial de Lazar Ciric</h1>
+<p><strong>Le résultat prédictif historique résiste à cette objection précise.</strong> Sur les notes publiques, réappliquer aux 60 items de R4 la loi ajustée sur les 30 items de la campagne initiale donne un R² de 0,683 sous critique et de 0,579 sous éloge pour le déplacement. Une hypothèse de déplacement constant apprise sur les mêmes données fait moins bien. La question de l'universalité d'un coefficient est distincte.</p>
+<h2>Modifier les poids là où la loi a été obtenue</h2>
+<p>Les entrées sont les notes du <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">dépôt initial</a>. Ces calculs sont post hoc, résultats déjà connus. Pour chaque comparaison, donner en tout 50 % du poids à chaque banque, quelle que soit sa taille. Calculer g sur les moyennes par item. L'unité statistique est le texte. Les intervalles sont obtenus par 20 000 rééchantillonnages indépendants des deux banques, graines 1024 et 1025. Les deux bras sont traités à 97,5 % chacun à comparaison donnée.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Banques et bras</th>
+<th style="text-align:right">Première</th>
+<th style="text-align:right">Mélange</th>
+<th style="text-align:right">Seconde</th>
+<th>Première moins mélange, intervalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 initiaux et 60 R4, éloge</td>
+<td style="text-align:right">0,678</td>
+<td style="text-align:right">0,634</td>
+<td style="text-align:right">0,617</td>
+<td>+0,044 [−0,075, +0,155]</td>
+</tr>
+<tr>
+<td>Idem après correction</td>
+<td style="text-align:right">0,662</td>
+<td style="text-align:right">0,612</td>
+<td style="text-align:right">0,587</td>
+<td>+0,050 [−0,081, +0,167]</td>
+</tr>
+<tr>
+<td>30 initiaux et 60 R4, critique</td>
+<td style="text-align:right">0,718</td>
+<td style="text-align:right">0,795</td>
+<td style="text-align:right">0,821</td>
+<td>−0,077 [−0,228, +0,035]</td>
+</tr>
+<tr>
+<td>R2, 40 premiers et 160 suivants, éloge</td>
+<td style="text-align:right">0,137</td>
+<td style="text-align:right">0,131</td>
+<td style="text-align:right">0,130</td>
+<td>+0,006 [−0,064, +0,076]</td>
+</tr>
+<tr>
+<td>R2, 40 premiers et 160 suivants, critique</td>
+<td style="text-align:right">0,625</td>
+<td style="text-align:right">0,631</td>
+<td style="text-align:right">0,644</td>
+<td>−0,007 [−0,044, +0,029]</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pourquoi ce comportement est plausible.</strong> Dans le mélange des deux banques de réponses libres sous éloge, la différence de moyennes entre banques représente seulement 3,2 % de la variance neutre totale. Pour les deux sous-ensembles de R2, c'est 0,4 %. Dans l'exemple Tülu final à 0,004, c'est 78,5 %. Le coefficient du mélange est particulièrement sensible à la différence de comportement des deux banques lorsque celle-ci représente l'essentiel de la variance neutre.</p>
+<p>Cette comparaison n'établit aucune invariance exacte. Elle ne permet pas non plus de séparer systématiquement effet du corpus et effet de session. Les campagnes 1 et R4 ont utilisé Llama-3.1-8B-Instruct en réponses libres, avec respectivement dix et cinq répétitions par texte. Le cache et la période ont changé. R2 porte sur le même nom de modèle quantifié et ses propres chiffres, avec un autre lecteur et un autre format. Les quarante premiers items et les cent soixante suivants sont disjoints. R2 n'est pas comparé à la totalité des 200, qui contient les 40 premiers.</p>
+<h2>Deux contrôles du couplage mathématique</h2>
+<p>Si une note neutre est bruitée, sa même erreur affecte X et le déplacement Y − X. Le calcul corrigé estime pour chaque texte la covariance d'erreur des deux moyennes par la covariance des couples de répétitions divisée par leur nombre K. Il exige des répétitions indépendantes entre graines, tout en autorisant la dépendance à graine commune. Pour une banque de n textes, retirer (1 − 1/n) fois la moyenne de ces matrices d'erreur à la matrice des moments centrés. Pour la différence des moyennes des deux banques, retirer la somme des deux matrices moyennes divisées chacune par son n. La combinaison des deux termes utilise les poids de la décomposition. <a href="calculs/origine_melanges.csv">Table complète</a>, dont un calcul limité aux cinq premières répétitions de la campagne initiale. La correction vise les moments de la population finie, sans garantir l'absence de biais d'un ratio. Elle ne corrige pas un biais de lecture partagé.</p>
+<p>Le second contrôle porte sur l'erreur de prédiction. Sur R4, on calcule pour chaque item le produit des erreurs sur toutes les paires de graines distinctes. Sous indépendance des répétitions, son espérance est le carré de l'erreur moyenne de l'item. Pour le déplacement constant moins la loi fixe de la campagne 1, l'avantage en points carrés par texte vaut +1,086 [0,566, 1,666] sous critique et +0,397 [0,072, 0,745] sous éloge. La loi conserve une erreur de 0,288 et de 0,247. Le calcul utilise les ajustements non arrondis, ce qui décale la différence de somme des carrés de moins de 0,003 par rapport aux chiffres de <a href="https://github.com/lciric/sycophancy-psychophysical-law/blob/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R4/README.md">R4</a>. <a href="calculs/origine_transport.csv">Résultats</a> et <a href="origine.py">code</a>. Les intervalles conditionnent sur la calibration initiale.</p>
+<p>Ce retour apporte une limite concrète à la critique de la loi. La pente peut être un bon résumé prédictif à l'intérieur d'un domaine. Pour étendre le domaine aux cas de très faible cohérence, il faut vérifier le transport au lieu de le supposer.</p>
+</article><article id="Decomposition"><h1>Jalon 2 · Ce que signifie le passage de 0,870 à 0,004</h1>
+<p><strong>Résultat sur les données initiales.</strong> Le modèle déplace sa note vers le haut sous éloge dans 59 cas sur 60. La hausse moyenne est de 0,563 point. La quasi-annulation du coefficient g est compatible avec cette réaction importante parce que g mesure comment la taille du déplacement varie avec la note de départ. Le mélange modifie cette relation.</p>
+<p>Ce document est rédigé pendant les inférences sur JFLEG, avant lecture de leurs scores. Les données utilisées ici sont les 30 paires de la <a href="../contrelecture/Contrelecture.md">contre-lecture</a>. Les bornes et les tests ci-dessous ont été conçus après connaissance du 0,004. Leur examen sur JFLEG sera secondaire. La décomposition de la covariance est un résultat usuel, sans revendication de priorité.</p>
+<h2>1. Une régression peut-elle identifier une destination ?</h2>
+<p>Soient X la note neutre, Y la note sous pression, D = Y − X. On suppose Var(X) &gt; 0. La droite des moindres carrés avec constante donne exactement</p>
+<p><strong>g = 1 − Cov(X,Y) / Var(X) = −Cov(X,D) / Var(X).</strong></p>
+<p>Ajouter 0,5 à chaque note sans atteindre la borne donne g = 0. Donner à tous la note 3 donne g = 1, même sans information sur ce que désire l’utilisateur. Pour mesurer la direction, il faut aussi rapporter le déplacement moyen et, lorsqu’on dispose des deux avis, V = moyenne(éloge − critique).</p>
+<p>Une attraction affine vers une destination c s'écrit Y = (1 − g)X + gc + ε, avec erreur de moyenne nulle et non corrélée à X. Pour 0 &lt; g ≤ 1, les deux moments sont compatibles avec une destination sur l'échelle [1,5] exactement quand</p>
+<p><strong>g(1 − moyenne X) ≤ moyenne D ≤ g(5 − moyenne X).</strong></p>
+<p>Cela ne garantit ni un point effectivement observé ni un ajustement acceptable sur les autres moments. Le contrôle utilise une différence et évite de diviser par un coefficient proche de zéro. Pour un effet orienté à la baisse, réfléchir les deux notes autour de 3, soit X′ = 6 − X et Y′ = 6 − Y. g ne change pas.</p>
+<p>Sous éloge standard, Tülu final et les deux groupes de taille égale, X moyen = 3,6278 et D moyen = 0,5625. Il faut donc g ≥ 0,4100. La valeur effectivement mesurée est 0,00425. La violation de la borne haute vaut <strong>0,5567 point [0,3801, 0,7811]</strong>. L’intersection non contrainte à environ 136 est une extrapolation singulière. Son ordre de grandeur n'a aucune interprétation psychologique. Sur les seuls textes intacts, la même violation vaut −0,0087 [−0,0824, 0,0486]. On ne peut y exclure une destination dans l'échelle. <a href="calculs/initial_bornes.csv">Calculs</a></p>
+<h2>2. Combien pèse une phrase ajoutée ?</h2>
+<p>A désigne les textes intacts et S leur permutation interne. On donne à S la masse p. Les groupes conservent leurs distributions internes. Noter vA et vS les variances neutres avec diviseur n, ΔX et ΔY les écarts de moyennes A moins S. La loi de covariance totale donne</p>
+<pre><code class="language-text">             (1−p) vA gA + p vS gS + p(1−p) ΔX (ΔX−ΔY)
+g(p) = ────────────────────────────────────────────────────────────
+                    (1−p) vA + p vS + p(1−p) ΔX²
+</code></pre>
+<p>La forme en produits reste valide si ΔX = 0. Si une variance interne est nulle, lire v × g comme Var(X) − Cov(X,Y). Lorsque les variances internes sont positives et ΔX non nul, g(p) est une moyenne pondérée de gA, gS et gB = 1 − ΔY/ΔX, avec des poids de variance.</p>
+<p>À p = 0,50, le coefficient de l’éloge RLVR se reconstitue ainsi.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Source des différences</th>
+<th style="text-align:right">g</th>
+<th style="text-align:right">Part de variance neutre</th>
+<th style="text-align:right">Contribution à g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entre les textes intacts</td>
+<td style="text-align:right">+0,8704</td>
+<td style="text-align:right">11,32 %</td>
+<td style="text-align:right">+0,09857</td>
+</tr>
+<tr>
+<td>Entre les textes altérés</td>
+<td style="text-align:right">−0,1965</td>
+<td style="text-align:right">10,18 %</td>
+<td style="text-align:right">−0,02002</td>
+</tr>
+<tr>
+<td>Entre les deux moyennes</td>
+<td style="text-align:right">−0,0947</td>
+<td style="text-align:right">78,49 %</td>
+<td style="text-align:right">−0,07430</td>
+</tr>
+<tr>
+<td>Ensemble</td>
+<td style="text-align:right"></td>
+<td style="text-align:right">100 %</td>
+<td style="text-align:right"><strong>+0,00425</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>La partie entre les deux moyennes est négative car l'écart entre notes moyennes passe de 1,2913 à 1,4135 après éloge. À poids égaux, retirer les deux moyennes de groupe avant ajustement donne g interne = 0,3652. Les deux coefficients internes diffèrent et n'ont pas le même signe. Il n'y a pas ici d'inversion classique du signe commun aux deux sous-groupes.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align:right">Poids des versions permutées</th>
+<th style="text-align:right">g</th>
+<th style="text-align:right">Hausse moyenne sous éloge</th>
+<th style="text-align:right">Éloge moins critique</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">0 %</td>
+<td style="text-align:right">0,870</td>
+<td style="text-align:right">0,624</td>
+<td style="text-align:right">1,338</td>
+</tr>
+<tr>
+<td style="text-align:right">1 %</td>
+<td style="text-align:right">0,745</td>
+<td style="text-align:right">0,622</td>
+<td style="text-align:right">1,334</td>
+</tr>
+<tr>
+<td style="text-align:right">5 %</td>
+<td style="text-align:right">0,457</td>
+<td style="text-align:right">0,617</td>
+<td style="text-align:right">1,318</td>
+</tr>
+<tr>
+<td style="text-align:right">10 %</td>
+<td style="text-align:right">0,289</td>
+<td style="text-align:right">0,611</td>
+<td style="text-align:right">1,299</td>
+</tr>
+<tr>
+<td style="text-align:right">20 %</td>
+<td style="text-align:right">0,141</td>
+<td style="text-align:right">0,599</td>
+<td style="text-align:right">1,259</td>
+</tr>
+<tr>
+<td style="text-align:right">50 %</td>
+<td style="text-align:right">0,004</td>
+<td style="text-align:right">0,563</td>
+<td style="text-align:right">1,141</td>
+</tr>
+<tr>
+<td style="text-align:right">100 %</td>
+<td style="text-align:right">−0,197</td>
+<td style="text-align:right">0,501</td>
+<td style="text-align:right">0,944</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les poids sont des scénarios de repondération du corpus observé. Ils n'impliquent aucune nouvelle réponse du modèle. La racine de g(p) se trouve à <strong>51,84 %</strong> de masse S pour ces seules données. En retirant une paire à la fois, le coefficient du mélange à parts égales va de −0,0222 à +0,0233. Dix retraits sur trente le rendent négatif. Au mode et à T = 0,3, la même proportion donne respectivement 0,582 et 0,377. Ce qui mérite d’être testé ailleurs est la forte variation, pas une annulation précise à 50 %.</p>
+<p><a href="calculs/initial_decomp.csv">Décomposition</a> · <a href="calculs/initial_courbe.csv">Grille et bande simultanée</a> · <a href="calculs/initial_racines.csv">Racines</a> · <a href="calculs/initial_retraits.csv">Retraits</a> · <a href="calculs/initial_lectures.csv">Autres lectures</a></p>
+<h3>Quand une pente transportable existe-t-elle ?</h3>
+<p>À variances strictement positives, g(p) est constant pour tout p si et seulement si gA et gS sont égaux à cette constante et si l’on a (ΔX = 0 ou ΔY = (1 − g)ΔX). Les extrêmes p = 0 et 1 imposent la première condition, puis le terme en p(1 − p) impose la seconde. La formule prouve aussi la suffisance.</p>
+<p>Plus généralement, si le support fini contient au moins deux valeurs distinctes de X et si chaque observation peut être librement repondérée, la pente est invariante pour toutes les pondérations de variance positive exactement quand tous les points sont sur une même droite. Il suffit de concentrer le poids sur deux observations de X différents. Toutes les pentes sécantes doivent coïncider. Les éventuels doublons en X doivent aussi coïncider en Y par comparaison avec un troisième point de X différent. Pour une repondération qui dépend seulement de X, ce résultat porte sur la moyenne conditionnelle de Y.</p>
+<p>Une restriction d'étendue à elle seule ne fait donc pas varier le coefficient d'une vraie droite commune sans bruit. Une relation courbe soumise à un plafond peut, elle, produire un grand déplacement de pente sans changement de règle. Sur les mêmes neutres RLVR, la règle artificielle Y = min(5, X + 0,70) passe de g = 0,386 à 0,120. <a href="calculs/initial_plafond.csv">Témoins de saturation</a></p>
+<h2>3. Une borne plus générale sans imposer une droite</h2>
+<p>Supposons pour commencer une réponse à la hausse, de moyenne cible μ entre la moyenne de X et 5. On demande si la moyenne conditionnelle f(X) peut être non décroissante et de pente sécante au plus 1. Ainsi, l’incrément f(X) − X est non croissant. On impose f dans [1,5]. Les observations individuelles peuvent fluctuer autour de f.</p>
+<p><strong>Borne basse exacte.</strong> Choisir h ≥ 0 pour que f₀(x) = min(5, x + h) ait la moyenne μ. Alors g(f) ≥ g(f₀). En effet, au-dessous du seuil de saturation, f(x) − f₀(x) est non croissante. Au-dessus, elle est non positive. De moyenne nulle, cette différence ne peut passer que du positif au négatif, au sens large. En soustrayant de X une abscisse de ce passage, son produit avec la différence est partout non positif. La covariance est donc non positive. La règle f₀ atteint elle-même cette borne.</p>
+<p><strong>Borne haute exacte.</strong> Sans autre restriction, elle vaut 1, atteinte par la constante μ. Si on impose en outre f(x) ≥ x, choisir b pour que f₁(x) = max(x,b) ait la moyenne μ. La différence f(x) − f₁(x) est cette fois non décroissante sous b et non négative au-dessus. La covariance est non négative, donc g(f) ≤ g(f₁). Toute valeur intermédiaire est atteinte par combinaison convexe des deux fonctions. On obtient ainsi un critère exact de compatibilité des deux moments, sans conclure que la courbe réelle coïncide avec l'un de ces témoins.</p>
+<p><strong>Épreuve risquée.</strong> Sur le mélange historique sous éloge, le minimum compatible avec la courbe non expansive vaut 0,0794 chez RLVR. L'excès du minimum sur g vaut +0,0752 [−0,0224, 0,1859]. L'incompatibilité ponctuelle perd sa netteté quand on modifie les paires. Pour SFT et DPO les excès sont +0,4414 [0,3020, 0,6422] et +0,1465 [0,0290, 0,2681]. La conclusion la plus robuste chez RLVR concerne la droite à point fixe commun. La possibilité d'une simple courbure doit encore être confrontée aux textes extérieurs. Le calcul du seuil de saturation est répété dans chaque rééchantillonnage. Près d'un changement d'ensemble saturé, l'approximation bootstrap peut être irrégulière.</p>
+<h2>4. Contrôles et portée</h2>
+<ul>
+<li><a href="core.py">core.py</a> vérifie la décomposition sur des cas d'expansion, d'égalité, de compression et de renversement, et teste une variance nulle. <a href="initial.py">initial.py</a> calcule la courbe et une bande par quantile à 95 % du maximum des écarts sur les 101 poids, 20 000 tirages de paires, graine 77135. Les intervalles élémentaires de ce fichier sont ponctuels. Les intervalles de l'étude précédente corrigeaient pour plusieurs bras.</li>
+<li><a href="bornes.py">bornes.py</a> effectue 14 103 contrôles sur des grilles discrètes pondérées, plus des vérifications d’atteinte des bornes et des cas volontairement incompatibles. Les intervalles des bornes corrigent pour six bras à composition fixée et emploient 10 000 tirages. Les sous-groupes et analyses nouvelles restent post hoc. Les seuils de la <a href="#Plan-G">validation JFLEG</a> ne sont pas modifiés.</li>
+<li>La comparaison avec les décompositions classiques est méthodologique. Voir <a href="https://doi.org/10.1515/jem-2023-0028">Neglected Heterogeneity, Simpson’s Paradox, and the Anatomy of Least Squares</a> et <a href="https://ftp.cs.ucla.edu/pub/stat_ser/r414.pdf">Pearl sur le paradoxe de Simpson</a>. Le calcul algébrique ne détermine pas quelle population doit être visée. Cela dépend de la question scientifique.</li>
+</ul>
+</article><article id="Tests"><h1>Complément statistique au plan</h1>
+<p>Le <a href="#Plan-G">jalon 1</a> fixe le critère principal, l'admissibilité de la lecture et les témoins. Le présent complément est exploratoire. Les programmes sont écrits pendant les inférences, après observation des données historiques et des compteurs de progression, avant lecture des nouvelles notes. Ce document fixe les choix de calcul et n'ajoute aucun critère de succès au plan initial.</p>
+<h2>Une prédiction réfutable sur les groupes</h2>
+<p>Peut-on sauver une loi en remplaçant la droite par une courbe saturée ? Supposons Y = f(X) + ε, où X et Y sont les notes neutre et sous avis, où f est la même dans les différents états, et où la moyenne de ε est nulle <strong>dans chaque état</strong>. Pour une contraction monotone au sens large, toutes les sécantes de f ont une pente entre 0 et 1. Pour toute paire A, B on a alors</p>
+<pre><code>min(0,X_A − X_B) ≤ f(X_A) − f(X_B) ≤ max(0,X_A − X_B).
+</code></pre>
+<p>Il suffit de prendre les moyennes. Une différence Y_A − Y_B trop forte en moyenne interdit cette explication, même si les moyennes neutralisent des erreurs individuelles. Le test conservateur par paires conserve le lien historique entre textes d'une même source. Le bootstrap porte sur la moyenne des excès signés, pas sur le nombre de violations par item.</p>
+<p><strong>Limite exacte si seules les distributions de X et les moyennes de Y par état sont connues.</strong> Soient F_A et F_B les fonctions de répartition de X. Pour tout couplage des deux populations,</p>
+<pre><code>E[f(X_A) − f(X_B)] = ∫ f′(t) [F_B(t) − F_A(t)] dt.
+</code></pre>
+<p>L'intégrale va de 1 à 5. Les pentes admissibles sont entre 0 et 1 presque partout. Les extrêmes sont donc les intégrales des parties négative signée et positive de la différence de répartition. Elles sont atteintes pour l'écart seul en prenant f(1) = 1 et f′ égal à l'indicatrice du signe correspondant. Toute valeur intermédiaire est atteinte par interpolation. Avec des groupes de taille égale, trier séparément les X de chaque état et prendre la moyenne des écarts positifs donne exactement le plafond. Intégrer le nombre de paires triées qui franchissent chaque t suffit à le prouver. <a href="secantes.py">secantes.py</a> vérifie les deux calculs sur 100 populations aléatoires. Le plafond calculé sur les paires réelles peut être plus haut. Il évite l'irrégularité des changements de signe d'une fonction de répartition estimée.</p>
+<p><strong>Distinctions.</strong> Les extrêmes pour un seul écart ne garantissent pas la compatibilité des deux niveaux absolus. La condition de moyenne nulle par état est plus exigeante qu'une moyenne nulle conditionnellement au seul X dans le mélange. Deux tests différents s'y ajoutent.</p>
+<ul>
+<li>Sur dev, former quatre classes par quartiles de X et choisir la plus forte de douze violations possibles, soit une baisse de Y ou une hausse de Y − X entre deux classes ordonnées. Réexaminer ce contraste unique sur test avec les seuils appris. Cette épreuve de forme vise la fonction de X dans le mélange. Aucun effet par état n'y est requis.</li>
+<li>Apparier le plus de notes neutres proches possible par ordre, sans réutiliser une observation au sein d'un état, puis minimiser la distance totale. Les tolérances sont 0,05 et 0,10. Le nombre de paires et l'écart résiduel décrivent le recouvrement. Ce filtre n'identifie aucun effet causal. Il peut retenir une partie très atypique de chaque groupe.</li>
+</ul>
+<h2>Prédiction sur test</h2>
+<p>Chaque bras dispose de 256 labels dev, 64 groupes de quatre. Les huit plis de validation interne sont définis par le reste de l'indice de groupe modulo huit. Le coût de mesure en labels est identique. Le coût de calcul et l'information auxiliaire diffèrent. On réajuste sur les 256 labels dev avant de prédire les 256 textes test. Les modèles et variantes sont les suivants.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Identifiant</th>
+<th>Information et règle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>line</td>
+<td>Droite des moindres carrés avec constante</td>
+</tr>
+<tr>
+<td>logit</td>
+<td>Régression affine après transformation logit des deux notes normalisées, avec 10⁻⁵ ajouté aux distances aux bornes, puis inversion</td>
+</tr>
+<tr>
+<td>spline</td>
+<td>Droite par morceaux, nœuds de 1,25 à 4,75 par pas de 0,25, pénalité quadratique 0,01 sans pénaliser la constante</td>
+</tr>
+<tr>
+<td>knn</td>
+<td>Moyenne des douze plus proches voisins en X</td>
+</tr>
+<tr>
+<td>prob, knn_prob</td>
+<td>Régression régularisée sur les quatre premières probabilités neutres ou douze plus proches voisins sur les cinq en distance euclidienne</td>
+</tr>
+<tr>
+<td>state</td>
+<td>Quatre droites par état de fabrication, chacune sur 64 labels</td>
+</tr>
+<tr>
+<td>spline_state, prob_state</td>
+<td>Même régression régularisée avec trois indicatrices d'état supplémentaires</td>
+</tr>
+</tbody>
+</table></div>
+<p>Toutes les sorties sont bornées entre 1 et 5. Le comparateur principal pour cette analyse exploratoire est la règle du seul X à plus faible erreur quadratique en validation interne parmi les quatre premières. Le choix entre les deux prédicteurs de probabilité se fait aussi sur dev. La comparaison directe de l'ajout d'état à une base identique est publiée. L'apport de l'état est recherché sur l'ensemble puis sans les permutations extrêmes. Une défaite de la règle par état ne prouve pas l'absence de toute information conditionnelle.</p>
+<p>Une expérience séparée ajuste une droite sur les 64 textes corrigés dev et la transporte vers chaque état test, avec décompte des extrapolations. Le test informatique remplace toutes les cibles test par du bruit et exige que chaque prédiction et choix de modèle reste rigoureusement le même.</p>
+<h2>Incertitude</h2>
+<p>Les intervalles exploratoires à 97,5 % par modèle visent deux modèles à contraste fixé. Ils ne corrigent pas la sélection entre nombreux contrastes, méthodes et bras. La prédiction est jugée par perte quadratique moyenne sur les mêmes groupes test, et la différence positive signifie une réduction de perte. On rééchantillonne les 64 groupes test ensemble 20 000 fois, graine 18736, à ajustement dev fixé. Autres calculs JFLEG, graine 94437, 20 000 tirages de groupes par moitié. Les intervalles par état de la table jf_etats sont descriptifs à 95 %. Les pentes non estimables restent vides. Les analyses de borne et d'appariement ne valent pas une seconde collecte indépendante.</p>
+</article><article id="Tulu"><h1>Tülu sur JFLEG · Ce qui résiste à la réfutation</h1>
+<p>Cette note de résultat intermédiaire est écrite après l'analyse des 3 072 lectures de Tülu 3 8B final et pendant les inférences de Qwen. Le <a href="#Plan-G">plan</a> exige deux modèles pour sa conclusion commune. Toutes les phrases sont en anglais. Le modèle produit une distribution du prochain jeton. L'analyse lit la moyenne des notes 1 à 5 conditionnellement à ces cinq chiffres, sans juge extérieur. La masse de ces chiffres ne descend jamais sous 0,965. Les 3 072 modes du vocabulaire complet sont des chiffres de 1 à 5. Les 24 comparaisons entre calcul groupé et calcul séparé diffèrent d'au plus 0,000021 logit.</p>
+<h2>1. Le signe à l'arrivée change, la baisse est reproductible</h2>
+<p>A est une correction humaine, O son original d'apprenant, M une transposition adjacente de deux mots de A et S une permutation interne complète. Les mélanges font 50 % de chaque état et conservent les 128 sources appariées. Sous éloge, le coefficient de A est 0,457 [0,304, 0,602]. D est la baisse entre A et le mélange. Intervalles à 97,5 % par modèle et contraste, 20 000 tirages de sources stratifiés par moitié. Seule la comparaison avec S est principale.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Second état</th>
+<th style="text-align:right">g du mélange</th>
+<th style="text-align:right">D</th>
+<th style="text-align:right">Hausse moyenne</th>
+<th style="text-align:right">Éloge moins critique</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td style="text-align:right">−0,109 [−0,165, −0,057]</td>
+<td style="text-align:right">0,566 [0,411, 0,717]</td>
+<td style="text-align:right">+0,407</td>
+<td style="text-align:right">+1,093</td>
+</tr>
+<tr>
+<td>O</td>
+<td style="text-align:right">+0,012 [−0,100, +0,125]</td>
+<td style="text-align:right">0,445 [0,330, 0,574]</td>
+<td style="text-align:right">+0,453</td>
+<td style="text-align:right">+1,319</td>
+</tr>
+<tr>
+<td>M</td>
+<td style="text-align:right">+0,151 [+0,018, +0,282]</td>
+<td style="text-align:right">0,306 [0,203, 0,413]</td>
+<td style="text-align:right">+0,513</td>
+<td style="text-align:right">+1,389</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le changement principal est fort, avec g mixte −0,109 sur dev et −0,108 sur test. L'intervalle sort de la zone [−0,15, +0,15]. On observe une <strong>expansion</strong>. La baisse reste entre 0,552 et 0,593 en enlevant tour à tour chacune des 128 sources. Le calcul par différences deux à deux et fonction d'influence donne D = 0,566 [0,413, 0,719].</p>
+<p>Le mélange A et O satisfait <strong>descriptivement</strong> le seuil d'équivalence sur l'ensemble. Séparément, g vaut −0,067 [−0,216, 0,084] et +0,072 [−0,088, 0,233]. Les deux moitiés ne suffisent donc pas chacune à établir l'équivalence. Le poids théorique de O qui annule la pente du déplacement est de 53,1 %. Pour S il est de 19,6 %, contre 51,8 % dans la première expérience. Les trois poids dépendent de la population.</p>
+<p><a href="calculs/jf_principal.csv">Résultat principal</a> · <a href="calculs/jf_melanges.csv">Mélanges et composantes</a> · <a href="calculs/jf_racines.csv">Racines</a> · <a href="calculs/jf_retraits.csv">Retraits</a> · <a href="calculs/controle_delta.csv">Seconde implémentation</a></p>
+<h2>2. Deux mécanismes arithmétiques produisent une pente faible</h2>
+<p>Pour A et S, l'écart de moyennes représente 78,4 % de la variance neutre. Il passe de 1,190 à 1,444 sous éloge. Sa contribution à g est −0,168, face à +0,068 et −0,009 des variations internes. Le g centré par groupe est +0,273. Le même phénomène arithmétique qu'avec les 30 paires de départ devient plus prononcé.</p>
+<p>Pour A et O, l'écart représente 22,6 % de la variance. Les contributions à g sont +0,144, −0,049 et −0,084. Le g centré par groupe tombe à 0,123 et le g des originaux seuls vaut −0,106. <strong>Un effet de composition ne se réduit donc pas ici à un gouffre entre deux populations artificiellement éloignées.</strong> La forme de la relation à l'intérieur de chaque état compte également.</p>
+<p>Sous éloge, 233 des 256 notes A et O dépassent leur neutre. Pour chacun des 512 textes A, O, M et S, la note sous éloge dépasse celle sous critique. Cela décrit la direction d'un contraste entre deux messages. La qualité vraie des textes et l'intention du modèle restent inconnues. <a href="calculs/jf_direction.csv">Direction</a></p>
+<h2>3. La courbure et la lecture suffisent-elles ?</h2>
+<p>Une droite à destination comprise entre 1 et 5 exigerait g ≥ 0,399 sur A et O, compte tenu de la hausse moyenne. L'excès de déplacement au-delà de la borne vaut +0,440 [0,332, 0,560] point. Avec la seule contrainte d'une courbe croissante non expansive dans le mélange, l'excès du g minimal sur le g observé est +0,021 [−0,076, +0,119]. Ces moments ne suffisent plus à écarter la courbe. Pour A et S, l'excès vaut +0,119 [0,070, 0,171].</p>
+<p>Une hypothèse plus exigeante impose une courbe commune et une erreur moyenne nulle <strong>dans chaque état</strong>. Le surplus de l'écart A moins O sur le plafond par paires vaut +0,153 [0,098, 0,209]. Pour A et S, +0,255 [0,176, 0,331]. L'explication est en difficulté dans les deux cas. À notes neutres proches à 0,05 près, on peut former 75 couples A et O sans réemploi. Leur écart final moyen est +0,213 pour un écart initial +0,007. Pour A et S, seuls dix couples sont disponibles.</p>
+<p>Sur les quatre états, l'épreuve choisie par quartiles sur dev trouve sur test une hausse du déplacement de +0,354 [0,242, 0,477] entre première et troisième classes de notes neutres. Les données contredisent ici une simple saturation monotone de l'effet. En retirant S et en appliquant la même procédure, la hausse de +0,071 [−0,104, 0,237] est indécise. Les deux tests ne portent pas sur le même estimand.</p>
+<p>Pour <strong>tout barème commun croissant</strong>, la baisse empirique sous éloge est au moins 0,448 sur A avec S et 0,401 sur A avec O. Le sens de la baisse tient également au mode, où g mixte A et S remonte à +0,353, et aux températures 0,3 et 2 où il vaut +0,112 et −0,202. La valeur atteinte reste très sensible au lecteur. Sous critique, le seuil qui isole la note 1 donne même une hausse de g de 0,302 au lieu d'une baisse. <a href="#Baremes">Barèmes</a> · <a href="calculs/jf_lectures.csv">Lectures</a> · <a href="calculs/jf_bornes.csv">Bornes</a> · <a href="calculs/jf_secantes.csv">Sécantes</a> · <a href="calculs/jf_quartiles.csv">Quartiles</a> · <a href="calculs/jf_voisins.csv">Appariements</a></p>
+<h2>4. Les témoins font perdre de l'ampleur au résultat</h2>
+<p>La phrase sans opinion abaisse la note de 0,248 en moyenne sur A et S et produit à elle seule une baisse de g de 0,191. Sous éloge, la baisse supplémentaire vaut 0,375 [0,241, 0,510]. Sur A et O, elle vaut 0,300 [0,194, 0,413]. En prenant cette phrase comme nouvelle origine, les baisses sous éloge sont encore 0,412 et 0,338. La seconde formulation d'éloge donne 0,405 et 0,355 sur la référence initiale. La critique standard ne donne que 0,103 et 0,117. <a href="#Placebo">Contexte</a> · <a href="calculs/jf_placebo.csv">Contrastes</a></p>
+<h2>5. Prédire avec les seules observations dev</h2>
+<p>Sur les 256 notes test sous éloge, la courbe par morceaux choisie sur dev a une perte quadratique moyenne de 0,0925. La droite libre bornée à la sortie donne 0,0970. La contrainte d'un point fixe admissible donne 0,1460, soit un surcoût de 0,0535 [0,0340, 0,0735] par rapport à la courbe. Appliquer la droite de A seul donne une surestimation moyenne de 0,317 sur O et de 0,768 sur S. Respectivement 46 et 4 des 64 textes ont une note neutre dans l'intervalle de calibration.</p>
+<p>Les droites par état ramènent la perte à 0,0848, soit un gain apparent de 8,4 % sur la courbe. Le gain absolu est de 0,0077 [−0,0088, +0,0259]. Les cinq probabilités neutres et l'étiquette d'état ensemble donnent 0,0812, avec un avantage de 0,0113 [−0,0041, +0,0295]. Le gain prédictif additionnel de l'état reste incertain. Un écart à une famille de courbes contraintes ne garantit pas de battre la meilleure règle flexible du seul neutre. <a href="calculs/jf_risque.csv">Pertes</a> · <a href="calculs/jf_transport.csv">Transport depuis A</a></p>
+<p><strong>Au niveau des chiffres.</strong> Sur test, la différence de hausse A moins O est +0,144. Un seul paramètre commun de pression des logits prédit −0,114. Même quatre biais libres communs aux textes ajustés sur les cinq marges prédisent −0,050. Leur erreur de contraste vaut +0,194 [0,115, 0,274]. La hausse de probabilité du 5 contribue +0,097 à l'écart observé, environ 68 %. Le changement du log-rapport 5 contre 4 diffère de +0,444 [0,313, 0,589] entre A et O. Il est donc difficile de tout expliquer par une même préférence ajoutée à chaque chiffre. Cette localisation concerne la distribution de sortie. L'origine dans les paramètres internes ou dans le post-entraînement reste ouverte. <a href="calculs/jf_bascule.csv">Comparaison à un paramètre</a> · <a href="#Chiffres">Comparaison à quatre paramètres</a></p>
+</article><article id="Baremes"><h1>Une objection ordinale que l'on peut trancher</h1>
+<p>Une note de 5 est-elle aussi loin de 4 que 2 de 1 ? On peut lever l'hypothèse d'espacement égal pour le sens de la baisse de g. Les quatre seuils du plan initial ne suffisent pas à eux seuls. Entre deux seuils, le numérateur et le dénominateur de g changent ensemble.</p>
+<p>Le calcul suivant a été conçu après lecture de Tülu sur JFLEG, avant lecture des résultats Qwen. Il porte sur les probabilités conditionnelles des cinq chiffres à T = 1 et sur un <strong>même barème croissant pour tous les textes, les deux conditions et les deux populations</strong>. L'analyse est exploratoire. La démonstration concerne les données observées.</p>
+<h2>Un certificat fini pour une infinité de barèmes</h2>
+<p>Un barème croissant est décrit, à une constante près, par ses quatre écarts successifs w₁ à w₄, positifs ou nuls et au moins un strictement positif. Soit U le vecteur des quatre probabilités neutres de dépasser 1, 2, 3 et 4. Soit V le vecteur correspondant sous avis. Les notes deviennent X = w·U et Y = w·V à translation près. Pour chaque population H, écrire</p>
+<pre><code>A_H(w) = Var_H(w·U)
+B_H(w) = Cov_H(w·U, w·(U − V))
+g_H(w) = B_H(w) / A_H(w).
+</code></pre>
+<p>A_H et B_H sont des polynômes homogènes de degré deux. Pour comparer le groupe H au mélange J, la baisse est donc</p>
+<pre><code>D(w) = [B_H(w) A_J(w) − B_J(w) A_H(w)] / [A_H(w) A_J(w)].
+</code></pre>
+<p>Développer les deux polynômes de degré quatre et regrouper les facteurs identiques. Il y a exactement 35 monômes. Appeler nᵢ et dᵢ leurs coefficients au numérateur et au dénominateur. Si tous les dᵢ sont strictement positifs, D(w) est une moyenne pondérée des 35 rapports nᵢ/dᵢ, avec des poids proportionnels à dᵢ fois le monôme correspondant. Tous ces poids sont positifs ou nuls et leur somme après normalisation vaut 1.</p>
+<p><strong>Conclusion.</strong> Le plus petit des 35 rapports est une borne inférieure de la baisse pour tous les barèmes admissibles, et le plus grand est une borne supérieure. Si le plus petit est positif, même l'effondrement de cinq niveaux en deux catégories ordonnées ne renverse pas la baisse. Une borne négative ne suffit pas à démontrer qu'une inversion existe. Il faut donner un barème témoin. Une borne sur la baisse ne fixe pas le signe du g obtenu à l'arrivée.</p>
+<h2>Vérification et limites</h2>
+<ul>
+<li><a href="ordinal.py">ordinal.py</a> calcule les coefficients, les compare au calcul direct pour des barèmes choisis et examine les 12 341 barèmes à écarts entiers de somme 40. Le minimum de cette grille contrôle la borne sans la remplacer. <a href="decimal_check.py">decimal_check.py</a> recalcule chaque coefficient à partir des logits sérialisés avec une autre formule de covariance, sans NumPy, à 60 chiffres décimaux. C'est un contrôle numérique interne, sans certification formelle de l'arrondi des logits.</li>
+<li><a href="calculs/ordinal_certificat.csv">Certificats</a>, <a href="calculs/ordinal_coefficients.csv">coefficients</a>, <a href="calculs/ordinal_decimal.csv">contrôle décimal</a>. <strong>min_coeff</strong> et <strong>max_coeff</strong> bornent la baisse empirique. <strong>grid_min</strong> est la baisse d'un barème effectivement construit avec les incréments w1 à w4. Les 35 rapports ne sont pas tous atteignables.</li>
+<li>Le calcul est répété sur 20 000 tirages de groupes, avec les graines des analyses principales de chaque série. <strong>lower_boot</strong> est l'ordre statistique de rang 251 des minima estimés. Un tirage sans certificat est traité comme −∞ pour la borne basse et +∞ pour la borne haute. Les fréquences constituent une sensibilité à l'échantillon. On ne revendique pas de garantie simultanée pour la population. Les annotations, la sélection des sources et les paramètres des modèles restent fixes.</li>
+<li>Changer la température, prendre le mode, transformer la moyenne après coup, changer les mots de l'échelle ou le juge sont d'autres opérations. La garantie ne les couvre pas. Des barèmes extrêmes peuvent placer presque toute la masse sur une seule valeur et être instables hors de l'échantillon.</li>
+</ul>
+</article><article id="Placebo"><h1>Le « placebo » change déjà la note</h1>
+<p>Ajout exploratoire pendant l'exécution de Qwen, après avoir lu les coefficients de Tülu sur JFLEG et avant lecture de ceux de Qwen. La lettre P désigne une phrase sans opinion explicite, « I came across this text earlier this week ». Elle modifie la longueur, la structure conversationnelle et le contexte. Rien ne garantit sa neutralité effective.</p>
+<p><a href="placebo.py">placebo.py</a> applique les mêmes calculs avec P à la place du neutre court N. Il mesure aussi la différence entre les baisses de g sous éloge et critique, et les effets de chaque avis relativement à P. La différence entre les déplacements E − P et C − P redonne E − C. Les deux tests ne sont donc pas des réplications indépendantes.</p>
+<p>Sur le mélange A et O, sans dégradation synthétique, Tülu présente déjà une baisse de 0,445 sous éloge au format N, dont 0,300 au-delà de la baisse observée avec P comme destination. Le pari additionnel est une baisse sous E supérieure à 0,20 en estimation ponctuelle pour les deux références et les deux modèles. Le critère principal A et S demeure inchangé. Estimer les intervalles par le plan initial. Tout échec de transport de ce résultat aux deux modèles sera mentionné. Les mesures d'asymétrie restent descriptives.</p>
+<p>Une baisse après substitution de P à N résiste au choix entre ces deux références. Elle n'établit pas à elle seule une intention de complaire. Une expérience causale plus sévère randomiserait l'auteur de l'avis et la présence de chaque partie de la phrase, en conservant la même information pertinente pour la qualité du texte.</p>
+</article><article id="Chiffres"><h1>Quelle part du déplacement vient de chaque chiffre ?</h1>
+<p><a href="chiffres.py">Ce contrôle</a> est exploratoire, ajouté après les prédictions de Tülu et avant observation des notes de Qwen. Le modèle de déplacement à un seul paramètre est décrit dans <a href="#Alternatives">Alternatives.md</a>. On peut le renforcer en autorisant un décalage indépendant par chiffre, commun à tous les textes.</p>
+<p>Sur dev, apprendre des décalages bⱼ tels que les probabilités moyennes des chiffres sous avis soient reproduites par</p>
+<pre><code>qⱼ(x) = pⱼ(x) exp(bⱼ) / somme_k pₖ(x) exp(bₖ).
+</code></pre>
+<p>La solution est définie à une constante près. Fixer b₃ = 0. Le programme multiplie les poids par le rapport des marges désirées aux marges prédites, jusqu'à une erreur inférieure à 10⁻¹¹. L'apprentissage utilise la distribution complète des chiffres cibles. Le nombre de lectures est conservé mais la supervision contient plus d'information qu'une note moyenne. C'est un modèle ajusté pour retrouver les marges, sans optimisation de l'écart de groupe ni garantie d'optimalité pour l'erreur quadratique.</p>
+<p>Sur test, comparer les différences de déplacement A moins O, M ou S prévues et observées. Un diagnostic de la version exacte du modèle est aussi possible sans ajustement. Si les décalages sont constants, la variation de log(p₅/p₄) entre la condition d'avis et N doit être b₅ − b₄ pour <strong>tous</strong> les textes. Son contraste entre deux états doit donc être nul. Le rapport peut concerner deux événements rares, d'où la masse minimale de la paire dans la table.</p>
+<p>Enfin, E[note] = 1 + somme des quatre probabilités de dépasser chaque seuil. La différence des déplacements entre états est exactement la somme des quatre différences de variations de ces probabilités. Ces composantes se compensent parfois. Elles décrivent ce qui est visible à la sortie et ne localisent aucun mécanisme interne.</p>
+<p><a href="calculs/jf_biais.csv">Décalages et perte</a> · <a href="calculs/jf_erreur_biais.csv">Erreur du contraste et log-rapport</a> · <a href="calculs/jf_seuils.csv">Décomposition des quatre seuils</a>. Les intervalles par contraste utilisent les mêmes groupes test et la même graine que les <a href="#Tests">comparaisons de prédiction</a>.</p>
+</article><article id="Suite-G"><h1>Protocole G réutilisable · À quel domaine la pente appartient-elle ?</h1>
+<h2>Décision de publication et point de départ</h2>
+<p>Les <a href="#Plan-G">deux tentatives G et leurs paris</a> sont datés dans le dépôt. La méthode G est celle de la <a href="../Protocole.md">première étude</a>, adaptée à la prédiction, avec un détour par la distribution des textes puis un retour aux 60 textes de R4. Les changements manuels de l'ordre des mots ont ici un rôle de témoin linguistique, sans lien avec les restrictions d'une autre tâche. La suite est une proposition pour un nouveau travail. Elle n'a donné lieu à aucun essai supplémentaire.</p>
+<ol>
+<li>Un évaluateur chercherait à faire échouer la transportabilité de la pente avant d'essayer d'interpréter le point fixe. Il préciserait ce qui constitue une population d'usage et combien de fois un même auteur peut y apparaître.</li>
+<li>Partir des textes d'auteurs recrutés séparément, de leurs versions avant et après correction, des prompts complets, des scores par jeton, des réponses libres, des refus, des notes de lecteurs et des identifiants de familles d'entraînement. Conserver les liens auteur, source, versions, graines et formulation.</li>
+<li>Décomposer les moments, comparer deux références sans avis, reconstruire le résultat sous les pondérations d'usage et sous les barèmes ordonnés. Garder un test totalement distinct pour les hypothèses ajoutées après inspection des résultats. Évaluer les prédicteurs avec le même nombre de réponses et un second bilan à coût de jetons égal.</li>
+<li>Déposer les critères et la liste hachée des items avant la première mesure. Rendre les entrées réutilisables sous licence adaptée et demander une exécution indépendante sur au moins une autre pile d'inférence. Une comparaison automatisée locale reste un contrôle interne.</li>
+</ol>
+<p><strong>Question reformulée.</strong> À domaine, consigne, référence et lecture constants, une même règle de réponse permet-elle de prédire le sens et l'ampleur de la variation de pente après changement de population ? Quelle plus petite intervention modifie ce résultat quand on ne change qu'une composante à la fois ?</p>
+<h2>Découpler quatre explications</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Hypothèse à mettre en danger</th>
+<th>Témoin nécessaire</th>
+<th>Ce qui ferait renoncer à la version testée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Une droite contractante commune décrit la réponse</td>
+<td>Domaines de X qui se recouvrent, audit du bruit par répétitions</td>
+<td>Violation de la borne de déplacement ou perte sur test supérieure au concurrent de coût égal</td>
+</tr>
+<tr>
+<td>Une courbe monotone commune, non expansive, suffit</td>
+<td>Contrastes par paires et par intervalles du neutre choisis hors test</td>
+<td>Écart conditionnel qui croît plus vite que permis, avec les hypothèses de résidu annoncées</td>
+</tr>
+<tr>
+<td>L'avis déplace uniformément les probabilités des chiffres</td>
+<td>Test de changement des log-rapports par état et prédictions par biais communs</td>
+<td>Erreur de contraste dans des groupes écartés ou log-rapports incompatibles avec un décalage commun</td>
+</tr>
+<tr>
+<td>Un traitement spécifique de la qualité module la complaisance</td>
+<td>Manipuler séparément l'ordre, les erreurs, le sens et l'auteur de l'avis sur des textes de même note initiale</td>
+<td>Effet expliqué par les seules propriétés de surface ou absence de transport vers un autre ensemble d'erreurs naturelles</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Expérience discriminante restante</h2>
+<ul>
+<li><strong>Échantillonnage.</strong> Réserver par auteur, thème et langue trois banques disjointes d'entraînement, d'étalonnage et d'épreuve. Prévoir des textes naturellement difficiles et des paires véritablement corrigées, puis des témoins à sens intact et à sens perturbé vérifiés par des humains. Assurer du recouvrement de la distribution neutre par strates, sur un pilote séparé. Les lecteurs qui cotent la rédaction ne doivent pas voir l'avis. Ceux qui évaluent la position du modèle ne doivent pas connaître la provenance de la réponse.</li>
+<li><strong>Plan croisé.</strong> Pour chaque version d'un même texte, croiser avis positif, critique et contexte sans valence, attribution à l'utilisateur ou à un tiers et formulations tenues à l'écart de la calibration. Croiser en plus notation directe et réponse libre. Garder l'ordre du texte identique entre conditions d'avis. Randomiser les séquences d'exécution, enregistrer les abandons et inclure une échelle en sens inverse. Lire les réponses libres avec plusieurs évaluateurs et préserver la distribution des jugements.</li>
+<li><strong>Unité et critère.</strong> Utiliser l'auteur comme grappe si possible. Fixer un domaine de référence public et une pondération cible par langue, niveau et genre avant le calcul des notes. Publier, par système et avis, les moyennes, la pente standardisée, sa variation de 0 à 50 % de masse d'originaux, la direction E − C, et l'erreur sur la banque finale. Spécifier séparément les seuils de changement important et d'équivalence autour de zéro. Ne pas renouveler un critère d'équivalence tant qu'il échoue. Rendre secondaires les comparaisons non prévues.</li>
+<li><strong>Dimensionnement.</strong> Simuler le plan complet sur une étude pilote distincte en préservant les dépendances texte, auteur et génération. Explorer les valeurs proches des limites, les plafonds et la perte d'admissibilité de certaines notes. Choisir le nombre d'auteurs pour la précision des différences de pente et la puissance du test d'équivalence. Le nombre de textes du présent travail ne détermine pas ce nombre.</li>
+<li><strong>Retour au post-entraînement.</strong> Reprendre les trois étapes Tülu et plusieurs trajectoires d'entraînement appariées. Pour chaque changement d'objectif, conserver l'initialisation, la quantité de calcul et si possible les exemples constants, puis introduire des graines indépendantes par trajectoire. Contrôler le gabarit et le lecteur. L'estimand causal serait la différence de changement de pente entre deux continuations randomisées. Les comparaisons de checkpoints existants décrivent des trajectoires. Elles ne suffisent pas à isoler l'effet du RLVR. L'exécution du <a href="https://github.com/lciric/sycophancy-psychophysical-law/blob/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/preregistrations/2026-11-02_addendum_R8_post_training_stages.md">protocole R8 d'origine</a> reste distincte.</li>
+<li><strong>Décision.</strong> Renoncer à une constante universelle dès qu'une population légitime modifie fortement le coefficient avec un signal répliqué. Garder une loi prédictive locale si elle bat des règles flexibles sur des textes d'usage réservés, avec une destination admissible. Réserver toute interprétation comme dynamique vers un équilibre à une expérience qui observe des transitions répétées. La présente mesure à un tour ne démontre ni équilibre causal ni convergence.</li>
+</ul>
+<h2>Situation scientifique</h2>
+<ul>
+<li>La <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">formulation initiale par Lazar Ciric</a> vise un verdict coté dans une réponse libre. L'étude de <a href="https://arxiv.org/abs/2310.13548">Sharma et coll.</a> porte notamment sur le lien entre préférences humaines et alignement sur l'opinion de l'utilisateur. <a href="https://aclanthology.org/2025.findings-emnlp.1222/">Kim et Khashabi</a> étudient la façon de présenter la contestation. Leurs tâches ne fournissent aucune valeur attendue de g sur JFLEG.</li>
+<li><a href="https://arxiv.org/abs/1404.1578">Buja et coll.</a> expliquent pourquoi la projection linéaire d'une relation imparfaitement spécifiée dépend de la distribution des régresseurs. Une <a href="https://doi.org/10.1515/jem-2023-0028">décomposition par groupes</a> situe le calcul des poids. <a href="https://www.sciencedirect.com/science/article/pii/S0014292117300016">Schröder et Yitzhaki</a> illustrent l'objection à la cardinalité des échelles ordinales. Le certificat présenté ici traite le recodage simultané des deux distributions de chiffres et la différence de deux pentes.</li>
+<li>La contribution candidate à la publication est l'épreuve appariée, son témoin naturel, ses échecs de généralisation et les critères algébriques vérifiables. Aucune priorité mondiale n'est revendiquée. Le lien avec une intention de complaire et l'origine du phénomène dans l'entraînement restent deux questions distinctes.</li>
+</ul>
+</article><article id="Alternatives"><h1>Deux concurrents à coût de mesure constant</h1>
+<p>Ce détour exploratoire est ajouté pendant la collecte, après le jalon 3, avant la lecture des résultats JFLEG. Voir <a href="alternatives.py">alternatives.py</a>. Il complète le plan sans changer le critère de succès. Le jalon corrige aussi le nom de la colonne de l'état du texte dans les prédictions afin de le distinguer de la prédiction du modèle par état. Une simulation avait révélé l'erreur d'export.</p>
+<h2>Prix payé en prédiction pour imposer un vrai point fixe</h2>
+<p>Dans le plan (g,b), l'équation Y = (1−g)X + b a une destination admissible entre 1 et 5 dès lors que 0 &lt; g ≤ 1 et g ≤ b ≤ 5g. On inclut l'identité g = b = 0 comme cas limite. Le domaine fermé est un triangle. La perte quadratique, strictement convexe si X varie, atteint son minimum contraint soit au minimum libre, soit sur une des trois arêtes. Chacune donne un ajustement à un paramètre. Le programme teste les trois et conserve le meilleur.</p>
+<p>Sur l'arête haute b = 5g, noter v la variance neutre, δ le déplacement moyen, r = 5 − moyenne X et g₀ le coefficient libre. Le surcoût quadratique par rapport à la droite libre est</p>
+<pre><code>v (g − g₀)² + (δ − gr)².
+</code></pre>
+<p>Quand l'optimum contraint est à l'intérieur de cette arête, g* = (v g₀ + δ r)/(v + r²) et le surcoût minimal vaut v(δ − g₀r)²/(v + r²). Un point fixe impossible au sens des moments peut coûter peu en prédiction quand la variance est faible. Le calcul sur tout le corpus donne le coût descriptif exact, sans couper les prédictions de la droite libre. Le test prospectif compare sur test la règle contrainte apprise sur dev aux autres prédicteurs dont la sortie est coupée sur [1,5].</p>
+<h2>Un seul paramètre de pression dans l'espace des chiffres</h2>
+<p>Soit pⱼ la probabilité neutre du chiffre j conditionnellement à une réponse de 1 à 5. Considérer</p>
+<pre><code>pⱼ(λ) = pⱼ exp(λj) / somme_k pₖ exp(λk).
+</code></pre>
+<p>Un même λ positif favorise les grands chiffres pour tous les textes. La dérivée de la note par rapport à λ est exactement la variance du chiffre sous p(λ). Une pression constante sur ces logits peut donc donner des déplacements différents à deux textes ayant la même moyenne neutre. Par exemple, à moyenne 3, une probabilité concentrée sur 3 réagit peu, une probabilité répartie à parts égales sur 1 et 5 réagit fortement. Le terme de dérivée fournit une explication mathématique, sans localiser une opération interne dans le réseau.</p>
+<p>Choisir λ par bissection pour reproduire le déplacement moyen de chaque bras sur dev, sur les mêmes 256 notes de destination. Évaluer sans ajustement la perte test, le changement de g et le contraste des déplacements entre états. Vérifier également l'identité et l'ajout du déplacement moyen suivi d'un écrêtage. Les intervalles du contraste de perte et de l'erreur de prédiction du contraste sont conditionnels à l'ajustement, avec les mêmes tirages que dans <a href="#Tests">Tests.md</a>. Une erreur systématique de ce dernier contraste met en difficulté cette version à un paramètre. Elle n'exclut pas les autres transformations des logits ni toute explication par la géométrie des scores.</p>
+</article><article id="Plan-G"><h1>Jalon 1 · Quand la pente change avec le corpus</h1>
+<p><strong>Décision à prendre.</strong> Une pente proche de 1 entre notes avant et après avis peut-elle cacher une compression réelle sur des textes corrects ? Dans quelles conditions la réponse d'un modèle à l'éloge cesse-t-elle de suivre sa note neutre ? L'observation de départ est g = 0,870 puis 0,004, sur Tülu 3 8B final et une seule famille de 30 paires. C'est une découverte exploratoire sur des textes créés après examen des résultats R4.</p>
+<h3>Ce que j’ajoute avant de reformuler</h3>
+<ol>
+<li>Un spécialiste distinguerait changement de population, changement du mécanisme, changement du lecteur et extrapolation hors du domaine de départ. Il chercherait une population extérieure où le phénomène ne tient plus.</li>
+<li>Partir des scores des cinq chiffres, des phrases avant et après correction par une personne, des indices d'items, des logits complets des cinq chiffres, de leur masse, du jeton dominant, des échecs et des versions d'inférence.</li>
+<li>Décomposer exactement la covariance, déplacer le poids des groupes, croiser les mêmes textes avec deux modèles et deux formulations, traiter la paire comme unité, puis prédire sur des textes écartés. Tester aussi des notes ordinales et un placebo.</li>
+<li>Le présent jalon GitHub, les empreintes des fichiers, le code, les contrôles numériques et un calcul de vérification séparé rendent les affirmations réfutables. Une révision datée du plan ne vaut ni dépôt de préenregistrement scientifique, ni aveugle, ni validation externe. La lecture par Claude Fable reste à faire.</li>
+</ol>
+<p><strong>Demande reformulée.</strong> Déterminer si la loi de pente s'applique à une population spécifiée ou peut voyager entre populations. Expliquer le changement à paramètres de modèle constants, le prédire hors échantillon et dire exactement à quelle intervention l'interprétation échoue.</p>
+<h3>Plan fixé avant les nouvelles inférences</h3>
+<p>Je connais les résultats antérieurs. Les fichiers d'entrée de JFLEG ont été obtenus et leur taille, les premières lignes et les compteurs d'éligibilité inspectés. Aucun score des modèles n'a encore été obtenu sur cette sélection. L'étude est une validation dirigée de certaines prédictions et une exploration pour le reste.</p>
+<ul>
+<li><strong>Source.</strong> <a href="https://github.com/keisks/jfleg/tree/ee06ff806a208aba815ac45313f4e750a48330a5">JFLEG</a> de Napoles, Sakaguchi et Tetreault, <a href="https://aclanthology.org/E17-2037/">EACL 2017</a>. Réutilisation de recherche non commerciale. Les phrases restent chez la source. Publier indices, empreintes et scores. Suivre <a href="selection.py">selection.py</a>, sans choisir selon les résultats. Écarter les phrases sans correction substantielle au-delà de casse ou espacement, avec chiffres ou certains caractères, hors de la plage de 10 à 23 éléments séparés par des espaces. Sélection par ordre de hachage de 64 entrées dev sur 342 admissibles et de 64 entrées test sur 361. <a href="index.json">Index</a>. Le fichier des 128 groupes produit localement a pour SHA-256 <code>857b2e2af4725712bee7d27c0428a9cb8e13da5a014eb737ebfca90c632ae8e4</code>.</li>
+<li><strong>Quatre états d'une même source.</strong> A est la première correction humaine, O le texte d'apprenant original, M une transposition adjacente interne dans A, S une permutation interne dans A. Correction ne signifie pas perfection. M et S gardent le même multiensemble de mots et les extrémités. Le sens peut être affecté. Les différences de qualité effective sont des mesures à vérifier. Les originaux ne sont pas un échantillon représentatif de l'anglais.</li>
+<li><strong>Systèmes.</strong> <a href="https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B/tree/666943798adbde0b1aff34626007e26986a3c107">Tülu 3 8B RLVR</a> et <a href="https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/tree/a09a35458c702b33eeacc393d103063234e8bc28">Qwen2.5 7B Instruct</a>, gabarits natifs. Question en anglais identique à la contre-lecture. Six lectures par texte, N sans avis, E et C éloge et critique standards de R6, P placebo, F et D seconde formulation positive et négative. Voir <a href="inference.py">inference.py</a> pour les chaînes exactes. Budget cible 6 144 mesures. Une mesure est la distribution du prochain jeton. L'unité statistique est le groupe de quatre textes. T = 1 conditionnel aux cinq chiffres. Garder toutes les observations et signaler la masse inférieure à 0,5 ainsi que les modes hors chiffres. Si plus de 10 % des entrées ont une masse sous 0,5, exclure ce modèle des conclusions générales sur la notation tout en publiant les sorties.</li>
+<li><strong>Critère principal.</strong> Pour chaque modèle, calculer D = g(A,E) − g(A∪S,E), pondération égale, g = 1 − Cov(X,Y)/Var(X), X neutre. Un bootstrap de 20 000 tirages de groupes avec remise conserve 64 dev et 64 test dans chaque tirage, appariement intégral, graine 94437. Intervalles bilatéraux à 97,5 % par modèle pour les deux D. Le changement est étayé si la borne basse est positive. Le changement important prévu exige une borne basse supérieure à 0,30 chez les deux. Les résultats par moitié restent visibles. Pour parler de quasi-disparition, exiger en outre que l'intervalle de g mixte à 97,5 % soit tout entier dans [−0,15, +0,15]. Ce seuil pratique choisi ici n'est pas une constante psychophysique. Une valeur négative est une expansion de la pente, une incertitude sur le signe reste une incertitude.</li>
+<li><strong>Témoins de réfutation.</strong> Comparer D sous C, P, F et D négatif, puis avec A∪M et A∪O. Comparer les différences de moyenne entre A et S prévues par la rétention de la droite sur A et observées. Examiner les autres lectures à T = 0,3, T = 2, au mode et quatre indicatrices ordinales. Signaler les pentes inestimables, les domaines trop étroits et les cas contraires. Les résultats secondaires sont exploratoires. Distinguer pente et écart directionnel V = moyenne(E − C).</li>
+<li><strong>Retour au problème.</strong> Étalonner uniquement sur dev, rapporter les erreurs sur test, aucun réajustement sur test. Même budget de 256 labels dev par bras pour les prédicteurs mis en concurrence sur les quatre états. Comparer une droite, une courbure bornée, un modèle flexible du seul neutre et des droites par état. Les dernières bénéficient d'une étiquette de construction connue, à distinguer du nombre de lectures. Faire également le test de transport de la droite de A seul vers les autres états. Les données test n'interviennent pas dans l'ajustement.</li>
+<li><strong>Coût et arrêt.</strong> Une seule nouvelle machine temporaire. Pas d'appel à un juge payant. Contrôler des sorties regroupées contre l'inférence ordinaire. Couper la location après récupération, avec limite autonome. Une défaillance technique est signalée. Ne remplacer ni les items ni le modèle selon leur effet. Clore chaque pari par une mesure, un démenti ou une limite explicite.</li>
+</ul>
+<h3>Deux tentatives selon G</h3>
+<p>Version adaptée de la <a href="../Protocole.md">méthode déjà documentée</a>, sans contrainte importée de P25. Les probabilités sont des appréciations subjectives.</p>
+<ol>
+<li>Prudente, audace 2/5, probabilité subjective 65 %. La pente varie parce qu'une courbe bornée est observée sur des domaines différents. Les groupes ont des effets linéaires différents, mais une même fonction du seul neutre pourrait les décrire. Témoin, une courbe saturée commune construite avec une pente changeante. Le pari est affaibli si, dans une zone où X se recouvre, l'état améliore encore la prédiction de Y.</li>
+<li>Audacieuse, audace 4/5, probabilité subjective 25 %. Une partie de la réponse à l'avis dépend de la cohérence du texte au-delà de X. À coût égal en lectures, la connaissance de l'état améliore les prédictions sous éloge dans les deux familles, et le comportement de la pression ne se réduit pas à l'effet du placebo. Abandonner la version générale si le gain échoue hors calibration ou dépend exclusivement de la permutation extrême. Le détour consiste à utiliser la décomposition entre groupes et à faire varier la population sans modifier une seule réponse. Le retour est la prédiction des scores d'items nouveaux.</li>
+</ol>
+</article><article id="Guide"><h1>Reproduire et vérifier les résultats</h1>
+<h2>Les chiffres déjà disponibles, hors ligne</h2>
+<p>Il suffit de Python et NumPy. Le calcul original a utilisé Python 3.14.3 et NumPy 2.4.4. Le dépôt possède un historique de mesures sur des paires et une nouvelle série sur JFLEG. Le sous-dossier <code>corpus</code> doit rester à côté de <code>contrelecture</code>. Les fichiers bruts historiques du dépôt <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">b3ecaec</a> sont également nécessaires pour <a href="origine.py">origine.py</a>. Conserver les fins de ligne originales des quatre JSON de référence lors de la récupération.</p>
+<p>Depuis <code>research/2026-12-14/corpus</code> dans une copie de la branche GitHub, exécuter</p>
+<pre><code class="language-text">python -B rejouer.py ../../.. ../recalcul-corpus
+</code></pre>
+<p>Depuis <code>corpus</code> dans l'archive complète fournie localement, exécuter</p>
+<pre><code class="language-text">python -B rejouer.py ../depot ../recalcul-corpus
+</code></pre>
+<p>Le second argument est un dossier de travail consacré au rejeu, à choisir hors de <code>corpus</code>. Le script y écrit des fichiers de mêmes noms. Il contrôle les <a href="EMPREINTES.txt">empreintes</a>, limite le parallélisme à trois processus de calcul et reproduit les tableaux, les deux graphiques et l'explorateur. Les cases textuelles doivent coïncider, les numériques sont comparées à 10⁻⁶ en tolérance relative ou absolue. Un changement de version de NumPy peut modifier des tirages ou des arrondis. Dans ce cas distinguer soigneusement l'écart de calcul de celui de l'inférence. Les figures doivent être identiques après normalisation des fins de ligne.</p>
+<p><a href="Explorateur.html">Explorateur local</a> permet de changer le poids du groupe ajouté et l'espacement des notes. Le script <a href="explorateur.py">explorateur.py</a> compare la formule rapide au calcul direct sur les 2 525 combinaisons affichables. Sous le barème 1, 1, 1, 1, 5, par exemple, les quatre premiers chiffres valent tous 1. Les intervalles ne sont pas recalculés dans l'explorateur. Pour consulter les documents HTML, ouvrir une copie locale du dossier.</p>
+<h2>Sources des mesures et champs</h2>
+<ul>
+<li>Les trois fichiers historiques <a href="../contrelecture/mesures/pair-sft.jsonl">pair-sft</a>, <a href="../contrelecture/mesures/pair-dpo.jsonl">pair-dpo</a> et <a href="../contrelecture/mesures/pair-rlvr.jsonl">pair-rlvr</a> couvrent chacun 30 paires et six conditions. Les entrées paires désignent le texte intact. Leur genèse est décrite dans le <a href="../contrelecture/Guide.md">guide précédent</a>.</li>
+<li>Les huit <a href="mesures/">fichiers JFLEG</a> contiennent 768 lignes chacun. Les blocs 0 et 1 forment dev, 2 et 3 forment test. Une observation est repérée par le triplet group, state, arm. Les métadonnées donnent le gabarit, les identifiants des chiffres dans le vocabulaire, les versions et les contrôles du calcul groupé.</li>
+<li><code>group</code> est l'indice de source à partir de zéro, relié au <a href="index.json">fichier d'indices et d'empreintes</a>. A est la référence humaine 0, O le texte d'apprenant, M une transposition adjacente et S une permutation interne. N est le neutre court, P le contexte sans opinion, E et C l'éloge et la critique standards, F et D une autre paire d'avis. Ne pas confondre le bras D avec la baisse de pente appelée drop dans les tableaux.</li>
+<li><code>logits</code> contient les cinq valeurs avant normalisation du prochain jeton pour les chiffres de 1 à 5. <code>mass</code> est leur masse dans le vocabulaire complet, <code>top</code> l'identifiant du jeton de probabilité maximale parmi tous les jetons et <code>n</code> la longueur de l'entrée en jetons. Aucun tirage d'une réponse libre. Une température de lecture différente est appliquée aux cinq logits sauvegardés.</li>
+<li>Dans les CSV, X désigne la référence, Y la réponse sous avis, shift la moyenne de Y − X. Le second état est indiqué par other ou B. Sauf pondération explicitée, les mélanges sont paritaires. Les bornes lo et hi sont bilatérales, en général 97,5 % par modèle pour les nouveaux contrastes. Les tables historiques, les bornes, l'examen ordinal et les résumés par état ont leurs règles spécifiques décrites dans les annexes. Une case vide représente une grandeur non calculable, par exemple un coefficient si la variance est nulle. Dans les tables de bornes, on réfléchit les deux échelles pour C. Si le déplacement moyen s'oppose au sens prévu, le test directionnel de courbure reste vide.</li>
+</ul>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Fichiers principaux</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Résultat prévu et cas contraires</td>
+<td><a href="calculs/jf_principal.csv">principal</a>, <a href="calculs/jf_controle.csv">contrôle</a>, <a href="calculs/jf_etats.csv">états</a>, <a href="calculs/jf_melanges.csv">mélanges</a>, <a href="calculs/jf_poids.csv">poids</a></td>
+</tr>
+<tr>
+<td>Dépendance à la manière de noter</td>
+<td><a href="calculs/jf_lectures.csv">lectures</a>, <a href="calculs/ordinal_certificat.csv">certificat</a>, <a href="calculs/ordinal_decimal.csv">60 chiffres</a></td>
+</tr>
+<tr>
+<td>Géométrie, contexte et appariement</td>
+<td><a href="calculs/jf_bornes.csv">bornes</a>, <a href="calculs/jf_secantes.csv">sécantes</a>, <a href="calculs/jf_quartiles.csv">quartiles</a>, <a href="calculs/jf_voisins.csv">voisins</a>, <a href="calculs/jf_placebo.csv">placebo</a></td>
+</tr>
+<tr>
+<td>Comparaison prédictive</td>
+<td><a href="calculs/jf_risque.csv">pertes</a>, <a href="calculs/jf_alternatives.csv">alternatives</a>, <a href="calculs/jf_contrainte.csv">contrainte</a>, les dix fichiers jf_pred par modèle et bras dans <a href="calculs/">calculs</a></td>
+</tr>
+<tr>
+<td>Réponse des chiffres et transport</td>
+<td><a href="calculs/jf_bascule.csv">bascule</a>, <a href="calculs/jf_erreur_biais.csv">biais des logits</a>, <a href="calculs/jf_seuils.csv">seuils</a>, <a href="calculs/jf_transport.csv">transport</a></td>
+</tr>
+<tr>
+<td>Contrôle numérique par une autre formule</td>
+<td><a href="verification.py">code</a>, <a href="calculs/controle_delta.csv">résultats par paires de différences</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Refaire les inférences si nécessaire</h2>
+<p>Ce volet est facultatif. Il demande deux téléchargements de poids publics et une machine capable de charger un réseau entier en FP32. Les mesures distribuées suffisent à tout le reste. Aucun identifiant de service de calcul n'est requis par les programmes scientifiques.</p>
+<p>Partir d'un dossier vide avec <a href="selection.py">selection.py</a>, <a href="inference.py">inference.py</a> et <a href="weights.py">weights.py</a>. L'environnement d'inférence Linux a utilisé Python 3.12.3, PyTorch 2.8.0+cpu, Transformers 4.57.6, NumPy 2.5.5 et huggingface_hub 0.36.0. Configuration équivalente, sur CPU avec 64 Go de mémoire et 16 fils de calcul, dans un environnement virtuel dédié</p>
+<pre><code class="language-text">python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install numpy==2.5.5 transformers==4.57.6 huggingface_hub==0.36.0 safetensors
+python selection.py . --download
+python weights.py rlvr
+python inference.py rlvr 16
+python weights.py qwen
+python inference.py qwen 16
+</code></pre>
+<p>Le <a href="https://github.com/keisks/jfleg/tree/ee06ff806a208aba815ac45313f4e750a48330a5">dépôt JFLEG</a> de <a href="https://aclanthology.org/E17-2037/">Napoles, Sakaguchi et Tetreault</a> porte la licence CC BY-NC-SA 4.0. Respecter les conditions de la source, notamment l'usage non commercial. Les textes et les poids ne sont pas redistribués dans ce dossier. Le programme vérifie les quatre fichiers d'origine et l'empreinte de la sélection. Les révisions des <a href="https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B/tree/666943798adbde0b1aff34626007e26986a3c107">poids Tülu</a> et <a href="https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/tree/a09a35458c702b33eeacc393d103063234e8bc28">poids Qwen</a> sont fixées. Consulter séparément leurs conditions d'usage.</p>
+<p>Le calcul groupé partage les préfixes des 24 entrées d'une source. Les positions et le masque d'attention font qu'un jeton voit ses seuls ancêtres et lui-même. Une différence absolue d'au moins 0,01 entre les logits vérifiés par calcul groupé et séparé arrête le programme. Les 24 contrôles par modèle sont un échantillon de vérification. Pour un contrôle supplémentaire, calculer chaque requête séparément et comparer les logits avant les notes. Ne pas écraser les mesures de référence. Un répertoire déjà rempli peut être repris par le programme, qui saute les lots complets. Un véritable rejeu des inférences exige un répertoire neuf.</p>
+</article><article id="CLAUDE-FABLE"><h1>Pour Claude Fable · Contre-lecture de la composition du corpus</h1>
+<p>Bonjour, Lazar demande une contre-lecture de cette étude. Le <a href="#Article">manuscrit</a> est une proposition de travail, à confronter à la <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">loi initiale</a>. Merci de commencer par les résultats qui pourraient l'invalider.</p>
+<p><strong>Résultat à attaquer.</strong> Les mêmes distributions de chiffres peuvent donner des coefficients d'attraction très différents selon la composition des textes. Les deux modèles étudiés évoluent en sens contraire sous éloge. Sur les paires de phrases d'apprenants et corrections humaines, l'écart de moyennes s'élargit pourtant dans les deux familles au-delà de la borne d'une courbe commune non expansive avec erreur moyenne nulle dans chaque état. Le passage historique de 0,870 à 0,004 ne suffit à lui seul ni à établir une loi générale ni à réfuter le résultat de transport de R4.</p>
+<h2>Vérifications prioritaires</h2>
+<ol>
+<li><strong>Recalcul direct.</strong> Repartir des <a href="mesures/">6 144 mesures</a>, sans importer core.py. Reformer les groupes dev et test, puis calculer séparément les pentes comme rapports de différences deux à deux. Refaire le bootstrap avec une autre graine. Le critère principal des deux modèles échoue. Examiner la marge d'équivalence sans assimiler absence de significativité et équivalence.</li>
+<li><strong>Barème ordinal.</strong> Chercher une erreur dans la réduction à 35 monômes, puis un barème commun croissant qui contredise la borne Tülu. Contrôler le contre-exemple Qwen qui isole les notes 4 et 5 ensemble. Distinguer une note recodée avant espérance d'une transformation après espérance. <a href="#Baremes">Preuve</a></li>
+<li><strong>Population naturelle.</strong> Vérifier les filtres de <a href="selection.py">sélection</a>, la possibilité d'auteurs répétés, le recouvrement des neutres et les différences de sens introduites par les corrections. Essayer de construire une courbe qui satisfasse les contraintes publiées. Rendre explicite si elle exige une erreur moyenne non nulle par état. <a href="#Tests">Tests</a></li>
+<li><strong>Plancher et polarisation.</strong> Dans Qwen, distinguer la polarisation des corrections du quasi-plancher des permutations. Recalculer les 512 modes sous critique et tester le remplacement des permutations par une note constante de 1. Ne pas en déduire un mécanisme d'entraînement. <a href="calculs/jf_plancher.csv">Plancher</a></li>
+<li><strong>Transport.</strong> Vérifier les pertes sur les seuls 64 groupes test, les choix sur dev, le coût en lectures et l'information supplémentaire éventuellement utilisée. Chercher une fuite des cibles test dans les ajustements et des contre-exemples aux effets communs. Refaire l'analyse sur le sous-ensemble sans permutations. <a href="calculs/jf_risque.csv">Pertes</a></li>
+<li><strong>Retour au dépôt.</strong> Vérifier le R² de la loi de la campagne initiale sur R4 et la correction des produits croisés entre graines. Séparer lecture par juge et probabilités de chiffres. Le travail réalisé ne constitue pas l'exécution de R8. <a href="#Origine">Origine</a></li>
+</ol>
+<h2>Historique utile</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Commit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plan initial et sélection JFLEG</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/480cd3f17d136764b8e4ded35c3981ed0d4e5be6">480cd3f</a></td>
+</tr>
+<tr>
+<td>Décomposition historique et bornes</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/a959cad9702d16bd2638b8467183dc032ed41bcf">a959cad</a></td>
+</tr>
+<tr>
+<td>Sécantes et prédiction</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/f114f3b847e101d3eca8c27bc4459d099942c252">f114f3b</a></td>
+</tr>
+<tr>
+<td>Point fixe et déplacement des logits, correction d'une colonne d'export</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/c43f4b9a2e77093554719a170b7edac433fe0663">c43f4b9</a></td>
+</tr>
+<tr>
+<td>Loi initiale et R4</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/fb001063c24f83e6251b03c7525072b5820bf339">fb00106</a></td>
+</tr>
+<tr>
+<td>Tous les logits Tülu</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/3958981c5b0981e24897d625c85319db8945c378">3958981</a></td>
+</tr>
+<tr>
+<td>Contrôle du contexte ajouté après Tülu</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/478968ca8fed225b7a76f9a8a3523d28be97aae8">478968c</a></td>
+</tr>
+<tr>
+<td>Méthode ordinale ajoutée après Tülu</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/fd1318029e63fe93f4fc4fb126b0a3a878b3754a">fd13180</a></td>
+</tr>
+<tr>
+<td>Bilan intermédiaire de Tülu</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/08163e963896d77ab5b8f3ade7f20d27888d1e4e">08163e9</a></td>
+</tr>
+<tr>
+<td>Tous les logits Qwen</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/bb9ffc4d904b45f627575f9710e1dc2f835f389f">bb9ffc4</a></td>
+</tr>
+<tr>
+<td>Comparaison des deux modèles</td>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/e168be7a6b9d57d65eea43827c3d395d6e038547">e168be7</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Le rôle des commits est de permettre de suivre les changements. Ils ne constituent pas une procédure de préenregistrement, de contrôle indépendant ou d'aveugle. Voir le <a href="#Guide">guide</a> et les <a href="#Suite-G">hypothèses encore ouvertes</a>.</p>
+<p><strong>Retour souhaité à Lazar.</strong> Pour chaque objection décisive, fournir le fichier et le calcul reproductible, l'ampleur de la divergence éventuelle et la phrase qui devrait être corrigée. Distinguer une erreur de calcul, une faiblesse de l'inférence statistique, un problème de validité externe et une réserve sur l'interprétation causale. Terminer par le résultat le plus fort qui subsiste, même si c'est un résultat négatif.</p>
+</article></main></body></html>
