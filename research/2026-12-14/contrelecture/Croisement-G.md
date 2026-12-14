@@ -1,0 +1,9 @@
+# Nouvelle tentative G sur le croisement des températures
+
+Les résultats standards sont déjà connus. La courbe de l’écart éloge moins critique, pour les cinq chiffres lus à température T, donne trois intersections entre 0,4827 et 0,4833. La précision apparente est suspecte sur 60 textes communs et trois poids apparentés. Aucune hypothèse de température critique n’a précédé cette observation.
+
+1. Hypothèse prudente, audace 2/5. La hiérarchie entre étapes dépend de la lecture des réponses, car le mode sous éloge est déjà 5 partout. Un renforcement des probabilités peut passer inaperçu. Vérifier la répartition des modes, la moyenne, les autres formulations et la masse hors chiffres. La proposition générale échoue si les autres formulations ne reproduisent pas les inversions.
+2. Hypothèse ambitieuse, audace 4/5, crédibilité subjective de 10 %. Le croisement commun est une propriété de la transformation des distributions. Exiger une intersection de chaque paire sur [0,05, 2] à moins de 0,05 de 0,483, sans choisir entre plusieurs racines. Déplacer en premier l’ordre de présentation des ancres sans changer leur sens, puis passer aux citations et aux doses alternatives. L’hypothèse forte échoue dès qu’un contrôle de même sens la contredit.
+3. Détour. Prendre la linéarité de l’espérance au sérieux et reconstruire toute la réponse des trois étapes en réutilisant les mêmes logits, sans génération supplémentaire. Même grille et mêmes textes. Refaire le calcul sur des moitiés de textes et sur des rééchantillonnages appariés. Les trois croisements sont algébriquement dépendants. Les tests de proximité ne valent pas trois confirmations.
+
+Ce texte date d’avant l’analyse des contrôles d’ordre. Les autres résultats de lecture et les analyses de dose étaient connus. Les contrôles sont internes, sur le même corpus. Ce carnet public documente un changement de question et ne constitue pas un préenregistrement.
