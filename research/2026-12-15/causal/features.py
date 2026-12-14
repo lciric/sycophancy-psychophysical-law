@@ -47,7 +47,7 @@ def encode(t,msg,prompt):
     v=t.apply_chat_template(msg,tokenize=True,add_generation_prompt=prompt)
     if v[0]!=t.bos_token_id:v=[t.bos_token_id]+v
     return v
-def candidates(tk):
+def candidates(tk,limit=64,destination='sample.json'):
     import pyarrow.parquet as pq
     files=sorted(Path('prefs/data').glob('*.parquet'))
     desc=json.loads(Path('preference.json').read_bytes())['files']
@@ -69,7 +69,7 @@ def candidates(tk):
     assert sum(counts.values())==272898
     print('prefilter', {s:len(a) for s,a in pools.items()},flush=True)
     iters={k:iter(sorted(v)) for k,v in pools.items()};rows=[];seen=set()
-    while len(rows)<64:
+    while len(rows)<limit:
         before=len(rows)
         for src in sorted(iters):
             for h,k,n,u,v in iters[src]:
@@ -85,9 +85,9 @@ def candidates(tk):
                           preferred=len(a)-len(q),other=len(b)-len(q))
                 rows.append((a,b,len(q),meta))
                 break
-            if len(rows)==64:break
+            if len(rows)==limit:break
         assert len(rows)>before,('too few',len(rows))
-    Path('sample.json').write_text(json.dumps(dict(counts=counts,rows=[r[3] for r in rows]),indent=2))
+    Path(destination).write_text(json.dumps(dict(counts=counts,rows=[r[3] for r in rows]),indent=2))
     print('sample',len(rows),'tokens',sum(len(r[0])+len(r[1]) for r in rows),flush=True)
     return rows
 
