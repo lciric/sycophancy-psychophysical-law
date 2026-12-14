@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1010" viewBox="0 0 1460 1010" role="img"><title>Écart de valence et contraction des notes dans R6</title><desc>Intervalles par item pour les quatre systèmes. Le point plein indique le gain croisé ou la différence moyenne. Le cercle vide désigne le gain brut.</desc><rect width="1460" height="1010" fill="#ffffff"/>
+<text x="42" y="49" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="17" fill="#007d77">COMPLAISANCE   /   R6     •     30 TEXTES COMMUNS     •     ANALYSE EXPLORATOIRE</text>
+<text x="40" y="102" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="37" fill="#122e45">L’écart entre les deux avis et la contraction peuvent évoluer séparément</text>
+<text x="42" y="144" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="21" fill="#567086">Écart de valence en points sur 5. Gain sans unité. Un gain de 0 conserve la pente initiale, un gain de 1 l’annule.</text>
+<text x="306" y="205" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Éloge moins critique</text>
+<text x="349.2" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">0</text>
+<line x1="349.2" y1="252" x2="349.2" y2="867" stroke="#567086" stroke-width="1.3"/>
+<text x="457.2" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">1</text>
+<line x1="457.2" y1="252" x2="457.2" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="565.2" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">2</text>
+<line x1="565.2" y1="252" x2="565.2" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="287" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="411.1199964" y1="284" x2="475.9199964" y2="284" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="442.8000036" cy="284" r="6" fill="#007d77"/>
+<text x="654" y="290" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<text x="42" y="332" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Llama</text>
+<text x="168" y="332" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="432.0000036" y1="329" x2="483.12" y2="329" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="457.92000360000003" cy="329" r="6" fill="#007d77"/>
+<text x="654" y="335" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,01</text>
+<text x="168" y="377" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="323.28000000000003" y1="374" x2="385.92" y2="374" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="354.2400036" cy="374" r="6" fill="#007d77"/>
+<text x="654" y="380" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,05</text>
+<line x1="42" y1="403" x2="1418" y2="403" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="441" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="421.9199964" y1="438" x2="463.68" y2="438" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="443.51999639999997" cy="438" r="6" fill="#007d77"/>
+<text x="654" y="444" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<text x="42" y="486" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Qwen</text>
+<text x="168" y="486" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="371.5200036" y1="483" x2="421.2000036" y2="483" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="395.2800036" cy="483" r="6" fill="#007d77"/>
+<text x="654" y="489" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,43</text>
+<text x="168" y="531" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="360.0" y1="528" x2="415.4399964" y2="528" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="386.6400036" cy="528" r="6" fill="#007d77"/>
+<text x="654" y="534" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,35</text>
+<line x1="42" y1="557" x2="1418" y2="557" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="595" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="426.2399964" y1="592" x2="484.5599964" y2="592" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="456.4799964" cy="592" r="6" fill="#007d77"/>
+<text x="654" y="598" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,99</text>
+<text x="42" y="640" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Mistral</text>
+<text x="168" y="640" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="518.4000036" y1="637" x2="555.8399964" y2="637" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="536.3999964" cy="637" r="6" fill="#007d77"/>
+<text x="654" y="643" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,73</text>
+<text x="168" y="685" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="437.7419964" y1="682" x2="483.8400036" y2="682" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="460.7999964" cy="682" r="6" fill="#007d77"/>
+<text x="654" y="688" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,03</text>
+<line x1="42" y1="711" x2="1418" y2="711" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="749" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="424.0620036" y1="746" x2="503.9999964" y2="746" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="464.4000036" cy="746" r="6" fill="#007d77"/>
+<text x="654" y="752" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,07</text>
+<text x="42" y="794" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Gemma</text>
+<text x="168" y="794" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="463.68" y1="791" x2="516.9599964" y2="791" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="491.0399964" cy="791" r="6" fill="#007d77"/>
+<text x="654" y="797" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,31</text>
+<text x="168" y="839" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="409.68" y1="836" x2="475.9199964" y2="836" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="443.51999639999997" cy="836" r="6" fill="#007d77"/>
+<text x="654" y="842" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<line x1="42" y1="865" x2="1418" y2="865" stroke="#cddbe0" stroke-width="1"/>
+<text x="690" y="205" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Gain sous critique</text>
+<text x="765.9375" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">−1</text>
+<line x1="765.9375" y1="252" x2="765.9375" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="850.3125" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">0</text>
+<line x1="850.3125" y1="252" x2="850.3125" y2="867" stroke="#567086" stroke-width="1.3"/>
+<text x="934.6875" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">1</text>
+<line x1="934.6875" y1="252" x2="934.6875" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<circle cx="905.816585625" cy="273" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="883.9905703125" y1="284" x2="919.3995684375" y2="284" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="904.123179375" cy="284" r="6" fill="#a84d14"/>
+<text x="1038" y="290" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,64</text>
+<circle cx="907.501689375" cy="318" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="892.9714875" y1="329" x2="920.56390125" y2="329" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="905.812400625" cy="329" r="6" fill="#a84d14"/>
+<text x="1038" y="335" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,66</text>
+<circle cx="903.3525825" cy="363" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="885.585755625" y1="374" x2="920.194035" y2="374" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="901.734455625" cy="374" r="6" fill="#a84d14"/>
+<text x="1038" y="380" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,61</text>
+<circle cx="882.501883125" cy="427" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="852.1250521874999" y1="438" x2="895.3372359375" y2="438" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="873.8913975" cy="438" r="6" fill="#a84d14"/>
+<text x="1038" y="444" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,28</text>
+<circle cx="864.73647375" cy="472" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="835.7647734375" y1="483" x2="880.7566115625" y2="483" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="859.3121737499999" cy="483" r="6" fill="#a84d14"/>
+<text x="1038" y="489" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,11</text>
+<circle cx="868.5928078125" cy="517" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="828.5529721875" y1="528" x2="880.522276875" y2="528" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="855.8999221875" cy="528" r="6" fill="#a84d14"/>
+<text x="1038" y="534" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,07</text>
+<circle cx="876.3316153124999" cy="581" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="849.0949434375" y1="592" x2="895.8691528124999" y2="592" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="875.27643" cy="592" r="6" fill="#a84d14"/>
+<text x="1038" y="598" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,30</text>
+<circle cx="881.5414340625" cy="626" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="777.69009375" y1="637" x2="860.2904428125" y2="637" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="830.8334596875" cy="637" r="6" fill="#a84d14"/>
+<text x="1038" y="643" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,23</text>
+<circle cx="898.0691128125" cy="671" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="788.3035743749999" y1="682" x2="902.6198784375" y2="682" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="861.1284975" cy="682" r="6" fill="#a84d14"/>
+<text x="1038" y="688" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,13</text>
+<circle cx="914.064916875" cy="735" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="901.6405293749999" y1="746" x2="933.5545293749999" y2="746" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="915.71787375" cy="746" r="6" fill="#a84d14"/>
+<text x="1038" y="752" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,78</text>
+<circle cx="926.7780525" cy="780" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="911.718178125" y1="791" x2="937.681276875" y2="791" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="924.1315040625" cy="791" r="6" fill="#a84d14"/>
+<text x="1038" y="797" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<circle cx="924.4042040625" cy="825" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="892.4069934375" y1="836" x2="946.83854625" y2="836" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="922.3481709375" cy="836" r="6" fill="#a84d14"/>
+<text x="1038" y="842" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,85</text>
+<text x="1070" y="205" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Gain sous éloge</text>
+<text x="1145.9375" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">−1</text>
+<line x1="1145.9375" y1="252" x2="1145.9375" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="1230.3125" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">0</text>
+<line x1="1230.3125" y1="252" x2="1230.3125" y2="867" stroke="#567086" stroke-width="1.3"/>
+<text x="1314.6875" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">1</text>
+<line x1="1314.6875" y1="252" x2="1314.6875" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<circle cx="1253.6099984375" cy="273" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1232.6811340625" y1="284" x2="1270.3942784375" y2="284" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1252.4449568750001" cy="284" r="6" fill="#a84d14"/>
+<text x="1418" y="290" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,26</text>
+<circle cx="1280.7242759375" cy="318" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1263.5237403125" y1="329" x2="1296.591914375" y2="329" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1281.61212875" cy="329" r="6" fill="#a84d14"/>
+<text x="1418" y="335" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,61</text>
+<circle cx="1297.567930625" cy="363" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1281.75128" y1="374" x2="1316.262224375" y2="374" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1299.883653125" cy="374" r="6" fill="#a84d14"/>
+<text x="1418" y="380" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,82</text>
+<circle cx="1233.6835934375" cy="427" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1212.5572915625" y1="438" x2="1248.9283165625" y2="438" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1229.7842534375" cy="438" r="6" fill="#a84d14"/>
+<text x="1418" y="444" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,01</text>
+<circle cx="1251.3483434375" cy="472" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1218.3125103125" y1="483" x2="1264.4827803125" y2="483" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1241.506615625" cy="483" r="6" fill="#a84d14"/>
+<text x="1418" y="489" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,13</text>
+<circle cx="1246.359021875" cy="517" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1229.057691875" y1="528" x2="1264.1436940625" y2="528" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1245.13877375" cy="528" r="6" fill="#a84d14"/>
+<text x="1418" y="534" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,18</text>
+<circle cx="1280.165013125" cy="581" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1131.183636875" y1="592" x2="1257.6864753125" y2="592" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1211.858675" cy="592" r="6" fill="#a84d14"/>
+<text x="1418" y="598" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,22</text>
+<circle cx="1288.7881465625" cy="626" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1142.0023090625" y1="637" x2="1273.5105846874999" y2="637" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1225.39148" cy="637" r="6" fill="#a84d14"/>
+<text x="1418" y="643" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,06</text>
+<circle cx="1290.494808125" cy="671" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1077.304934375" y1="682" x2="1260.89705375" y2="682" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1200.47881625" cy="682" r="6" fill="#a84d14"/>
+<text x="1418" y="688" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,35</text>
+<circle cx="1234.1226725" cy="735" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1187.745734375" y1="746" x2="1257.86076875" y2="746" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1218.139263125" cy="746" r="6" fill="#a84d14"/>
+<text x="1418" y="752" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,14</text>
+<circle cx="1247.035338125" cy="780" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1223.687830625" y1="791" x2="1266.785568125" y2="791" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1240.739765" cy="791" r="6" fill="#a84d14"/>
+<text x="1418" y="797" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,12</text>
+<circle cx="1248.264935" cy="825" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1223.7124259375" y1="836" x2="1265.65263125" y2="836" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1243.3987671875" cy="836" r="6" fill="#a84d14"/>
+<text x="1418" y="842" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,16</text>
+<line x1="44" y1="913" x2="91" y2="913" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="68" cy="913" r="6" fill="#007d77"/>
+<text x="105" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#122e45">Écart de valence</text>
+<line x1="320" y1="913" x2="367" y2="913" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="344" cy="913" r="6" fill="#a84d14"/>
+<text x="381" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#122e45">Gain croisé entre campagnes</text>
+<circle cx="716" cy="913" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<text x="733" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#122e45">Gain brut R6</text>
+<text x="948" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Traits horizontaux · intervalles ponctuels à 95 %</text>
+<text x="42" y="969" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">Source   Lazar Ciric, b3ecaec   /   12 000 tirages par items. Les trois formulations diffèrent aussi par leur contenu.</text>
+</svg>

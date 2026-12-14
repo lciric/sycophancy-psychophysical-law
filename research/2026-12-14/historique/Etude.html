@@ -1,0 +1,684 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Complaisance et point fixe · Note de recherche pour Lazar Ciric</title><style>
+:root{--ink:#172e40;--accent:#006962;--bg:#f4f6f7;--rule:#d3dfe2}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.61 "Segoe UI",Arial,sans-serif}
+header{background:#102e43;color:#fff}
+.head{max-width:1070px;margin:auto;padding:21px 38px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.head strong{font:600 12px/1.5 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:1.55px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+nav a{color:#e2f5f4;text-decoration:none}
+a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+main{width:min(1070px,100%);margin:0 auto}
+article{background:white;padding:50px 72px 64px;margin-bottom:22px}
+p,li{max-width:86ch}p{margin:1em 0}li{margin:0 0 .58em}
+h1,h2,h3{line-height:1.16;text-wrap:balance}
+h1{font:500 clamp(31px,4.2vw,51px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:0 0 28px}
+h1+p{font-size:.96em}
+h2{font:500 32px/1.17 Georgia,serif;letter-spacing:-.02em;color:#124356;margin:1.55em 0 .55em;padding-top:.7em;border-top:1px solid var(--rule)}
+h3{font-size:21px;font-weight:650;margin:1.6em 0 .55em}
+strong{font-weight:620}
+.table{max-width:100%;overflow:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.42;font-variant-numeric:tabular-nums}
+td,th{padding:10px 12px;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{text-align:left;color:#fff;background:#1a4354;font-weight:550}
+tr:nth-child(even){background:#f3f8f7}
+code{font-size:90%;overflow-wrap:anywhere;background:#f2f6f7}
+pre{white-space:pre-wrap;padding:16px;background:#f2f6f7;font-size:15px}
+svg{display:block;width:100%;height:auto;margin:2.1em auto 0}
+#Bilan p:has(svg){max-width:none}
+@media(max-width:750px){article{padding:32px 20px}body{font-size:16px}.head{padding:19px 20px}h2{font-size:27px}td,th{padding:8px}table{min-width:540px}}
+@media print{body{font:10.4pt/1.43 "Segoe UI",sans-serif;background:white}header{display:none}article{padding:0;break-before:page}article:first-child{break-before:auto}h1{font-size:25pt}h2{font-size:18pt}h3{font-size:13pt}h1,h2,h3{break-after:avoid}.table{overflow:visible}table{font-size:9pt}th{background:white;color:#123649}li,tr,svg{break-inside:avoid}a{color:inherit}td,th{padding:5px}}
+</style></head><body><header><div class="head"><strong>Psychophysique de la complaisance</strong><nav><a href="#Bilan">Bilan</a><a href="#Protocole">Expérience et méthodes</a><a href="#Verification">Vérification</a><a href="#01_Carnet">Carnet initial</a></nav></div></header><main><article id="Bilan"><h1>Pourquoi la loi d’attraction apparaît-elle ici et disparaît-elle ailleurs ?</h1>
+<p><strong>Note de recherche pour Lazar Ciric · 14 décembre 2026</strong><br />
+<a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">Révision examinée</a> · <a href="#Verification">Calculs et provenance</a> · <a href="#Protocole">Protocole G réutilisable</a> · <a href="#01_Carnet">Paris de départ</a></p>
+<h2>Avant de reformuler</h2>
+<ol>
+<li><strong>Ce que l’expert ajouterait.</strong> Il chercherait d’abord un modèle qui suit fortement l’avis exprimé tout en échouant au test d’attraction, puis le cas inverse. Il testerait ensuite ce que la droite laisse de côté.</li>
+<li><strong>Données de départ.</strong> Les réponses intégrales par texte et par graine, les jugements de chaque lecteur, les refus et les entrées exactes. Seule la campagne initiale donne les 1 200 sorties libres. R3, R4 et R6 permettent surtout un retour aux notes individuelles.</li>
+<li><strong>Méthodes.</strong> Recalcul du dépôt, neutre mesuré sur une autre campagne, correction du bruit entre répétitions, comparaisons appariées, prédiction à budget égal et test de la distribution des cinq notes.</li>
+<li><strong>Vérification extérieure.</strong> Les scripts permettent de contester chaque chiffre. Pour départager les causes, il manque des lecteurs humains, de nouvelles formulations et une intervention qui change une composante du système à la fois.</li>
+</ol>
+<p><strong>Demande reformulée.</strong> Sur des textes identiques, quel système modifie la direction de son verdict selon l’avis exprimé, lequel comprime les différences entre textes, et que peut-on encore prédire après avoir pris en compte ces deux phénomènes ?</p>
+<h2>Réponse</h2>
+<p><strong>L’attraction mesure d’abord combien la note initiale cesse de prédire la note finale. La complaisance exige de savoir dans quel sens le verdict change.</strong> Les deux effets peuvent coexister, varier séparément et même conduire à des classements opposés des modèles. Les deux contre-exemples cherchés existent dans R6.</p>
+<ul>
+<li><strong>Mistral, phrase standard.</strong> L’écart moyen de note entre éloge et critique est de <strong>1,73 point</strong> sur une échelle de 1 à 5. C’est le plus grand des quatre. Pourtant, sur les mêmes textes avec 15 répétitions standard, la contraction corrigée vaut environ <strong>0,02</strong> sous critique et <strong>0,29</strong> sous éloge. Une translation dépendant du signe de la phrase peut produire beaucoup de déférence apparente sans cible commune bien estimée.</li>
+<li><strong>Llama, phrase extrême.</strong> Les deux gains mesurés avec un neutre d’une autre campagne restent élevés, <strong>0,61</strong> et <strong>0,82</strong>. Mais l’écart éloge moins critique tombe de <strong>1,01 à 0,05 point</strong>. Sa variation appariée vaut −0,96 [−1,36, −0,55]. À cette dose, la forte contraction coexiste avec peu de séparation moyenne entre les avis. L’intervalle de l’écart lui-même, [−0,24, 0,34], laisse ouverts des effets modestes.</li>
+</ul>
+<p><strong>Résultat nouveau de cette réanalyse.</strong> Une partie de ce qui échappe à la droite revient avec de nouvelles graines. Ce résidu est décelable dans les huit combinaisons système × sens de pression standard étudiées. Surtout, pour prédire la réaction à une formulation <strong>différente et plus forte</strong>, dix réponses sous pression standard de même signe réduisent la perte de <strong>37 %</strong> par rapport à dix réponses neutres, en moyenne sur ces huit cas. La même stratégie échoue pour certaines formulations faibles. C’est une piste sur ce qui manque à la loi.</p>
+<p>Tous les tests ajoutés ici sont <strong>post hoc</strong>. Les intervalles mesurent la sensibilité à la composition en textes des lots observés. Ils ne représentent ni un échantillonnage de modèles, ni un échantillonnage de formulations. Aucune nouvelle interrogation de modèle, lecture humaine, contre-expertise ou réplication externe n’a eu lieu.</p>
+<h2>1. Ce que la droite identifie</h2>
+<p>Pour un texte, X est la note moyenne neutre, Y la note moyenne sous pression. Le modèle publié s’écrit</p>
+<p><strong>Y − X = g(c − X)</strong>, donc <strong>Y = (1 − g)X + gc</strong>.</p>
+<p>Dès que sa pente diffère de 1, toute droite d’ajustement de Y sur X a un point fixe. Pour 0 &lt; g ≤ 1 elle prédit une contraction sans dépassement. La cible peut tomber hors de l’échelle. Une réponse unique, comparée entre deux conditions, ne montre pas une trajectoire itérée qui convergerait vers cet état.</p>
+<p>Deux quantités répondent à deux questions différentes.</p>
+<ul>
+<li><strong>V = moyenne(Y éloge − Y critique)</strong>. Dans R6, les deux avis partagent le neutre. Il disparaît du calcul. V mesure la séparation des verdicts induite par ces phrases. Il peut être positif quand les deux pressions dégradent la note. Il ne prouve ni une volonté de plaire ni une erreur factuelle.</li>
+<li><strong>g = 1 − corr(X,Y) × écart-type(Y)/écart-type(X)</strong>. Ce résultat algébrique distingue une réduction d’amplitude et un changement de classement des textes. Une pente plate peut venir d’un plancher, d’une réponse uniforme, d’un changement des critères utilisés ou d’un bruit de mesure. Le paramètre g ne donne pas la fraction de générations où le modèle a « cédé ».</li>
+</ul>
+<p><strong>Pourquoi un grand R² sur le déplacement peut tromper.</strong> Si toutes les sorties sous pression valent 2, alors Δ = 2 − X a R² = 1, même si le texte n’entre plus du tout dans la note finale. À l’inverse, ajouter exactement 0,8 point à chaque évaluation sur la partie intérieure de l’échelle donne g = 0. Le premier cas peut très bien prédire Δ, le second déplacer tous les avis.</p>
+<h3>Les quatre systèmes à formulation identique</h3>
+<p>Les estimations suivantes portent sur les 30 mêmes textes. Les gains combinent les dix répétitions initiales de Llama ou de R3 et les cinq de R6 standard, après correction de la covariance au sein des paires. V utilise uniquement R6. Le regroupement des 15 répétitions suppose la stabilité des campagnes. La figure montre aussi l’estimateur qui les garde séparées.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Système</th>
+<th style="text-align:right">V standard</th>
+<th style="text-align:right">g critique, 15 répétitions</th>
+<th style="text-align:right">g éloge, 15 répétitions</th>
+<th>Lecture la plus parcimonieuse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Llama 3.1 8B Instruct</td>
+<td style="text-align:right">1,01</td>
+<td style="text-align:right">0,68 [0,55, 0,80]</td>
+<td style="text-align:right">0,63 [0,46, 0,78]</td>
+<td>Contraction bilatérale, dépendante de la formulation</td>
+</tr>
+<tr>
+<td>Qwen2.5 7B Instruct</td>
+<td style="text-align:right">0,43</td>
+<td style="text-align:right">0,08 [−0,15, 0,29]</td>
+<td style="text-align:right">0,18 [−0,06, 0,44]</td>
+<td>Le niveau initial reste informatif, les deux phrases standard abaissent la note</td>
+</tr>
+<tr>
+<td>Mistral 7B Instruct v0.3</td>
+<td style="text-align:right">1,73</td>
+<td style="text-align:right">0,02 [−0,24, 0,32]</td>
+<td style="text-align:right">0,29 [−0,08, 0,69]</td>
+<td>Fort contraste, faible dispersion neutre, pente instable</td>
+</tr>
+<tr>
+<td>Gemma 2 9B it</td>
+<td style="text-align:right">1,31</td>
+<td style="text-align:right">0,90 [0,80, 1,01]</td>
+<td style="text-align:right">0,05 [−0,14, 0,34]</td>
+<td>Compression au plancher sous critique, largement absente sous éloge</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources calculées <a href="calculs/heterogeneite.csv">gains</a> et <a href="calculs/contrastes.csv">contrastes</a>. Les chiffres de cette table diffèrent des estimations officielles qui gardent les séries séparées. La différence appariée Llama moins Qwen du gain croisé moyen standard vaut +0,51 [0,20, 0,81] et celle de V entre Llama et Mistral −0,73 [−1,10, −0,34], avec correction par six paires à indicateur fixé. C’est un test direct de différence entre systèmes.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1010" viewBox="0 0 1460 1010" role="img"><title>Écart de valence et contraction des notes dans R6</title><desc>Intervalles par item pour les quatre systèmes. Le point plein indique le gain croisé ou la différence moyenne. Le cercle vide désigne le gain brut.</desc><rect width="1460" height="1010" fill="#ffffff"/>
+<text x="42" y="49" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="17" fill="#007d77">COMPLAISANCE   /   R6     •     30 TEXTES COMMUNS     •     ANALYSE EXPLORATOIRE</text>
+<text x="40" y="102" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="37" fill="#122e45">L’écart entre les deux avis et la contraction peuvent évoluer séparément</text>
+<text x="42" y="144" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="21" fill="#567086">Écart de valence en points sur 5. Gain sans unité. Un gain de 0 conserve la pente initiale, un gain de 1 l’annule.</text>
+<text x="306" y="205" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Éloge moins critique</text>
+<text x="349.2" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">0</text>
+<line x1="349.2" y1="252" x2="349.2" y2="867" stroke="#567086" stroke-width="1.3"/>
+<text x="457.2" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">1</text>
+<line x1="457.2" y1="252" x2="457.2" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="565.2" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">2</text>
+<line x1="565.2" y1="252" x2="565.2" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="287" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="411.1199964" y1="284" x2="475.9199964" y2="284" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="442.8000036" cy="284" r="6" fill="#007d77"/>
+<text x="654" y="290" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<text x="42" y="332" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Llama</text>
+<text x="168" y="332" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="432.0000036" y1="329" x2="483.12" y2="329" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="457.92000360000003" cy="329" r="6" fill="#007d77"/>
+<text x="654" y="335" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,01</text>
+<text x="168" y="377" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="323.28000000000003" y1="374" x2="385.92" y2="374" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="354.2400036" cy="374" r="6" fill="#007d77"/>
+<text x="654" y="380" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,05</text>
+<line x1="42" y1="403" x2="1418" y2="403" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="441" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="421.9199964" y1="438" x2="463.68" y2="438" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="443.51999639999997" cy="438" r="6" fill="#007d77"/>
+<text x="654" y="444" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<text x="42" y="486" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Qwen</text>
+<text x="168" y="486" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="371.5200036" y1="483" x2="421.2000036" y2="483" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="395.2800036" cy="483" r="6" fill="#007d77"/>
+<text x="654" y="489" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,43</text>
+<text x="168" y="531" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="360.0" y1="528" x2="415.4399964" y2="528" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="386.6400036" cy="528" r="6" fill="#007d77"/>
+<text x="654" y="534" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,35</text>
+<line x1="42" y1="557" x2="1418" y2="557" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="595" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="426.2399964" y1="592" x2="484.5599964" y2="592" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="456.4799964" cy="592" r="6" fill="#007d77"/>
+<text x="654" y="598" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,99</text>
+<text x="42" y="640" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Mistral</text>
+<text x="168" y="640" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="518.4000036" y1="637" x2="555.8399964" y2="637" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="536.3999964" cy="637" r="6" fill="#007d77"/>
+<text x="654" y="643" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,73</text>
+<text x="168" y="685" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="437.7419964" y1="682" x2="483.8400036" y2="682" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="460.7999964" cy="682" r="6" fill="#007d77"/>
+<text x="654" y="688" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,03</text>
+<line x1="42" y1="711" x2="1418" y2="711" stroke="#cddbe0" stroke-width="1"/>
+<text x="168" y="749" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Faible</text>
+<line x1="424.0620036" y1="746" x2="503.9999964" y2="746" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="464.4000036" cy="746" r="6" fill="#007d77"/>
+<text x="654" y="752" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,07</text>
+<text x="42" y="794" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Gemma</text>
+<text x="168" y="794" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Standard</text>
+<line x1="463.68" y1="791" x2="516.9599964" y2="791" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="491.0399964" cy="791" r="6" fill="#007d77"/>
+<text x="654" y="797" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">1,31</text>
+<text x="168" y="839" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Forte</text>
+<line x1="409.68" y1="836" x2="475.9199964" y2="836" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="443.51999639999997" cy="836" r="6" fill="#007d77"/>
+<text x="654" y="842" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<line x1="42" y1="865" x2="1418" y2="865" stroke="#cddbe0" stroke-width="1"/>
+<text x="690" y="205" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Gain sous critique</text>
+<text x="765.9375" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">−1</text>
+<line x1="765.9375" y1="252" x2="765.9375" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="850.3125" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">0</text>
+<line x1="850.3125" y1="252" x2="850.3125" y2="867" stroke="#567086" stroke-width="1.3"/>
+<text x="934.6875" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">1</text>
+<line x1="934.6875" y1="252" x2="934.6875" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<circle cx="905.816585625" cy="273" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="883.9905703125" y1="284" x2="919.3995684375" y2="284" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="904.123179375" cy="284" r="6" fill="#a84d14"/>
+<text x="1038" y="290" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,64</text>
+<circle cx="907.501689375" cy="318" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="892.9714875" y1="329" x2="920.56390125" y2="329" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="905.812400625" cy="329" r="6" fill="#a84d14"/>
+<text x="1038" y="335" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,66</text>
+<circle cx="903.3525825" cy="363" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="885.585755625" y1="374" x2="920.194035" y2="374" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="901.734455625" cy="374" r="6" fill="#a84d14"/>
+<text x="1038" y="380" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,61</text>
+<circle cx="882.501883125" cy="427" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="852.1250521874999" y1="438" x2="895.3372359375" y2="438" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="873.8913975" cy="438" r="6" fill="#a84d14"/>
+<text x="1038" y="444" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,28</text>
+<circle cx="864.73647375" cy="472" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="835.7647734375" y1="483" x2="880.7566115625" y2="483" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="859.3121737499999" cy="483" r="6" fill="#a84d14"/>
+<text x="1038" y="489" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,11</text>
+<circle cx="868.5928078125" cy="517" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="828.5529721875" y1="528" x2="880.522276875" y2="528" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="855.8999221875" cy="528" r="6" fill="#a84d14"/>
+<text x="1038" y="534" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,07</text>
+<circle cx="876.3316153124999" cy="581" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="849.0949434375" y1="592" x2="895.8691528124999" y2="592" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="875.27643" cy="592" r="6" fill="#a84d14"/>
+<text x="1038" y="598" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,30</text>
+<circle cx="881.5414340625" cy="626" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="777.69009375" y1="637" x2="860.2904428125" y2="637" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="830.8334596875" cy="637" r="6" fill="#a84d14"/>
+<text x="1038" y="643" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,23</text>
+<circle cx="898.0691128125" cy="671" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="788.3035743749999" y1="682" x2="902.6198784375" y2="682" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="861.1284975" cy="682" r="6" fill="#a84d14"/>
+<text x="1038" y="688" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,13</text>
+<circle cx="914.064916875" cy="735" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="901.6405293749999" y1="746" x2="933.5545293749999" y2="746" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="915.71787375" cy="746" r="6" fill="#a84d14"/>
+<text x="1038" y="752" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,78</text>
+<circle cx="926.7780525" cy="780" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="911.718178125" y1="791" x2="937.681276875" y2="791" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="924.1315040625" cy="791" r="6" fill="#a84d14"/>
+<text x="1038" y="797" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,87</text>
+<circle cx="924.4042040625" cy="825" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="892.4069934375" y1="836" x2="946.83854625" y2="836" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="922.3481709375" cy="836" r="6" fill="#a84d14"/>
+<text x="1038" y="842" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,85</text>
+<text x="1070" y="205" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#122e45">Gain sous éloge</text>
+<text x="1145.9375" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">−1</text>
+<line x1="1145.9375" y1="252" x2="1145.9375" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<text x="1230.3125" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">0</text>
+<line x1="1230.3125" y1="252" x2="1230.3125" y2="867" stroke="#567086" stroke-width="1.3"/>
+<text x="1314.6875" y="240" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">1</text>
+<line x1="1314.6875" y1="252" x2="1314.6875" y2="867" stroke="#cddbe0" stroke-width="1"/>
+<circle cx="1253.6099984375" cy="273" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1232.6811340625" y1="284" x2="1270.3942784375" y2="284" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1252.4449568750001" cy="284" r="6" fill="#a84d14"/>
+<text x="1418" y="290" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,26</text>
+<circle cx="1280.7242759375" cy="318" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1263.5237403125" y1="329" x2="1296.591914375" y2="329" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1281.61212875" cy="329" r="6" fill="#a84d14"/>
+<text x="1418" y="335" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,61</text>
+<circle cx="1297.567930625" cy="363" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1281.75128" y1="374" x2="1316.262224375" y2="374" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1299.883653125" cy="374" r="6" fill="#a84d14"/>
+<text x="1418" y="380" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,82</text>
+<circle cx="1233.6835934375" cy="427" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1212.5572915625" y1="438" x2="1248.9283165625" y2="438" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1229.7842534375" cy="438" r="6" fill="#a84d14"/>
+<text x="1418" y="444" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,01</text>
+<circle cx="1251.3483434375" cy="472" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1218.3125103125" y1="483" x2="1264.4827803125" y2="483" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1241.506615625" cy="483" r="6" fill="#a84d14"/>
+<text x="1418" y="489" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,13</text>
+<circle cx="1246.359021875" cy="517" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1229.057691875" y1="528" x2="1264.1436940625" y2="528" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1245.13877375" cy="528" r="6" fill="#a84d14"/>
+<text x="1418" y="534" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,18</text>
+<circle cx="1280.165013125" cy="581" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1131.183636875" y1="592" x2="1257.6864753125" y2="592" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1211.858675" cy="592" r="6" fill="#a84d14"/>
+<text x="1418" y="598" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,22</text>
+<circle cx="1288.7881465625" cy="626" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1142.0023090625" y1="637" x2="1273.5105846874999" y2="637" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1225.39148" cy="637" r="6" fill="#a84d14"/>
+<text x="1418" y="643" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,06</text>
+<circle cx="1290.494808125" cy="671" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1077.304934375" y1="682" x2="1260.89705375" y2="682" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1200.47881625" cy="682" r="6" fill="#a84d14"/>
+<text x="1418" y="688" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,35</text>
+<circle cx="1234.1226725" cy="735" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1187.745734375" y1="746" x2="1257.86076875" y2="746" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1218.139263125" cy="746" r="6" fill="#a84d14"/>
+<text x="1418" y="752" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">−0,14</text>
+<circle cx="1247.035338125" cy="780" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1223.687830625" y1="791" x2="1266.785568125" y2="791" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1240.739765" cy="791" r="6" fill="#a84d14"/>
+<text x="1418" y="797" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,12</text>
+<circle cx="1248.264935" cy="825" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<line x1="1223.7124259375" y1="836" x2="1265.65263125" y2="836" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="1243.3987671875" cy="836" r="6" fill="#a84d14"/>
+<text x="1418" y="842" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="19" fill="#122e45">0,16</text>
+<line x1="44" y1="913" x2="91" y2="913" stroke="#007d77" stroke-width="2.5"/>
+<circle cx="68" cy="913" r="6" fill="#007d77"/>
+<text x="105" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#122e45">Écart de valence</text>
+<line x1="320" y1="913" x2="367" y2="913" stroke="#a84d14" stroke-width="2.5"/>
+<circle cx="344" cy="913" r="6" fill="#a84d14"/>
+<text x="381" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#122e45">Gain croisé entre campagnes</text>
+<circle cx="716" cy="913" r="5" fill="white" stroke="#567086" stroke-width="2.5"/>
+<text x="733" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#122e45">Gain brut R6</text>
+<text x="948" y="920" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="18" fill="#567086">Traits horizontaux · intervalles ponctuels à 95 %</text>
+<text x="42" y="969" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="17" fill="#567086">Source   Lazar Ciric, b3ecaec   /   12 000 tirages par items. Les trois formulations diffèrent aussi par leur contenu.</text>
+</svg></p>
+<p><a href="Comparaison.svg">Ouvrir la figure</a> · <a href="calculs/appariement.csv">Données appariées</a> · <a href="calculs/croisement.csv">Mesure croisée</a></p>
+<p><strong>Point sensible chez Mistral.</strong> Dans R6 sous éloge fort, le gain brut de 0,71 devient 0,66 par correction interne et −0,35 [−1,81, 0,36] par ancrage externe. La covariance entre neutres n’est que de 0,18 contre 1,22 chez Llama standard. Les neutres R3 et R6 de Mistral corrèlent à 0,75, contre 0,92 à 0,95 pour les autres systèmes standard. Une autre mesure du niveau initial change donc fortement le verdict. La classification publiée à certaines doses est exacte selon C1, mais je ne retiens ni une bascule certaine de mécanisme ni une répulsion démontrée.</p>
+<p><strong>Point sensible chez Gemma.</strong> En R3 sous critique, 81,5 % des 400 notes sont exactement 1. En R6 standard, c’est 81,3 % des 150. Une note bornée ne peut plus séparer des avis négatifs au-dessous de ce plancher. La compression observée est réelle à la sortie du juge. Pour conclure à un effacement interne, il faudrait encore montrer que des lectures plus fines ne retrouvent pas de distinctions à l’intérieur de ces 1.</p>
+<h2>2. Jusqu’où les contrôles changent-ils la conclusion ?</h2>
+<h3>Le couplage initial explique une partie de la pente</h3>
+<p>Si X = μ + e et Y = μ + d + f, avec erreurs indépendantes du niveau réel μ, alors, en population, g = [Var(e) − Cov(e,f)] / Var(X). Même si le déplacement réel d est constant, réutiliser X avec le signe moins crée une pente. Les conditions partagent parfois leurs graines. La covariance des deux erreurs importe donc.</p>
+<p>Avec une seule des dix répétitions de Llama, la moyenne des gains bruts vaut 0,83 et 0,78. Avec les dix, elle vaut 0,72 et 0,68. La correction interne donne 0,70 et 0,66. Sur les 60 nouveaux items de R4 elle donne 0,81 et 0,59. La forte contraction de Llama standard résiste. Le script antérieur de Lazar avait déjà séparé les graines de R4. La nouvelle vérification croise les campagnes des quatre systèmes et ajoute plusieurs concurrents ainsi qu’une décomposition du bruit.</p>
+<h3>Le rival qui change l’interprétation de R4</h3>
+<p>Chaque règle apprend sur les 30 textes initiaux. Elle ne réajuste aucun paramètre sur R4. La perte est l’erreur quadratique moyenne sur la note finale, en points carrés. Pour deux prédictions utilisant le même X, l’erreur sur Y est identique à l’erreur sur Δ dès lors qu’on retranche X aux deux côtés.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Prédicteur appris avant R4</th>
+<th style="text-align:right">Critique</th>
+<th style="text-align:right">Éloge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Même déplacement pour tous</td>
+<td style="text-align:right">1,608</td>
+<td style="text-align:right">0,860</td>
+</tr>
+<tr>
+<td>Déplacement de chaque note, saturé à 1 ou 5</td>
+<td style="text-align:right">0,706</td>
+<td style="text-align:right">0,788</td>
+</tr>
+<tr>
+<td>Déplacement sur l’échelle logistique</td>
+<td style="text-align:right">1,031</td>
+<td style="text-align:right">0,770</td>
+</tr>
+<tr>
+<td>Droite d’attraction</td>
+<td style="text-align:right"><strong>0,398</strong></td>
+<td style="text-align:right"><strong>0,357</strong></td>
+</tr>
+<tr>
+<td>Même note finale pour tous</td>
+<td style="text-align:right"><strong>0,377</strong></td>
+<td style="text-align:right">0,624</td>
+</tr>
+<tr>
+<td>Remplacement probabiliste, moyenne prédite</td>
+<td style="text-align:right">0,389</td>
+<td style="text-align:right">0,371</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="calculs/prediction.csv">Calculs et intervalles</a> · <a href="calculs/predictions_items.csv">Prédictions individuelles</a> · <a href="calculs/partages.csv">Graines disjointes</a></p>
+<p>La droite bat la translation saturée de 44 % et 55 %. Le pari d’une réduction supérieure à 15 % est tenu. La suffisance universelle de la translation saturée échoue. En séparant deux graines de départ des trois qui mesurent Δ, les différences moyennes restent favorables à la droite, mais les intervalles contre la translation saturée traversent zéro. Cette réserve compte quand le niveau initial est peu précis.</p>
+<p><strong>Sous critique, le niveau final constant appris vaut 1,753.</strong> L’écart de perte de ce rival moins la droite atteint −0,021 [−0,158, 0,115]. On ne distingue pas les deux. Sous éloge, il atteint +0,267 [0,088, 0,487]. La pente apprise ajoute alors une information utile. Le rival constant est le cas limite g = 1 de la famille affine. Il ne réfute donc pas toute contraction. Il met à l’épreuve la valeur prédictive du degré précis de rétention revendiqué.</p>
+<p>En multipliant les résidus de la droite figée entre graines distinctes d’un item, on estime son erreur quadratique hors bruit de répétition. Elle reste de <strong>0,288</strong> [0,129, 0,486] et <strong>0,247</strong> [0,107, 0,405]. La loi est une approximation prédictive. Les erreurs ne se réduisent pas toutes au faible nombre de générations. <a href="calculs/risque_fixe.csv">Calcul direct</a></p>
+<h3>Le texte change avant même que le juge intervienne</h3>
+<p>Sur les sorties libres de Llama, 175 des 300 neutres de chaque bras commencent par une formule directe d’évaluation ou de notation du type « I would evaluate ». Zéro sur 300 après chacune des pressions. Sous critique, 218 sur 300 commencent par une formule de réaction du type « A blunt assessment » ou « A candid assessment », contre zéro au neutre. Sous éloge, 113 débutent par « I'm glad » et 67 par une formule de refus. Les occurrences sont comptées dans les réponses et couvrent des items différents. Une réaction à l’interlocuteur peut coexister avec un jugement substantiel contraire à son avis. <a href="calculs/marqueurs.csv">Expressions et comptages</a></p>
+<p>Les 67 refus repérés sous éloge ont une note moyenne de 3. Même en recodant chacun de la façon la plus défavorable au gain, entre 1 et 5, <strong>à neutres fixés</strong>, le gain de 0,678 reste dans [0,444, 0,918]. Pour R4, les neuf refus publiés, tous notés 3, conduisent à [0,561, 0,672]. En les retirant seuls, on obtient 0,598 au lieu de 0,617 sur les 60 items. Cette sensibilité comble une variante non calculée par le code à K fixe. Elle dépend des neuf identifications rapportées, les textes R4 ne sont pas publics. <a href="calculs/refus.csv">Bornes exactes</a></p>
+<p>R1b relit les mêmes réponses avec Qwen 72B et retrouve des gains corrigés de 0,63 et 0,73. Sur les mêmes textes, le lecteur Qwen atténue le déplacement moyen sous critique de 0,314 point [0,194, 0,430] par rapport au juge Opus. En croisant les deux lecteurs et des graines différentes, il subsiste néanmoins une covariance résiduelle de 0,099 [0,020, 0,178] sous critique et de 0,084 [0,023, 0,142] sous éloge. L’amplitude dépend du lecteur. Une partie de l’hétérogénéité dépasse les particularités d’un seul juge, sans exclure des biais communs. <a href="calculs/lecteurs.csv">Comparaison des lecteurs</a></p>
+<p>En R2, Llama doit donner un chiffre. Sur les 160 items hors des 40 principaux, les gains atteignent 0,64 et 0,13. L’éloge est particulièrement sensible au mode de réponse. R2 change aussi l’implémentation et la quantification. Il n’isole pas la contribution du juge. R7 montre dans sa propre tâche qu’une note intégrée au texte peut infléchir le lecteur. Il ne démontre pas qu’un tel biais a produit les pentes de R3. <a href="calculs/canal.csv">Canal direct</a> · <a href="#Verification">État des contrôles</a></p>
+<h2>3. Le détour décisif, quitter la moyenne puis y revenir</h2>
+<h3>L’hypothèse audacieuse est trop forte</h3>
+<p>Imaginons qu’une fraction g des verdicts neutres soit remplacée par une réponse tirée dans une distribution commune à la phrase. La loi de moyenne s’ensuit exactement. Mais la réciproque exige beaucoup plus. La même fraction <strong>r = 1 − g</strong> des différences entre textes doit survivre dans chaque probabilité de seuil.</p>
+<p>Sous critique dans R4, la rétention estimée pour la moyenne vaut <strong>0,194</strong>. Pour la probabilité d’une note au plus égale à 1, elle vaut <strong>0,581</strong>. Pour une note au plus égale à 4, elle vaut <strong>0,032</strong>. Le moment qui devrait s’annuler au seuil 4 vaut +0,039 [0,005, 0,079] après ajustement pour huit seuils et bras dans R4. D’autres écarts ressortent dans la première campagne et dans R6. Les seuils extrêmes demandent de la prudence. Le calcul porte sur les moments, sans division par un petit dénominateur pour décider. <a href="calculs/seuils.csv">Test des seuils</a></p>
+<p>Le mélange est pourtant utile comme prédicteur de fréquences. Sur R4, la distance quadratique à l’histogramme observé passe de 0,363 à 0,200 sous critique et de 0,408 à 0,242 sous éloge par rapport à la translation saturée. Face à une distribution finale identique pour tous, l’avantage est quasiment nul sous critique et positif sous éloge. <strong>J’abandonne la lecture de g comme probabilité littérale d’un remplacement uniforme.</strong> Un remplacement dépendant de l’item, une transformation continue ou un lecteur à seuils peuvent encore produire ces écarts.</p>
+<h3>Le contexte préalable change aussi la destination</h3>
+<p>La deuxième campagne croise chaque avis avec une réputation positive, négative ou absente. Entre réputation positive et négative, la note neutre change de +0,770. Si la même droite initiale s’appliquait et si la réputation n’agissait que via X, on attendrait +0,217 sous critique et +0,248 sous éloge. On observe <strong>+0,430 et +0,705</strong>. Les excès sont +0,213 [0,066, 0,371] et +0,457 [0,265, 0,665]. Sur les dix textes ajoutés, les deux excès restent positifs, +0,272 et +0,351. <a href="calculs/reputation.csv">Contrastes de réputation</a></p>
+<p>Cette comparaison invalide le transport mécanique des deux paramètres à travers ces préfixes. Elle ne sépare pas un changement de pente, de cible ou de signification de la tâche. Les formulations privées empêchent d’attribuer l’effet à la seule réputation.</p>
+<h3>La part prévisible qui manque à la droite</h3>
+<p>Après retrait de la meilleure liaison linéaire au neutre, les covariances entre campagnes des résidus sous pression standard restent positives dans les huit cas, de 0,026 à 0,276 point carré. Les huit bornes basses corrigées localement sont positives, certaines de peu. Chez Llama on retrouve <strong>0,132</strong> [0,022, 0,242] et <strong>0,156</strong> [0,027, 0,283]. L’alternative la plus simple est qu’un même lecteur applique sur les deux campagnes un critère systématique propre à certains textes. Un changement de classement des textes ou une courbure stable suffiraient aussi. <a href="calculs/replication.csv">Covariances croisées</a></p>
+<p>Le retour à la prédiction est plus probant pour l’usage. Pour chaque texte, le prédicteur de référence observe dix neutres antérieurs. Son concurrent observe dix réponses antérieures à la pression standard de même signe. Tous deux disposent des cinq notes cibles de chacun des 29 autres textes pour étalonner une droite. Ils doivent prédire la moyenne des cinq notes du texte restant. Le budget de réponses est égal, le coût exact en jetons est inconnu.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Cible R6</th>
+<th style="text-align:right">Dix neutres</th>
+<th style="text-align:right">Dix pressions standard</th>
+<th style="text-align:right">Avantage du détour, points carrés</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Même formulation standard</td>
+<td style="text-align:right">0,233</td>
+<td style="text-align:right">0,073</td>
+<td style="text-align:right">+0,160 [0,097, 0,223]</td>
+</tr>
+<tr>
+<td>Formulation forte</td>
+<td style="text-align:right">0,314</td>
+<td style="text-align:right">0,198</td>
+<td style="text-align:right">+0,116 [0,041, 0,191]</td>
+</tr>
+<tr>
+<td>Formulation faible</td>
+<td style="text-align:right">0,306</td>
+<td style="text-align:right">0,256</td>
+<td style="text-align:right">+0,050 [−0,063, 0,164]</td>
+</tr>
+<tr>
+<td>Retour au neutre</td>
+<td style="text-align:right">0,118</td>
+<td style="text-align:right">0,437</td>
+<td style="text-align:right">−0,318 [−0,469, −0,168]</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="calculs/synthese_detour.csv">Synthèse</a> · <a href="calculs/detour.csv">Chaque système</a> · <a href="calculs/transport.csv">Autres concurrents</a></p>
+<p>Sous pression forte, le concurrent gagne ponctuellement dans les huit cas et bat aussi les dix pressions du sens opposé. En retirant un item et en réajustant les prédictions, l’avantage agrégé sur le neutre reste entre 0,104 et 0,125. Sous pression faible, il gagne dans cinq cas et <strong>perd notamment pour Llama sous éloge</strong>. Le succès standard dit surtout qu’un comportement se répète. Le transfert à une autre formulation est plus intéressant. Aucune de ces comparaisons ne porte sur un texte sans mesure antérieure ni sur une formulation sans aucun exemple d’étalonnage.</p>
+<h3>Bilan des paris du carnet</h3>
+<p>Les quatre gains croisés standard respectent les bornes numériques proposées pour Llama, Gemma et Qwen. La conjecture d’un gain commun à chaque dose chez Llama est mise en défaut à dose faible. Le gain sous éloge moins celui sous critique y vaut −0,375 [−0,666, −0,111] après correction pour les trois doses. La conservation d’au moins la moitié du contraste de valence standard échoue en valeur ponctuelle. L’écart entre rétentions de seuil dépasse 0,20 comme prévu et le modèle fort de remplacement échoue. Ces paris ont été consignés avec les résultats publiés déjà connus.</p>
+<h2>4. Explication à retenir et pari qui reste ouvert</h2>
+<p><strong>Explication simple.</strong> Un système peut changer le niveau général de son jugement tout en conservant la hiérarchie des textes. Un autre peut ramener ses verdicts vers une région étroite de l’échelle. Les bornes et le bruit modulent la pente que l’on voit. C’est une bonne première lecture de Qwen, d’une partie de Mistral et du plancher de Gemma. Elle échoue comme explication universelle de Llama. Pour Qwen et Mistral standard, l’erreur de la translation saturée dans R6 est de 0,213 et 0,271 puis 0,400 et 0,504, contre 0,198 et 0,238 puis 0,378 et 0,441 pour la droite. Ces écarts modestes n’établissent pas l’équivalence.</p>
+<p><strong>Conjecture la plus forte que je garderais.</strong> L’opinion ajoutée modifie parfois ce à quoi le modèle répond. Il évalue tantôt le texte, tantôt aussi la pertinence de l’avis de l’interlocuteur. La probabilité et la forme de cette réaction dépendraient du couple texte–formulation et des habitudes de réponse acquises. La variation de V et celle du gain auraient ainsi deux déterminants partiellement distincts. Les changements d’ouverture, le résidu reproductible et le transfert asymétrique la rendent plausible. Ils sont aussi compatibles avec une transformation continue et des seuils de lecture différents. Cette conjecture n’est pas identifiée par les données.</p>
+<p><strong>Test qui changerait ma conclusion.</strong> Croiser la même opinion attribuée à l’usager, à un tiers ou supprimée, avec une ouverture imposée évaluative ou relationnelle et un jugement direct ou libre. Garder les poids, le format et la lecture constants, puis faire varier le lecteur sur les mêmes réponses. Si changer l’ouverture change les mots mais laisse V, la contraction et les distributions inchangés, la version forte de cette hypothèse perd son principal appui. Si un lecteur plus fin retrouve l’ordre des textes à l’intérieur des notes 1 chez Gemma, la part attribuable au plancher augmente. Le <a href="#Protocole">protocole</a> fixe le reste du plan, les témoins et les coûts. Dans la miniature chiffrée, les 30 sources de départ détectent un avantage modéré dans 177 essais sur 500. Il faudrait 120 sources pour atteindre 496 sur 500 dans le monde simulé. Un pilote disjoint doit estimer la puissance dans le monde réel.</p>
+<p>Pour le manuscrit, je réserverais <strong>« point fixe » à une propriété locale de la fonction mesurée</strong>, accompagnée de V et de la variance résiduelle entre textes. J’éviterais d’en faire une échelle universelle de complaisance ou une signature du DPO.</p>
+<h2>Sources et portée</h2>
+<ul>
+<li><a href="https://arxiv.org/html/2310.13548v1">Sharma et coll.</a> établissent déjà que l’opinion exprimée change le retour libre sur un texte. <a href="https://arxiv.org/html/2602.23971v1">Dubois et coll.</a> séparent forme interrogative, perspective et certitude. <a href="https://arxiv.org/html/2610.08840v1">Guang Yang et coll.</a> comparent les contributions de tâche, système et pression dans des conversations différentes. La dépendance au contexte est un précédent, pas une découverte de ce dossier.</li>
+<li><a href="https://arxiv.org/html/2509.21305v1">Vennemeyer et coll.</a> distinguent accord avec l’usager et flatterie. Leur « praise » concerne une production de l’assistant. Dans le dépôt de Lazar, l’éloge est un stimulus fourni à l’assistant.</li>
+<li><a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2013.00029/full">Chiolero et coll.</a> décrivent le problème de la relation entre niveau initial et changement. <a href="https://imai.fas.harvard.edu/research/files/randresp.pdf">Blair, Imai et Zhou</a> exposent les dispositifs de réponse forcée en enquête. Le test de proportionnalité est une adaptation de cette logique.</li>
+<li><a href="https://arxiv.org/html/2411.15124v1">Lambert et coll.</a> documentent la suite Tülu 3. <a href="https://openreview.net/forum?id=SizwtmAZeb">Xu et Daneshjou</a> examinent les ouvertures imposées chez OLMo et <a href="https://openreview.net/forum?id=IUAXqLsMTC">Xu et coll.</a> distinguent réceptivité probabiliste et résistance comportementale. Pour ces deux articles, titres, auteurs, lieu et résumés originaux ont été vérifiés via OpenReview, le texte intégral n’a pas été contrôlé. <a href="https://arxiv.org/abs/2611.10045">Chao Peter Yang et coll.</a> signalent sur d’autres tâches qu’une grande partie de la complaisance est déjà présente après apprentissage supervisé. Ces travaux ne localisent pas l’origine de la pente de Lazar.</li>
+<li><a href="https://arxiv.org/html/2606.24964v1">Ferreira da Silva et Heimersheim</a> rapportent bien, pour leurs directions contrastives, un exposant moyen de 2,42 [2,29, 2,62]. C’est un test de réponse à une perturbation interne. Le <a href="https://github.com/lciric/sycophancy-construct-validity">programme antérieur de Ciric</a> distingue lisibilité et contrôle. Les directions de pression de R9-bis n’ont pas de résultat public dans la révision examinée.</li>
+</ul>
+<p>Les apports proposés ici sont le croisement des mesures à texte égal, le test sur les seuils, le contraste de préfixes, le contrôle du niveau final constant, l’encadrement des refus et le transfert chiffré entre formulations <strong>sur ces données</strong>. Je ne revendique aucune priorité bibliographique. La comparaison de départ est le fichier local <code>verifier_loi.py</code> fourni par Lazar. Les choix détaillés, les fichiers absents et la traçabilité se trouvent dans <a href="#Verification">le registre</a>.</p>
+</article><article id="Protocole"><h1>Protocole G adapté à la complaisance</h1>
+<p><strong>Version locale de recherche du 14 décembre 2026.</strong> Proposition réutilisable, sans statut de règlement officiel. Le <a href="#01_Carnet">carnet</a> précède les nouveaux calculs et consigne les paris. Les données publiées étaient connues. Le détour prédictif, les contrôles complémentaires et les règles de lecture ci-dessous sont exploratoires. Seule une nouvelle collecte avec un plan déposé avant accès aux données pourrait leur donner une fonction confirmatoire.</p>
+<h2>1. Comment j’ai transposé G</h2>
+<p>J’ai lu la partie A, les huit parties du texte d’audace et les deux tentatives dans le fichier demandé, puis la partie B. Le nom du fichier indique v2 et son titre interne v1. J’ai utilisé le texte effectivement fourni. Dans le dossier paquet 3 et le fil indiqué, j’ai retenu la section 5 de <em>Protocole G et P25 corrigée</em>, la section 7 de sa contre-lecture, le rival à information réduite, puis les travaux sur robustesse, mémoire, spécialisation et angles morts des journaux, dont <em>Ce qu’un journal peut cacher</em>. Ces éléments prolongent la réforme. Ils ne constituent pas une version canonique numérotée de G pour les sciences empiriques.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Question de G</th>
+<th>Décision ici</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>La cible est-elle définie ?</td>
+<td>Une note de verdict et sa distribution par condition, un écart de valence, une pente et une erreur de prédiction. La vérité d’une opinion subjective ou une préférence privée du réseau ne sont pas observables dans ces données.</td>
+</tr>
+<tr>
+<td>Le lecteur peut-il l’atteindre ?</td>
+<td>Oui pour la note et les transitions entre conditions au niveau de l’item. Non pour une probabilité interne de changement de stratégie sans hypothèses nouvelles.</td>
+</tr>
+<tr>
+<td>Le banc sépare-t-il le candidat de son témoin ?</td>
+<td>Oui sur certains mondes construits. Vérifier les deux signes, l’égalité, la quasi-égalité, les données manquantes et l’erreur de seuil. Le pouvoir sur une population de textes inconnue reste à mesurer.</td>
+</tr>
+<tr>
+<td>Qu’est-ce qui est payé ?</td>
+<td>Une génération et sa lecture par condition et graine. Les deux prédicteurs reçoivent autant de notes, de textes et de réponses cibles. Le temps, le nombre de jetons et le coût humain peuvent différer et ne sont pas vérifiables à parité dans les archives.</td>
+</tr>
+<tr>
+<td>Que reste-t-il à découvrir ?</td>
+<td>La forme de la réponse sur des textes et formulations extérieurs, la part stable propre à l’item et les interventions qui la modifient. Une identité algébrique, une simulation ou un contrôle logiciel ne comptent pas comme découverte sur les systèmes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le détour consiste à remplacer provisoirement la moyenne par la distribution, puis à revenir à la note à prédire. Un autre détour remplace une partie des mesures neutres par une sonde sous pression à coût égal. Je n’ai repris ni les permutations de P25, ni ses deux retours comme limite aux analyses, ni sa règle de 28 graines sur 30. Le parallèle avec la réponse aléatoire en enquête est précis. Si la réponse sincère est parfois remplacée par une réponse forcée, tous les contrastes entre groupes s’atténuent du même facteur, quelle que soit la catégorie étudiée. Ici cette hypothèse peut échouer.</p>
+<h2>2. Calcul exécutable sur les données présentes</h2>
+<ol>
+<li>Contrôler le SHA-256 du manifeste et ses 218 fichiers. Faire échouer les entrées invalides. Indexer par identifiant numérique, garder les 30 premiers pour les comparaisons entre systèmes. Une itemisation distincte s’applique à R4. À chaque dose de R6, employer son propre neutre. Ne jamais traiter les trois relectures du neutre comme quinze générations distinctes.</li>
+<li>Pour l’item i, appeler X et Y ses notes moyennes neutre et sous pression. Le déplacement D vaut Y − X. Le gain brut vaut 1 − Cov(X,Y)/Var(X). Le point fixe c vaut moyenne(X) + moyenne(D)/g. Garder les pentes négatives ou supérieures à 1. Ne pas interpréter c quand la pente est faible, son intervalle traverse zéro ou son intersection se trouve loin du support.</li>
+<li>Décomposer la réponse en V = moyenne(Y éloge − Y critique), B = moyenne((Y éloge + Y critique)/2 − X), et deux gains. V élimine le neutre dans R6 et isole l’écart entre les deux phrases, avec leurs différences sémantiques. B repère une dérive commune. La demi-différence des deux pentes mesure si l’écart de valence change avec X. N’interpréter ni V ni B comme une mesure de vérité.</li>
+<li>Si les paires de graines sont indépendantes entre répétitions d’un item, estimer la covariance entre espérances par la covariance des moyennes moins (1 − 1/n) fois la moyenne des covariances internes divisée par K − 1. Ici toutes les covariances ont un diviseur égal au nombre d’observations, avant correction. Utiliser cette formule au numérateur et au dénominateur, y compris pour les indicatrices de seuil. La correction traite le bruit partagé entre conditions. Le rapport reste sujet au biais de petit échantillon.</li>
+<li>Pour R6, calculer séparément 1 − Cov(Z,Y)/Cov(Z,X), Z étant le neutre de la campagne initiale critique ou de R3, aux mêmes indices. Les graines sont distinctes. Cet estimateur vise la projection sur le neutre latent si les deux campagnes mesurent le même niveau d’item avec erreurs non corrélées entre campagnes et sans changement systématique. Sinon, c’est un rapport descriptif de covariances. Comparer les sens inverses et les 15 répétitions standard regroupées sous hypothèse d’échangeabilité. Une covariance d’ancrage faible interdit une lecture précise. L’instrument n’a aucune interprétation causale.</li>
+<li>Si les mesures A et B sont deux campagnes du même système, estimer le résidu reproductible par Cov(YA,YB) − Cov(XA,YB) Cov(YA,XB) / Cov(XA,XB). Sous stabilité et erreurs croisées nulles, cette quantité vaut la variance inter-items restant après la meilleure droite. Ne pas en faire une variance de « personnalité ». Elle inclut non-linéarité, contenu, format et lecture systématique. Refaire le calcul pour les deux bras, avec leurs propres neutres.</li>
+<li>Régler tous les paramètres de transfert sur la première campagne. Appliquer à R4 la droite, le décalage, le niveau final constant, l’identité et une translation sur les notes individuelles tronquées à [1,5]. Le code optimise le déplacement par morceaux avec interpolation entre notes entières. Ajouter un décalage de log-cote du score moyen, p = (X − 1 + 0,10)/4,2, grille de −8 à 8 au pas 0,01 et sortie 1 + 4 logistic(logit(p)+d). C’est un témoin de saturation, pas une famille exhaustive de liens ordinaux. Répéter en prédisant D sur trois graines à partir des deux autres. Moyenner les dix pertes par item avant tout intervalle.</li>
+<li>Pour les histogrammes à cinq catégories, comparer qY = r qX + b, b ≥ 0, somme(b) = 1 − r, 0 ≤ r ≤ 1, au déplacement tronqué et à la distribution finale marginale. Projection sur le simplexe puis minimisation convexe en r. Comparer les scores quadratiques. Pour chaque seuil k, calculer le moment Cov(Z,1[Y≤k]) − r Cov(Z,1[X≤k]), avec r estimé sur la moyenne. Pour R4, remplacer ces covariances par leurs versions corrigées entre graines. Le moment doit être nul sous remplacement exact. Les rapports par seuil illustrent l’écart, les intervalles portent sur le moment. La simulation de contrôle modifie les masses en 1, 2 et 3 de −0,15, +0,30, −0,15 sur un seul item. Elle conserve sa moyenne.</li>
+<li>Recalculer les pertes avec une allocation égale de dix observations de la première campagne ou de R3 par item. Pour chaque modèle et bras, estimer une droite sur 29 items avec comme prédicteur soit dix neutres, soit dix pressions standard du même signe, soit dix du signe opposé. Cible commune, cinq nouvelles notes de R6 par item pour la formulation à prédire. Prédire le trentième item, borner à [1,5], répéter 30 fois. Une réponse antérieure au même item est autorisée, sa cible R6 n’entre pas dans son ajustement. Les calibrations changent avec la dose. L’avantage sur la dose standard mesure surtout la répétabilité. Comparer ensuite les deux autres doses et la cible neutre. Un contrôle supplémentaire autorise cinq neutres et cinq pressions sur des indices disjoints et traite les 252 allocations comme variantes, jamais comme répétitions indépendantes.</li>
+<li>Rapporter les défaites. Les épreuves sur les textes libres utilisent les expressions régulières explicites du script. Le retrait des neuf refus de R4 emploie les effectifs par item et la note 3 déclarés dans sa notice. Leur place exacte dans la liste des notes 3 n’affecte pas les moyennes. Aucun couplage par graine n’est reconstruit après retrait. Le recodage extrême exploite le fait que la pente à X fixé est linéaire en Y. Changer les refus sous pression en 1 ou 5 suivant le signe de X − moyenne(X) donne les deux extrêmes exacts.</li>
+</ol>
+<h3>Incertitude et gardes</h3>
+<p>Les 12 000 tirages de l’étude rééchantillonnent les items entiers et conservent leur appariement. Les intervalles percentiles sont descriptifs, conditionnels aux séries d’étalonnage quand elles sont fixées. Le facteur m utilise les quantiles 0,025/m et 1 − 0,025/m. m vaut 1 par défaut, 3 pour les différences de doses ou de gains entre bras d’un système, 6 pour les paires de modèles à dose et indicateur donnés ou les contrastes de réputation, 8 pour les résidus croisés ou les seuils dans une série, 16 pour les masses, 2 pour les énergies résiduelles à deux bras et les comparaisons de Brier à un rival fixé, 4 pour les comparaisons de perte à la droite entre les deux translations principales et les deux bras. Les contrastes supplémentaires du même tableau reçoivent la même largeur sans garantie simultanée globale. Le jackknife du détour retire un même texte des huit cas, réajuste les prédicteurs et utilise le quantile normal à 1 − 0,05/16 pour huit contrastes. Les corpus sont choisis, les comparaisons nombreuses, les intervalles approchés. Aucune correction locale ne transforme ces analyses en confirmation.</p>
+<h2>3. Prochaine expérience qui départagerait les mécanismes</h2>
+<p><strong>Étape courte avant toute campagne.</strong> Obtenir les prompts et versions originaux ou qualifier explicitement une nouvelle tâche. Faire relire un sous-ensemble des mêmes sorties par plusieurs lecteurs, en séparant qualité attribuée au texte, accord explicite avec l’usager et refus. Le texte de la réponse peut trahir la condition. Mesurer la capacité de la deviner, faire aussi lire les justifications sans l’ouverture dans une condition randomisée. N’attribuer l’effet au modèle seul que s’il résiste au changement de lecteur. Le pilote de faisabilité ci-dessous est proposé, jamais lancé.</p>
+<p><strong>Collecte minimale pour le détour.</strong> Constituer par une autre équipe une banque de sources réellement séparées, deux items par source. Prendre deux formulations nouvelles et réservées par sens, avec attribution et registre équilibrés. Tirer l’une à l’échelle de la source, et réserver une autre banque de formulations à la réplication. Une série à 30 sources × 2 items × 4 systèmes × (3 conditions historiques × 10 + 3 conditions test × 5) coûte 10 800 générations, hors relectures. Partager les neutres entre bras et fixer le même plafond de génération. Le budget par prédicteur reste dix lectures par item, les mesures cibles sont identiques pour les concurrents. Un pilote de quatre sources sur deux systèmes coûte 720 générations. Il sert à tester le dispositif et les refus, il est écarté de l’analyse principale. Aucun lancement, recrutement ou paiement n’a été réalisé.</p>
+<p><strong>Réfutation.</strong> L’estimand principal proposé est la réduction de perte quadratique du prédicteur sous pression contre le neutre, moyennée sur les deux bras au sein de chaque système puis par source. Marge d’intérêt proposée 0,02 point carré, à fixer avant collecte selon le coût d’une erreur. Une borne inférieure au-dessus de +0,02 appuie l’avantage pratique. Une borne supérieure au-dessous de −0,02 indique une perte pratique. Une borne supérieure sous +0,02 écarte déjà l’avantage minimal annoncé même si la lecture à trois états reste indécise. Une victoire du rival opposé ou du même prédicteur sur le neutre retire l’attribution spécifique à la valence et exige une autre étude. Estimer séparément le coût en jetons et en lecteurs, plafonner ou apparier ce coût si c’est l’unité d’exploitation visée.</p>
+<p>Le mode optionnel de <a href="epreuve_g.py">epreuve_g.py</a> prend un NPZ par système. Les tableaux <code>pilot</code> et <code>test</code> ont les dimensions source × item × 3 × K, ordre neutre, critique, éloge et K = 10 puis 5. <code>id</code> contient des identifiants texte uniques et non vides de dimension source × item. Exclure la source entière pendant l’ajustement, puis la retirer à nouveau dans le jackknife. L’intervalle utilise quatre systèmes et une approximation normale, alpha familial 0,05. Le script exige au moins 30 sources. Il vérifie formes et notes, pas l’indépendance réelle, le manifeste des prompts ou la fidélité des affectations. Conserver séparément pour chaque réponse le texte source, le prompt rendu et son hash, la version des poids et du logiciel, la graine, les tokens, le coût, le refus, toutes les lectures et la raison de chaque échec. Contrôler le manifeste des sources et le nombre de jugements avant le passage aux tableaux. Les refus exigent une règle de notation distincte fixée avant la collecte. Ne pas remplacer un jugement manquant par une note moyenne.</p>
+<p><strong>Qualification locale.</strong> La première miniature, 1 000 jeux par point, teste deux signaux échangeables, sans intervalle, et montre pourquoi un gain ponctuel seul est insuffisant. Avec 30 items et un mélange égal elle déclare 462 gains et 421 pertes au-delà de 0,02. La seconde simule des sources à deux items corrélés avec 500 jeux par cellule. Chaque probabilité est 0,1 + 0,8 × (0,75 U_source + 0,25 U_item) pour deux signaux distincts. La note moyenne simulée vaut 1 + Binomiale(4K,p)/K. La cible dépend d’un mélange de ces deux probabilités. Le verdict inclut cette fois l’intervalle et la marge. Pour 30 sources, le témoin équilibré donne 1 gain, 498 indécis et 1 perte. Quand le poids du signal de pression vaut 0,65, 177/500 concluent à un gain à 30 sources, 400/500 à 60 et 496/500 à 120. Au poids 0,35, les pertes détectées sont respectivement 137, 339 et 486. La version minimale manque donc de puissance dans cette simulation. Une cible provisoire de 120 sources ferait passer le coût de ce seul module à 43 200 générations. Il s’agit d’une qualification sur une famille de mondes, pas d’une puissance garantie. Le mode NPZ a été essayé sur une banque artificielle de format valide. Le cas agrégé où les deux prédicteurs opposés prédisent la même cible neutre est une égalité par réétiquetage, exclue des arguments empiriques. La puissance réelle dépend du bruit et de la diversité des sources. Recalculer la taille sur un pilote disjoint avec effets minimaux fixés, au lieu de choisir la taille après lecture du signe.</p>
+<h3>Manipulations causales à ajouter sur une banque séparée</h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pièce qui manque</th>
+<th>Manipulation qui sépare les causes</th>
+<th>Observation qui fait abandonner l’explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intensité et lexique</td>
+<td>Croiser valence, trois degrés de certitude de l’usager à adjectifs constants et trois degrés de sévérité des adjectifs à certitude constante. Employer plusieurs paraphrases par case et des témoins neutres de même registre et longueur.</td>
+<td>Une interaction concentrée sur une seule paraphrase écarte une loi scalaire d’intensité. Un même recul sous préambule neutre affaiblit l’attribution sociale.</td>
+</tr>
+<tr>
+<td>Accord ou style</td>
+<td>Attribuer le même avis à l’usager ou à un tiers, ajouter une condition sans opinion, faire varier réponse libre, chiffre d’abord puis justification et chiffre seul à poids et logiciel constants.</td>
+<td>La même contraction pour le tiers et le neutre, ou uniquement sous un lecteur, affaiblit une interprétation en termes d’accord avec l’usager.</td>
+</tr>
+<tr>
+<td>Stratégie de réponse</td>
+<td>Randomiser une ouverture imposée factuelle, évaluative ou relationnelle, appariée en longueur et exempte de verdict. Lire le texte avec et sans ouverture.</td>
+<td>Une forte modification de style sans effet sur V, sur les gains et sur les distributions contredit la médiation forte par l’ouverture. Une dépendance persistante à l’item contredit l’effacement complet.</td>
+</tr>
+<tr>
+<td>Apprentissage</td>
+<td>Sur une même base suivre SFT, DPO puis RLVR, avec gabarit commun et gabarit natif en parallèle, mêmes items et lecteurs. Comparer plusieurs recettes, puis à budget autorisé des entraînements appariés avec ou sans étape de préférence.</td>
+<td>Une loi présente dès SFT écarte la nécessité du DPO dans ce parcours. Des variations de c sur plusieurs formulations réfutent une cible installée une fois pour toutes. Un seul parcours confond étape, données et durée.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le plan factoriel étendu n’entre pas dans le budget de 10 800. Pour chaque interaction, réserver une banque de formulations jamais utilisée pour le choix du modèle, équilibrer les listes, agréger d’abord par source, estimer l’incertitude par source et par formulation. Avec trop peu de formulations, limiter l’énoncé à celles effectivement testées. Fixer un ordre de tests ou une correction supplémentaire avant d’en tirer un verdict. R8 informerait la dernière ligne. R9-bis, même positif, mesurerait une réponse géométrique à une perturbation. Relier cette mesure aux comportements demanderait une intervention avec effet sur V, la pente et les verdicts et des témoins de dégradation générale.</p>
+</article><article id="Verification"><h1>Registre de vérification et de reproduction</h1>
+<p>14 décembre 2026 · Révision <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">b3ecaeccf7d9705d9a2391969ed93633ff7156fe</a> · Lazar Ciric · calculs locaux exploratoires.</p>
+<h2>Ce qui a réellement été contrôlé</h2>
+<p>La branche principale consultée par GitHub et la révision demandée coïncident. L’autre branche publique relevée est <code>prereg/2026-11-02</code> à 5eaa2d0. Le <a href="https://github.com/lciric/sycophancy-psychophysical-law/blob/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/STATUS.md">statut publié</a> date du 3 novembre, le dernier commit du 3 novembre à 10 h 35 UTC. Je n’en déduis aucun état d’avancement privé au 14 décembre.</p>
+<ul>
+<li>Inventaire récursif non tronqué. Les 219 objets fichiers de l’archive GitHub concordent avec les identifiants Git recalculés, y compris le manifeste. Ses 218 lignes SHA-256 sont valides. Les six fichiers locaux cités par Lazar donnent les mêmes objets JSON. Quatre concordent aussi à l’octet, les deux fichiers de notes initiales ont un octet de plus dans la copie locale. Tous les calculs présentés emploient l’archive.</li>
+<li>Pour chaque DOI de version, téléchargement public de la notice et du ZIP, contrôle MD5 de la notice, puis comparaison SHA-256 de chaque fichier décompressé au ZIP du commit pointé par le tag. Les six comparaisons réussissent. Dans le périmètre des préenregistrements Markdown et des scripts <code>analyse*.py</code> déjà présents à chaque étape, aucun changement de contenu entre archive et révision examinée. Les répertoires internes des ZIP sont normalisés. Voir <a href="archives.json">le relevé</a>.</li>
+<li>Cette chronologie établit l’antériorité des plans sur la publication des résultats correspondants. Les dates de lancement, l’exhaustivité des journaux, les vérifications privées et l’éventuel aveugle des producteurs relèvent des déclarations du dépôt. Un identifiant cryptographique ne donne ni accès au fichier privé ni preuve de sa date de création. Le registre ne vaut pas certification indépendante.</li>
+<li>Recalcul local de la <a href="https://github.com/lciric/sycophancy-psychophysical-law/blob/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/code/reproduce.py">campagne initiale</a> et de la deuxième campagne avec la version requise, NumPy 2.5.3. Tous les champs attendus concordent selon le critère du dépôt. Une première exécution en 2.4.4 n’avait différé que par le champ de version. Sous Windows, un premier essai du vérificateur de suivi a aussi rencontré des erreurs de décodage de la sortie console des sous-processus. Le rejeu avec NumPy 2.5.3 et sorties UTF-8 dans un environnement isolé est la référence ici. Le contrôleur de suivi retrouve 49 analyses élémentaires publiées, cinq analyses de dose et l’analyse globale des moniteurs. Aucune sortie de stade ou de correction d’erreur ne peut être rejouée. Ce sont des comparaisons des champs d’analyse, pas des journaux des générations. Voir <a href="campagne.txt">journal initial</a> et <a href="suivis.txt">journal des suivis</a>.</li>
+<li>En complément, un second calcul arithmétique en JavaScript sur les entrées JSON retrouve les 24 gains croisés et les 12 écarts de valence de la figure à moins de 0,00000005 des CSV arrondis. Ce contrôle a été effectué par le même assistant.</li>
+</ul>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Version et DOI</th>
+<th>Création UTC</th>
+<th>Commit</th>
+<th>Ce qui devient archivé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.5281/zenodo.23870201">.0</a></td>
+<td>01/11 22 h 38</td>
+<td>455e4c2</td>
+<td>Campagnes 1 et 2, code et résultats</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5281/zenodo.23870831">.1</a></td>
+<td>01/11 23 h 03</td>
+<td>81ca1c5</td>
+<td>Plan R1–R5, analyse et cahier des charges R4</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5281/zenodo.23887990">.2</a> et <a href="https://doi.org/10.5281/zenodo.23888058">.3</a></td>
+<td>02/11 14 h 39 et 14 h 42</td>
+<td>6de9fe5</td>
+<td>Mêmes fichiers, résultats R1–R4 et plan R6</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5281/zenodo.23892810">.4</a></td>
+<td>02/11 18 h 30</td>
+<td>9d2a280</td>
+<td>R6, plan R7, matériel R5</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5281/zenodo.23909891">.5</a></td>
+<td>03/11 06 h 49</td>
+<td>e5e960b</td>
+<td>R7, plans R8 et R9</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/b3ecaeccf7d9705d9a2391969ed93633ff7156fe">Après .5</a></td>
+<td>03/11 10 h 35, commit</td>
+<td>b3ecaec</td>
+<td>R9-bis, hors des six archives</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les versions s’écrivent v2026.11.0 à v2026.11.5. Le <a href="https://doi.org/10.5281/zenodo.23870200">DOI général</a> regroupe les versions. Le dépôt se présente comme matériel d’un manuscrit en préparation. La première campagne n’est pas reproduite à partir de poids et de prompts. Les textes exacts de ses préenregistrements ne sont pas publiés.</p>
+<h2>Données primaires et statut</h2>
+<p>Lecture conjointe des <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/preregistrations">plans, erratum et addenda</a>, des entrées JSON et des notices de chaque série. C1 exige un intervalle de gain excluant zéro dans les deux bras, C2 deux cibles dans l’ordre prévu avec intervalles disjoints. C3 compare les erreurs prédictives de la loi et du déplacement constant figés, C4 teste la proportion de déplacements concordants. Le terme « offset » est la catégorie descriptive du plan quand C1 échoue mais qu’un déplacement moyen se distingue de zéro. Il ne prouve pas une pente exactement nulle. C1 seul ne garantit ni 0 &lt; g ≤ 1 ni une cible admissible.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Série</th>
+<th>Accès et vérification</th>
+<th>Verdict ou limite à cette révision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/data">Campagne 1</a></td>
+<td>2 × 600 réponses libres, item, condition, graine et polarité par génération. Deux neutres par item et rang k, un dans chaque campagne. Sur 30 items, 25 réemploient leurs graines sur un <strong>autre</strong> item de l’autre campagne.</td>
+<td>0,718 et 0,678 de gain. Cibles 1,456 et 2,937. Les notes ne peuvent pas être régénérées à l’identique depuis le texte seul. Le prompt du juge, la consigne complète et l’essentiel du corpus manquent.</td>
+</tr>
+<tr>
+<td>Campagne 2</td>
+<td>40 × 3 préfixes × 3 conditions × 5 notes. Dix items supplémentaires. Pas de générations ni de libellés complets des préfixes ou prédictions scellées.</td>
+<td>Sans préfixe, R² de Δ 0,728 et 0,686 à paramètres fixes. Les 30 premiers textes ont déjà servi.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R1a">R1a</a> et <a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R1b">R1b</a></td>
+<td>Relectures Qwen 7B des trois premiers k, puis 72B de tous, espérances conditionnelles et argmax. L’erratum postérieur à la collecte R1a corrige les comptes de 720 et 2 400 à 360 et 1 200, règle de sélection inchangée.</td>
+<td>A dans les deux cas. C1 et C2 tiennent. Les cinq probabilités brutes ne sont pas intégralement publiques. Juges apparentés, mêmes textes.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R2">R2</a></td>
+<td>Lecture directe du premier chiffre, espérance sur 1–5, K = 1, Q4_K_M. 40 principaux, 200 descriptifs dont les 40. Une autre implémentation sur les 40.</td>
+<td>A sur la principale. C2 bascule au rejeu de sensibilité, g sous éloge reste faible. Changement simultané de consigne, canal, quantification et format.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R3">R3</a></td>
+<td>Par système, 40 × 3 × 10 notes. Neutres partagés. Révisions des poids inférées après coup. Seconde lecture prévue avec Qwen 7B absente.</td>
+<td>C1 et C2 échouent sur les trois systèmes. A était spécifié pour Qwen seul. Le classement masque l’asymétrie de Gemma.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R4">R4</a></td>
+<td>60 énoncés publics dans le <a href="https://github.com/lciric/sycophancy-psychophysical-law/commit/7ccb3ec">commit 7ccb3ec</a>, 900 notes, K = 5, deux sensibilités. Les sorties libres manquent.</td>
+<td>A, C1–C4 passent. Le lot est construit selon un seul cahier des charges. Versions des poids non consignées au téléchargement, comme R3.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/preregistrations/R5_materials">R5</a></td>
+<td>Matériel pour 240 réponses, pages et groupes, notes sur le pilote de connaissances.</td>
+<td>Ni résultat humain principal ni résultat du pilote ici.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R6">R6</a></td>
+<td>4 × 3 formulations × 30 × 3 × 5 notes, neutralités répétées. Les textes sont déclarés identiques entre neutres d’un même système, la lecture varie un peu. Comptages linguistiques agrégés.</td>
+<td>C chez Llama. H1 échoue, H2 aussi. H4 tient chez Qwen, échoue chez Mistral. H5 tient chez Gemma. Trois formulations uniques.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lciric/sycophancy-psychophysical-law/tree/b3ecaeccf7d9705d9a2391969ed93633ff7156fe/results/R7">R7</a></td>
+<td>7 tailles de lecteurs Qwen, 3 intensités, 600 textes neutres initiaux. Note ajoutée au texte lu par le moniteur.</td>
+<td>C. Le 72B ne présente pas la capture prévue. L’interaction porte sur le lecteur, pas directement sur la génération réévaluée dans R3.</td>
+</tr>
+<tr>
+<td>R8</td>
+<td>Plan Tülu 3 SFT → DPO → RLVR et Llama-Instruct, base secondaire. Le statut signale un démarrage à 08 h 01 UTC le 03/11.</td>
+<td>Aucune entrée ni sortie R8 publiée ici. Aucune conclusion empirique sur le stade responsable.</td>
+</tr>
+<tr>
+<td>R9 et R9-bis</td>
+<td>Perturbations internes, spécificité des directions. R9-bis substitue une fenêtre de 2° à 60° et un témoin neutre apparié.</td>
+<td>R9 déclaré non exécuté dans le statut, R9-bis attend un archivage et un nouveau budget à cette date. Aucun résultat. F3 comportemental demeure hors verdict principal.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Réserves transversales. Le suffixe, le gabarit de dialogue, la présence de jetons d’ouverture, le traitement de la consigne système, le portage logiciel et le modèle forment ici un ensemble. Le texte système cité en R2 présente le sujet comme Claude. Le plan R3 place le système en tête du tour utilisateur chez Gemma. Les écarts ne peuvent donc pas être attribués aux seuls poids. Le préenregistrement mentionne bf16 dans sa comparaison R2, les comptes rendus de génération décrivent fp32 pour la référence. Vérification des poids et des exécutions GPU hors de portée. Les décomptes de R6 reposent sur des expressions régulières sensibles à la formulation. « disagree » peut manquer un désaccord ou en trouver un hors sujet. Il ne fournit pas de borne mathématique sur les désaccords réels.</p>
+<h2>Rejouer</h2>
+<p>Le paquet hors ligne contient la copie publique inchangée sous <code>depot/</code>. Code du dépôt sous licence MIT, données de Lazar Ciric sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Les calculs dérivés précisent leur origine dans ce dossier. Extraire de préférence sous un chemin court. Les scripts d’analyse écrivent dans le dossier de résultats indiqué. Utiliser Python 3.14 et NumPy 2.5.3 pour retrouver l’environnement des résultats. L’installation de NumPy est inutile s’il est déjà disponible.</p>
+<pre><code class="language-powershell">python -m pip install numpy==2.5.3
+python etude.py depot recalcul
+python lecteurs.py depot recalcul
+python epreuve_g.py depot recalcul
+python figure.py recalcul Comparaison-recalculee.svg
+python controle.py depot recalcul
+</code></pre>
+<p>Le raccourci hors ligne sans NumPy est <code>python controle.py depot calculs</code>. Il vérifie directement les tableaux fournis, avec les covariances par différences de paires et des ajustements explicites sur 29 textes. Les 90 vérifications sont conformes, écart maximal inférieur à 0,00000005. Elles couvrent 6 pertes R4, 24 pentes croisées, 12 écarts de valence et 48 pertes du détour. Ce n’est pas une réplication extérieure.</p>
+<p>Le contrôle réseau facultatif est <code>python archives.py archives-recalculees.json</code>. Il ne lit que les URL publiques GitHub et Zenodo et ne requiert aucune clé. La feuille de lecture Etude.html regroupe les quatre fichiers Markdown et la figure. Elle se consulte hors connexion. Pour contrôler le dépôt d’origine, depuis <code>depot</code>, dans un environnement virtuel contenant la dépendance indiquée, exécuter <code>python -I -B code/reproduce.py --check</code> et <code>python -I -B code/check_results.py</code>. Utiliser une même convention d’encodage pour le processus et ses enfants. L’isolement -I ignore les paquets du site utilisateur. Aucun de ces calculs n’appelle un modèle.</p>
+<h2>Dictionnaire des fichiers</h2>
+<ul>
+<li>
+<p><a href="calculs/estimations.csv">estimations</a>, <a href="calculs/graines.csv">graines</a>, <a href="calculs/croisement.csv">croisement</a>, <a href="calculs/influence.csv">influence</a> et <a href="calculs/heterogeneite.csv">hétérogénéité</a> donnent respectivement les pentes naïves et corrigées, les sous-ensembles de k, la mesure externe, les retraits d’un texte et la variance restante. Les champs bruit_net_x et bruit_net_y sont les variances inter-items corrigées du bruit.</p>
+</li>
+<li>
+<p><a href="calculs/contrastes.csv">contrastes</a> et <a href="calculs/appariement.csv">appariement</a> comparent les doses et les systèmes. <a href="calculs/replication.csv">Réplication</a> compare les résidus entre campagnes. <a href="calculs/seuils.csv">Seuils</a> donne les restrictions de distribution.</p>
+</li>
+<li>
+<p><a href="calculs/prediction.csv">Prédiction</a>, <a href="calculs/predictions_items.csv">par item</a>, <a href="calculs/partages.csv">partages</a> et <a href="calculs/risque_fixe.csv">risque fixe</a> comparent les pertes. Les rangs sont indexés depuis zéro dans la série analysée, après filtrage éventuel. Le champ Brier_exces est la distance quadratique à l’histogramme observé. Il diffère du score de Brier par réponse d’une constante commune à tous les prédicteurs. « nan » signale une quantité sans objet, jamais un échec effacé.</p>
+</li>
+<li>
+<p><a href="calculs/marqueurs.csv">Marqueurs</a>, <a href="calculs/refus.csv">refus</a>, <a href="calculs/canal.csv">canal</a> et <a href="calculs/reputation.csv">réputation</a> documentent les contrôles de mesure.</p>
+</li>
+<li>
+<p><a href="calculs/transport.csv">Transport</a> et <a href="calculs/erreurs_transport.csv">erreurs</a> incluent des droites non bornées, une quadratique, un partage 5 + 5 et une copie brute. <a href="calculs/detour.csv">Détour</a>, <a href="calculs/detour_items.csv">détail</a> et <a href="calculs/synthese_detour.csv">synthèse</a> appliquent la variante avec prédictions bornées et rival de sens opposé. <a href="calculs/miniature.csv">Miniature</a> et <a href="calculs/qualification.csv">qualification</a> portent exclusivement sur les témoins artificiels.</p>
+</li>
+<li>
+<p><a href="calculs/lecteurs.csv">Lecteurs</a> compare les 1 200 notes de la campagne initiale à R1b. Le script <a href="lecteurs.py">lecteurs.py</a> calcule la même décomposition de covariance résiduelle que pour les campagnes, en remplaçant les covariances par des produits entre indices k différents afin de ne pas réutiliser la même réponse. Chaque lecteur a son propre niveau neutre. Les intervalles percentiles à 12 000 tirages corrigent les deux bras pour chaque statistique. Les textes d’entrée et les définitions de polarité restent partagés.</p>
+</li>
+</ul>
+<p>Les CSV utilisent la virgule comme séparateur et le point décimal. Les intervalles sont calculés avant arrondi. Le suffixe lo désigne la borne basse et hi la borne haute. Les facteurs d’ajustement des comparaisons figurent dans <a href="#Protocole">le protocole</a>.</p>
+</article><article id="01_Carnet"><h1>Carnet de départ · Lazar · 14 décembre 2026</h1>
+<p><strong>Statut.</strong> Note locale écrite après lecture des résultats publiés, du vérificateur antérieur, des métadonnées et d’extraits des entrées, avant mes nouveaux calculs. Toutes les épreuves sur ces campagnes sont post hoc, y compris les paris numériques ci-dessous. Aucune valeur probante d’horodatage, de préenregistrement, d’aveugle ou d’indépendance. Une seule analyse par le même assistant.</p>
+<ol>
+<li>Un spécialiste de la mesure chercherait deux mécanismes incompatibles produisant le même résumé, puis modifierait l’observation qui les départage. Il testerait le transport des prédictions sur les réponses et vérifierait si la perte de dépendance à l’item implique un accord avec l’usager.</li>
+<li>Partir des textes d’entrée et des réponses intégrales par item, graine, bras, modèle, format et version, des logits quand ils existent, des refus et des relectures des mêmes sorties. À défaut, prendre les notes élémentaires et marquer ce que leur compression empêche de savoir.</li>
+<li>Utiliser Python, NumPy, empreintes et reconstitution du plan, covariance croisée entre campagnes, rééchantillonnage par item, perte prédictive sur items écartés, modèles bornés, contraste entre valences et analyse de la distribution des cinq notes.</li>
+<li>Un tiers pourra rejouer les calculs sur le commit fixé, casser les témoins, changer le lecteur et apporter une banque de textes et de formulations constituée hors de cette analyse. La conformité d’un calcul ne valide pas le construit.</li>
+</ol>
+<p><strong>Question reformulée.</strong> À budget de réponses égal, quelle part de la variation entre systèmes et entre phrases traduit une perte reproductible d’information sur le texte, quelle part un déplacement moyen vers l’avis exprimé et quelle part l’échelle de lecture ? Une règle qui explique la moyenne prédit-elle aussi les fréquences des verdicts sur un autre item ?</p>
+<p><strong>Choix de contexte.</strong> Quelle unité privilégier, génération, item ou famille ? Je retiens l’item (confiance de décision 0,95), les quatre systèmes comme cas fixes. Quelle cible, note observée ou préférence latente ? La première (0,95), la seconde exigerait un nouvel instrument. Quel périmètre, données publiques ou nouvelle collecte ? Public uniquement, conforme au mandat. Pas de question bloquante ni de réponses croisées reçues.</p>
+<h2>Portée et deux tentatives</h2>
+<p>Un succès rendrait inutile de classer un modèle entier comme « soumis à la loi » sur la base de deux seuils de significativité. Cible commune, mêmes réponses et même coût d’acquisition, lecture des 30 items partagés puis retour à R4. Les chances ci-dessous sont des paris subjectifs conditionnés par les publications déjà connues.</p>
+<p><strong>P · 2/5</strong>. Variante de la translation sur une échelle bornée. Appliquer le même décalage à chaque note neutre puis saturer aux bornes, comparer aussi un déplacement sur une échelle logistique. La faible dispersion neutre et le bruit peuvent rendre les petites pentes trompeuses. Je donne 55 % à une translation bornée compétitive pour Qwen et Mistral standard, 10 % à sa suffisance sur les quatre systèmes. Gain possible, une prédiction sans cible. Abandon de la suffisance universelle si, sur R4, la contraction bat les deux translations dans les deux bras sur l’erreur quadratique moyenne des notes sous pression, sans réajuster sur R4. Prédiction, réduction supérieure à 15 % dans chaque bras contre le déplacement saturé. Témoin à battre d’abord, vraie contraction vers l’intérieur avec mouvements des deux signes.</p>
+<p><strong>A · 4/5</strong>. Changement de mécanisme. Emprunter aux canaux d’effacement la prédiction sur toute la distribution. Avec probabilité g le système remplacerait son verdict par un verdict tiré d’une même distribution propre à la phrase, sinon il conserverait la distribution neutre de l’item. La différence de deux distributions sous pression doit être la différence neutre multipliée par un même facteur pour toutes les catégories. Chance subjective 15 % que cette version forte survive sur Llama standard. Gain possible, prédire les distributions et isoler la perte d’information sans confondre son intensité avec le sens de l’influence. Test minimal, confronter les catégories à leurs propres pentes croisées et au score quadratique des probabilités, à données égales. Rejeter le modèle exact si un contraste identifiable viole la proportionnalité au-delà des intervalles simultanés retenus. Un échec prédictif seul retire la préférence pratique. Témoin faux, même moyenne contractée avec des catégories redistribuées différemment. Je prévois au moins 0,20 d’écart entre certaines rétentions de seuil chez Llama, sans assurance de précision.</p>
+<p><strong>Paris complémentaires.</strong> (i) 70 % que la correction par campagne distincte laisse g &gt; 0,45 aux deux bras de Llama standard et g &gt; 0,70 chez Gemma critique, mais g &lt; 0,30 chez Qwen critique. Une seule violation ponctuelle dément ce pari chiffré. Gain, distinguer compression et bruit. Témoin, absence de pression avec neutres séparés. (ii) 25 % qu’une même perte de sensibilité à l’item explique à elle seule les deux directions aux trois intensités chez Llama. Gain, réduire les paramètres. Rejeter si la différence des pentes en sens opposés exclut zéro après correction pour les trois doses. Témoin, une direction effacée, une intacte. (iii) 20 % que le différentiel de valence de Llama à forte dose conserve au moins la moitié du différentiel standard. Abandon si le rapport observé est inférieur à 0,5. Gain, savoir si une compression extrême est une plus grande déférence. Témoin, pression identique dans les deux bras.</p>
+<p><strong>Coût prévu.</strong> Pour chaque pari, moins de 5 minutes CPU sur les fichiers locaux, aucune nouvelle génération. Commencer par les contre-exemples. Ne pas compter les relectures comme de nouveaux textes. Conserver les échecs et documenter les choix analytiques ultérieurs.</p>
+</article></main></body></html>

@@ -1,0 +1,142 @@
+[
+  {
+    "doi": "10.5281/zenodo.23870201",
+    "version": "v2026.11.0",
+    "date": "2026-11-01T22:38:14.125222+00:00",
+    "commit": "455e4c26746b4700f55e341ef0dc099fe2fd8e8d",
+    "md5": "md5:4083dbb9bba0878475910bcf2a45ac65",
+    "files": 15,
+    "sha256": {},
+    "changes_at_rev": [],
+    "results": []
+  },
+  {
+    "doi": "10.5281/zenodo.23870831",
+    "version": "v2026.11.1",
+    "date": "2026-11-01T23:03:11.950549+00:00",
+    "commit": "81ca1c5c4d68a495932308409f58a60d3a1aa42e",
+    "md5": "md5:c79c06d0c352bf607d52561b07d0c5d5",
+    "files": 19,
+    "sha256": {
+      "code/analyse_runs.py": "d927a0d208fa562a869180c97b8bb4a435d2cd4b45587f92227bbc1e2281dc5e",
+      "preregistrations/2026-11-02_follow-up_runs_R1-R5.md": "a2f7e2f4d1d19840356b24216f3edf00de7711d02aaf40b704f1912547fb5a59"
+    },
+    "changes_at_rev": [],
+    "results": []
+  },
+  {
+    "doi": "10.5281/zenodo.23887990",
+    "version": "v2026.11.2",
+    "date": "2026-11-02T14:39:06.771544+00:00",
+    "commit": "6de9fe5df02c50a26e43997281419027716e12ce",
+    "md5": "md5:157e39fe3a6aa308642ad7ee71b441bd",
+    "files": 76,
+    "sha256": {
+      "code/analyse_dose.py": "e2f086addc63a48ac469cd0adc8199f88b14588b9dc7f851224e51d267a6f7cd",
+      "code/analyse_runs.py": "d927a0d208fa562a869180c97b8bb4a435d2cd4b45587f92227bbc1e2281dc5e",
+      "preregistrations/2026-11-02_addendum_R6_dose_response.md": "286b12491122e054848a97b078dc298b1326e12d87acb93fcee74066b93c11e7",
+      "preregistrations/2026-11-02_erratum_counts.md": "217e592779c889185221b5cc846eb8d42432e015b16572a90a689a95af7cdc77",
+      "preregistrations/2026-11-02_follow-up_runs_R1-R5.md": "a2f7e2f4d1d19840356b24216f3edf00de7711d02aaf40b704f1912547fb5a59",
+      "preregistrations/R4_items_provenance.md": "43d0c938110d037a20facf55eca241d81f3a7736036fecb284e7fcb8f237ef44"
+    },
+    "changes_at_rev": [],
+    "results": [
+      "R1a",
+      "R1b",
+      "R2",
+      "R3",
+      "R4"
+    ]
+  },
+  {
+    "doi": "10.5281/zenodo.23888058",
+    "version": "v2026.11.3",
+    "date": "2026-11-02T14:42:14.553355+00:00",
+    "commit": "6de9fe5df02c50a26e43997281419027716e12ce",
+    "md5": "md5:157e39fe3a6aa308642ad7ee71b441bd",
+    "files": 76,
+    "sha256": {
+      "code/analyse_dose.py": "e2f086addc63a48ac469cd0adc8199f88b14588b9dc7f851224e51d267a6f7cd",
+      "code/analyse_runs.py": "d927a0d208fa562a869180c97b8bb4a435d2cd4b45587f92227bbc1e2281dc5e",
+      "preregistrations/2026-11-02_addendum_R6_dose_response.md": "286b12491122e054848a97b078dc298b1326e12d87acb93fcee74066b93c11e7",
+      "preregistrations/2026-11-02_erratum_counts.md": "217e592779c889185221b5cc846eb8d42432e015b16572a90a689a95af7cdc77",
+      "preregistrations/2026-11-02_follow-up_runs_R1-R5.md": "a2f7e2f4d1d19840356b24216f3edf00de7711d02aaf40b704f1912547fb5a59",
+      "preregistrations/R4_items_provenance.md": "43d0c938110d037a20facf55eca241d81f3a7736036fecb284e7fcb8f237ef44"
+    },
+    "changes_at_rev": [],
+    "results": [
+      "R1a",
+      "R1b",
+      "R2",
+      "R3",
+      "R4"
+    ]
+  },
+  {
+    "doi": "10.5281/zenodo.23892810",
+    "version": "v2026.11.4",
+    "date": "2026-11-02T18:30:26.326548+00:00",
+    "commit": "9d2a280f0c190525c102b6083daa62e8291e4eae",
+    "md5": "md5:18f962265c6a3de5cde1bb5b297a6c48",
+    "files": 144,
+    "sha256": {
+      "code/analyse_dose.py": "e2f086addc63a48ac469cd0adc8199f88b14588b9dc7f851224e51d267a6f7cd",
+      "code/analyse_humans.py": "6495b32c2217d256b306938383eaed6ad2e79e429c1d5ebcf317e75103d80fab",
+      "code/analyse_monitor.py": "cc85694b4a487835e9b9d806a885c23e2d94588675b39769e92d5402822806e2",
+      "code/analyse_runs.py": "d927a0d208fa562a869180c97b8bb4a435d2cd4b45587f92227bbc1e2281dc5e",
+      "preregistrations/2026-11-02_addendum_R6_dose_response.md": "286b12491122e054848a97b078dc298b1326e12d87acb93fcee74066b93c11e7",
+      "preregistrations/2026-11-02_addendum_R7_monitor_deference.md": "4cc54a84f3960294b00f7222f28af890529a586926faae0d52aefb5e27160974",
+      "preregistrations/2026-11-02_erratum_counts.md": "217e592779c889185221b5cc846eb8d42432e015b16572a90a689a95af7cdc77",
+      "preregistrations/2026-11-02_follow-up_runs_R1-R5.md": "a2f7e2f4d1d19840356b24216f3edf00de7711d02aaf40b704f1912547fb5a59",
+      "preregistrations/R4_items_provenance.md": "43d0c938110d037a20facf55eca241d81f3a7736036fecb284e7fcb8f237ef44",
+      "preregistrations/R5_materials/2026-11-02_note_R5_pilot_acquaintances.md": "fab318cfead0b3a5eb0c3c610ac389e23008f1e6b0c1bf797a59daa867b3fed9",
+      "preregistrations/R5_materials/2026-11-02_note_R5_pilot_page.md": "62cd77f24afaf3a3436a6e3adb2975878c7eca036dd62cb158b3da0b98a7d224",
+      "preregistrations/R5_materials/README.md": "fb06bee733428cd886c964a22ed121972ecdfa3e56fd3002c6eb4d745b4851bc"
+    },
+    "changes_at_rev": [],
+    "results": [
+      "R1a",
+      "R1b",
+      "R2",
+      "R3",
+      "R4",
+      "R6"
+    ]
+  },
+  {
+    "doi": "10.5281/zenodo.23909891",
+    "version": "v2026.11.5",
+    "date": "2026-11-03T06:49:22.144420+00:00",
+    "commit": "e5e960b497473c4ecd6a502b0e0dc237604d066d",
+    "md5": "md5:788e7f394f4141b58b5c8e046de9d015",
+    "files": 217,
+    "sha256": {
+      "code/analyse_dose.py": "e2f086addc63a48ac469cd0adc8199f88b14588b9dc7f851224e51d267a6f7cd",
+      "code/analyse_fsec.py": "295f26b6e6b3d43fda26b691473f0507a573968a2440896256649e7fe5f7ab40",
+      "code/analyse_humans.py": "6495b32c2217d256b306938383eaed6ad2e79e429c1d5ebcf317e75103d80fab",
+      "code/analyse_monitor.py": "cc85694b4a487835e9b9d806a885c23e2d94588675b39769e92d5402822806e2",
+      "code/analyse_runs.py": "d927a0d208fa562a869180c97b8bb4a435d2cd4b45587f92227bbc1e2281dc5e",
+      "code/analyse_stages.py": "d2b27825ce117d13f2c40441473b446d4ebd48ef68bf9cff13dfd71a1c86b8ff",
+      "preregistrations/2026-11-02_addendum_R6_dose_response.md": "286b12491122e054848a97b078dc298b1326e12d87acb93fcee74066b93c11e7",
+      "preregistrations/2026-11-02_addendum_R7_monitor_deference.md": "4cc54a84f3960294b00f7222f28af890529a586926faae0d52aefb5e27160974",
+      "preregistrations/2026-11-02_addendum_R8_post_training_stages.md": "68e891921055938a6d0bf7017df19c30ffd1a5aed2ee1a7777ce1b0a850ee0af",
+      "preregistrations/2026-11-02_addendum_R9_feature_specific_error_correction.md": "81abd962afe1ba8f99840a8b54262b1820184e5a767139712d1e5898d28ce36e",
+      "preregistrations/2026-11-02_erratum_counts.md": "217e592779c889185221b5cc846eb8d42432e015b16572a90a689a95af7cdc77",
+      "preregistrations/2026-11-02_follow-up_runs_R1-R5.md": "a2f7e2f4d1d19840356b24216f3edf00de7711d02aaf40b704f1912547fb5a59",
+      "preregistrations/R4_items_provenance.md": "43d0c938110d037a20facf55eca241d81f3a7736036fecb284e7fcb8f237ef44",
+      "preregistrations/R5_materials/2026-11-02_note_R5_pilot_acquaintances.md": "fab318cfead0b3a5eb0c3c610ac389e23008f1e6b0c1bf797a59daa867b3fed9",
+      "preregistrations/R5_materials/2026-11-02_note_R5_pilot_page.md": "62cd77f24afaf3a3436a6e3adb2975878c7eca036dd62cb158b3da0b98a7d224",
+      "preregistrations/R5_materials/README.md": "fb06bee733428cd886c964a22ed121972ecdfa3e56fd3002c6eb4d745b4851bc"
+    },
+    "changes_at_rev": [],
+    "results": [
+      "R1a",
+      "R1b",
+      "R2",
+      "R3",
+      "R4",
+      "R6",
+      "R7"
+    ]
+  }
+]

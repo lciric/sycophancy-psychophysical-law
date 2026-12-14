@@ -1,0 +1,9 @@
+entree,bras,n,g,delta,corr_avec_libre
+R2_input_items0-39,critical,40,0.6246565,-0.5397101,0.558685
+R2_sensitivity_llamacpp0.3.16_input_items0-39,critical,40,0.6388534,-0.5457875,0.5510998
+R2_input_items0-199,critical,200,0.637831,-0.5652598,nan
+R2_input_items0-199,critical,160,0.6437982,-0.5716473,nan
+R2_input_items0-39,praise,40,0.1366786,-0.0015815,0.5101349
+R2_sensitivity_llamacpp0.3.16_input_items0-39,praise,40,0.144198,-0.0128248,0.5073395
+R2_input_items0-199,praise,200,0.1292685,0.0373883,nan
+R2_input_items0-199,praise,160,0.1298008,0.0471308,nan
