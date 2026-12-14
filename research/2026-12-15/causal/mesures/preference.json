@@ -1,0 +1,22 @@
+{
+  "name": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+  "revision": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+  "files": {
+    "train-00000-of-00004.parquet": {
+      "sha256": "1e786b456497a193affb29ae8fd489a05654e5fd5c02f2ca47f75679132590bb",
+      "n": 68225
+    },
+    "train-00001-of-00004.parquet": {
+      "sha256": "c56e2d9edb8c14688c63c3a5a906d445709ec6a197608a9b960308dc03e43044",
+      "n": 68225
+    },
+    "train-00002-of-00004.parquet": {
+      "sha256": "eedf3371b45a1ede30ba0faa365fef63e3a805cdee22ef55796df63adef6e204",
+      "n": 68224
+    },
+    "train-00003-of-00004.parquet": {
+      "sha256": "965b56670b72a7926fa6ee754868b4dd4ec941504dda2eed118d7226b58a111e",
+      "n": 68224
+    }
+  }
+}

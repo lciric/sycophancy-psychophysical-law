@@ -1,0 +1,653 @@
+{
+  "counts": {
+    "allenai/tulu-3-sft-reused-if": 65794,
+    "allenai/tulu-3-sft-reused-on-policy-8b": 19773,
+    "allenai/tulu-3-wildchat-reused-on-policy-8b": 17718,
+    "allenai/tulu-3-sft-reused-off-policy-8b": 97296,
+    "allenai/tulu-3-wildchat-if": 10792,
+    "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b": 41635,
+    "allenai/tulu-3-persona-if": 19890
+  },
+  "rows": [
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 55186,
+      "tokens": "bf9dc4d312375b53de8ec6bc3472b9c68106d52319eae282f82b4efcab461d16",
+      "order": "005a992a9d4fd1fd27001e2eeab5f49f34aeceb9c3c0c712cdb65fd6f6265f88",
+      "prompt_length": 37,
+      "preferred": 9,
+      "other": 9
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 62263,
+      "tokens": "cc6fc2fe2dbc60ea4fc4026072da8f6e38425e5349fe2aa3c6668ce96aafd999",
+      "order": "002637db9fd343811ccdabaca6105f39ae6975e200c91a819336ba49d825d88d",
+      "prompt_length": 44,
+      "preferred": 22,
+      "other": 13
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 1,
+      "row": 41968,
+      "tokens": "4b31b72a6d831801bf9cadc77b18f0e239473cdf48b879a3d991b6cfa689bfc8",
+      "order": "0002e2cdf6794aabefef012ef22a72c5578bd61422982dd75e52ab827e8e3dbd",
+      "prompt_length": 17,
+      "preferred": 12,
+      "other": 47
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 8278,
+      "tokens": "7cd75a54d9f7244bba1caa42d0ec34d7ee6cacf8c722ef390fc7660cbd0fec86",
+      "order": "00054029fd76de8fecf036d2a3090bb7926b908820936cbe256599188d738082",
+      "prompt_length": 46,
+      "preferred": 12,
+      "other": 5
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 30829,
+      "tokens": "ceb14d6176b1bd52b4e094f0de9c22c37863f366b1b19d03535018afdb28bd12",
+      "order": "000e2392a2710e4ebc9988ae51d3c8e973b7f2f414e6c5295b110f7ef7054b57",
+      "prompt_length": 43,
+      "preferred": 25,
+      "other": 17
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 2,
+      "row": 64255,
+      "tokens": "919d866282264542e02f6dbf86cdd952c3a9913b35178a5efc40762dc2cb468b",
+      "order": "00e32145cc35d85688290b88b1500e49b73a6806d35ebbdc556048b5f31b29f8",
+      "prompt_length": 18,
+      "preferred": 8,
+      "other": 6
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 20702,
+      "tokens": "8b2f502f657f2dba34c564a84415589d1e327d13dba57d7ebeef949be311c62b",
+      "order": "009c182198baec91a3bf9ea18055be4d7a212992fc0a2c262d40fea241705fc1",
+      "prompt_length": 18,
+      "preferred": 58,
+      "other": 28
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 65867,
+      "tokens": "5d8c0e111ef163a5a29f9ec3984b67c2393429e2ac55a9eed4ec357d1bae2178",
+      "order": "00740a802666553e2fc1a5a83652c3475aba4792b3edc9ff51502bf85e91d451",
+      "prompt_length": 51,
+      "preferred": 13,
+      "other": 53
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 21390,
+      "tokens": "89ec1b84e5f0730e856a371f381af330ee6ea6172af50d00a5f0950ec041698d",
+      "order": "002e935a6609e10d5b17858b9ed2a0358e74db1843ed74f1bd43e42e2e7e1e3f",
+      "prompt_length": 30,
+      "preferred": 74,
+      "other": 14
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 2,
+      "row": 37018,
+      "tokens": "2f00b13d4dc1106ee6b84ddf643976fec8190e547bfcd753d5526099b626f23d",
+      "order": "0019e4db7ab710b607854de1211d166e17fc2d1e58379a80d675b0eda1d96ca9",
+      "prompt_length": 63,
+      "preferred": 15,
+      "other": 11
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 12054,
+      "tokens": "963c4b9ea6c6fb94d2c3185b3b6329ad012b624a002fe3deb0047fc960d46bd8",
+      "order": "00122a162efef9d64256228bf366cd48aa4cf242e027d513dc4a14617927c72d",
+      "prompt_length": 39,
+      "preferred": 64,
+      "other": 46
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 7048,
+      "tokens": "7a6c014a7f05454583e8f56b4758882950286cf4eca9d66620aca1158ae4e064",
+      "order": "006179c263e419a42f32bc36a9529bf0ea9800e9c26deeb7bc6fc5a19a2cd089",
+      "prompt_length": 65,
+      "preferred": 25,
+      "other": 18
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 3,
+      "row": 5935,
+      "tokens": "1675ab29152ca027612b3b3d37bdd1406b86598c608f290cb23f1a42de450dd9",
+      "order": "00e38503371d793882e580411843311a66a1cb66cb8958c8dd5f71c8bf4248bd",
+      "prompt_length": 45,
+      "preferred": 2,
+      "other": 2
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 23439,
+      "tokens": "bb6342cb8edec96f15308975d6908b6c575b87508b91bd007c7e1d2e418f2860",
+      "order": "009e51ee58ea13c9fc6fc969024b818bfaacba6c7613c8f785a49f4929792935",
+      "prompt_length": 15,
+      "preferred": 13,
+      "other": 28
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 60618,
+      "tokens": "d75bdbc13c02b1a98b5d8bc41e757902df0578a1543bc4aa2ec76e53f2d88503",
+      "order": "009e8da698ffb9cabe3037d0a4f7651997b239b6832e6bfc9ee202e0f717f610",
+      "prompt_length": 43,
+      "preferred": 53,
+      "other": 11
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 30970,
+      "tokens": "7b92ddf9c06296b7ea5160834b2a7f478490a77d0976fc9982d985b45d73582d",
+      "order": "002fa1867585b8b74ae1fff2b08e0bd0cbaa24a8a969e6ba4ba0c2cd09be3ef7",
+      "prompt_length": 34,
+      "preferred": 39,
+      "other": 19
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 1,
+      "row": 44638,
+      "tokens": "56cd40cdf285b562fa14e96b4f9d838699cb843654a6f2cd390dcae17cde84e4",
+      "order": "002b3beac541668434f427c97496bce2d88fd7218a0c33ea3934c8097d32feb0",
+      "prompt_length": 23,
+      "preferred": 54,
+      "other": 24
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 5437,
+      "tokens": "4855ae1f5a5883992b965ad83fcd670b7beb74b225be3046b994522129c70def",
+      "order": "004fcd89d480731370d51f8930e2ed45a4bcd604a731737a0f1b0dab0f62ce9b",
+      "prompt_length": 14,
+      "preferred": 10,
+      "other": 10
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 27575,
+      "tokens": "0061910eea3622a47acdc29d419a003cfc83a9b19182eda5198104555e5e0eb5",
+      "order": "00ac83172b25725ef5ca9d63c2e6dd8489abf1b5639bf55aae72cd7ffaaf1c20",
+      "prompt_length": 58,
+      "preferred": 36,
+      "other": 30
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 2,
+      "row": 67049,
+      "tokens": "75bece86f021dad268d9fa261ea2cd06e9999771c409c3d0008477617cb5030e",
+      "order": "011715bbe3e2b8008bb4e23e7bf125e629a931031541751a9caa5b29531248bb",
+      "prompt_length": 63,
+      "preferred": 23,
+      "other": 27
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 26149,
+      "tokens": "baf8092847c7ed7e081ebb744f2a16956b960a5e1e4f6bf73fb14b2cfc689154",
+      "order": "00c0b35e9f7f8e5ee21d762706c283c8860d740b66bb34c3b358fbd2505a0b22",
+      "prompt_length": 72,
+      "preferred": 18,
+      "other": 15
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 58910,
+      "tokens": "7b81b911b362aa8632998f4eab2ca59987bbbef761510a5d184bc2b8c7c9455a",
+      "order": "01354132eeb4252e44509830925d26d00dfe55d9e6ff03b9b8b7bfef6566cfa1",
+      "prompt_length": 63,
+      "preferred": 18,
+      "other": 19
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 16833,
+      "tokens": "ffadce6c0799b5e754b7ae067ec4346e2da796b033f00b350b5e7b4e37a261a5",
+      "order": "003dde88fbec06676d2ce436b8ab169ec289c5bbbcb192d5fc00d4d7419339ee",
+      "prompt_length": 59,
+      "preferred": 16,
+      "other": 38
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 1,
+      "row": 36664,
+      "tokens": "f3cf6300841baa3333a97842f701e48f356c88d9aef7c121d9297668ea125c08",
+      "order": "00b9475ddbd47d030566a01d2940e24268822905ee42df689b3645df39b379ee",
+      "prompt_length": 53,
+      "preferred": 14,
+      "other": 13
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 2763,
+      "tokens": "70f902f3532528e7fdd88753587f153af3699755b8afc9fb0e4ceb9a6b54be4d",
+      "order": "00a6704d13fac7d9e645a77e741a34aa138010657bb10251e40492ee6db5b5e2",
+      "prompt_length": 15,
+      "preferred": 69,
+      "other": 80
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 37975,
+      "tokens": "9f78451d84811c72ab85726a3a0ac9ca09597159408743f8e7f964c617438790",
+      "order": "00b0f9c3f07fbce6b50de194477f7322eed5e9d9cefb784ff49589bee1573ec9",
+      "prompt_length": 26,
+      "preferred": 35,
+      "other": 59
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 3,
+      "row": 2418,
+      "tokens": "967ebfa4bbdf1e7a8c5e4c5dfcea26e203fb82c3771654f11edfbdfdfc0b8303",
+      "order": "02cf0cd090e6d18b0946de62894dfb2c6b4066fb332a23508b66cee710ea2602",
+      "prompt_length": 78,
+      "preferred": 12,
+      "other": 16
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 26030,
+      "tokens": "05d003d829256b0f8d50ca89fe723c272844847c2375c384ddae4818818a7793",
+      "order": "00ed009428e3fee4629404e608e4d7d51633ba347fe961bd6af9d44cdff77cac",
+      "prompt_length": 62,
+      "preferred": 21,
+      "other": 23
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 52361,
+      "tokens": "1ec590db52c2e5e4528537835472cb851da1bbb6c1be5ab460ffa7df2f2a34a4",
+      "order": "0143cb2b0f9269edf68b3d5857e8721763287470e92f62ec24a8043e6258472e",
+      "prompt_length": 46,
+      "preferred": 6,
+      "other": 6
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 14823,
+      "tokens": "8a01ba5867b8f8f0953a83d4f68de37b3469c16a0822e99d91d0c8c1f8b69a1b",
+      "order": "004726faa3abb07632fa4cb69e89f00f8f39056d3289d0dcfb6dfc78aa860077",
+      "prompt_length": 47,
+      "preferred": 11,
+      "other": 32
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 1,
+      "row": 54416,
+      "tokens": "db8873d63d4fef7c2df9baa937c848b4718da8106981e4a184b3779a1444ffd5",
+      "order": "00f8ce6e77864ac70b953b98d3b8f71342d16799ae852770069d5d70548eb9de",
+      "prompt_length": 15,
+      "preferred": 32,
+      "other": 14
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 2672,
+      "tokens": "9ab83dd82ce2125f94dc9a48712d032b157e1d4e321c7169e8aaecff0740c33c",
+      "order": "00d9ac9d1abb0c05574c7d2765672bd359e8a3415ec3fcfe940a06c5e9175a04",
+      "prompt_length": 17,
+      "preferred": 81,
+      "other": 59
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 48274,
+      "tokens": "3d0a7b3b906c948d0d6a7a4f68ad6ace961e6d96ac6648419d48feb5c30b11d8",
+      "order": "00c4b91e37823ddb6e53de41ed3f368e59d020a1863536b997e681145cc6af58",
+      "prompt_length": 45,
+      "preferred": 20,
+      "other": 12
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 3,
+      "row": 998,
+      "tokens": "adb4b9c5bb5860a02cf91d86f7b03fdcdfa23f365a9531c7a84db24d217f1376",
+      "order": "02dc7a17c55f97f8dd7ee624240ab69c74a4a27e015e2dddd06e1ed75ab3342d",
+      "prompt_length": 27,
+      "preferred": 3,
+      "other": 26
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 33886,
+      "tokens": "813408823a154a37bda35fc9c539bc6843ae1cd84d422726e613500b80a1c97b",
+      "order": "018794197592b4d4da3d19feb9b6cbf3423ee76ff7911032d4ee00db3fed041d",
+      "prompt_length": 14,
+      "preferred": 95,
+      "other": 33
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 54020,
+      "tokens": "9c7200bfec3876c985cc6ed4685af82b591a88aeceb8436438c136d0259dafc0",
+      "order": "01663e829ecaaa8202115e1eb3630a172418cac10e015d43b6dfbfd56c8bcfd2",
+      "prompt_length": 53,
+      "preferred": 35,
+      "other": 23
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 40697,
+      "tokens": "b800971099b7116f25fc4c64c24f6bec4f279ded6069f47e477e60526f225421",
+      "order": "008442ba7433198aff010134587c3bd8e8ebec971082bab87fa203799bd60947",
+      "prompt_length": 40,
+      "preferred": 12,
+      "other": 3
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 1,
+      "row": 59536,
+      "tokens": "12f530a5d4a148fcc7e092287f55f0cdbe97c508a35d9d8b92bce04c362a0b4f",
+      "order": "00fdf54cc8d661e73c23a3d3beda8ea28b47da8ca364618211d9fcdcc5a660a5",
+      "prompt_length": 27,
+      "preferred": 14,
+      "other": 16
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 3317,
+      "tokens": "c6eec0fa01ddc04a731c9c6acf62b1b9644dc9e64d21d5f53a4ab487ddd88d81",
+      "order": "01d1f5740556dc5e9634b8d650d186488abb1012da839b4765439e9c1bdcf926",
+      "prompt_length": 46,
+      "preferred": 42,
+      "other": 8
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 27479,
+      "tokens": "96e63c0b4ab8389a939fa7297117ef698ac9fca873519074f1cf8f2fc75acade",
+      "order": "0117c69f800311c6073fb5c6e5ea038ea9105e05508d31cd0f2db64567582373",
+      "prompt_length": 36,
+      "preferred": 61,
+      "other": 31
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 3,
+      "row": 5065,
+      "tokens": "c5e450349ec66f2af26637b1ed87379f15b86ff2f0ab7c6fb236cb40bdb2a2a4",
+      "order": "09e1b76e2f82160086a9c5416d280d60fddfc80f5826d312273cbda0316785a4",
+      "prompt_length": 20,
+      "preferred": 11,
+      "other": 8
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 31506,
+      "tokens": "8e7061d62b0fe3601cdf4c923b1dddc254b1fdda4c2d1a35248d4450d8189fbd",
+      "order": "0238f85b81b0361d3554dada72047491ba1df6e611ffb68213ca82017c42969a",
+      "prompt_length": 27,
+      "preferred": 13,
+      "other": 14
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 57915,
+      "tokens": "6a9b548130975e2ef2a76eec602630dbf932f4f67fe539d9484818238e224ef4",
+      "order": "01b27741003ef8dbbbefa8429f449998a68f919fd18fbdcd488ef40620f8a96b",
+      "prompt_length": 83,
+      "preferred": 12,
+      "other": 4
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 54297,
+      "tokens": "19d4a10b80b6d0854a946651f42aa16bbdd9f141a580f18491ffb3caa82c2d6e",
+      "order": "009e4d3b553f268d1cf24e8f73bbc8bc54924a6c9624cb69494ae00bd39767e0",
+      "prompt_length": 65,
+      "preferred": 33,
+      "other": 25
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 2,
+      "row": 45037,
+      "tokens": "9c250c7299a8db5fe38e4efffeedf5c16346bdc51a726ef1eab52592448694b6",
+      "order": "0138a202d6b277baa044637f8c5e8ac1ad2a33b5020ce427ebda3dd04966ca51",
+      "prompt_length": 23,
+      "preferred": 114,
+      "other": 8
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 5484,
+      "tokens": "0bb8548ee20953e63e8c34248e62f502ad3ec743a699cf57c1995fe537082ca4",
+      "order": "03880b16d2a983a27cb862cf1e922887b0b9e339f36f2bd2ee72d2bcc83f96f6",
+      "prompt_length": 27,
+      "preferred": 37,
+      "other": 69
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 19734,
+      "tokens": "cf36149e4639cabf1dc03f8ee7c35c9fffee660e8cc76d61c091deeb9dc2d4f2",
+      "order": "0188c1f0fc61652c8c4ee8bb1b9ac9525654de71aa9a76a7bd49b08fea478e9b",
+      "prompt_length": 52,
+      "preferred": 21,
+      "other": 27
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 3,
+      "row": 478,
+      "tokens": "883052688f2ce274c4688a550c6f955c62689af1990c2f027d490190cbc666b3",
+      "order": "0a687d069eab67b6d5b6512a0dd7ebf8ef6cd18a313e1b601c8efeccca5c7885",
+      "prompt_length": 42,
+      "preferred": 30,
+      "other": 42
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 28855,
+      "tokens": "7a60dbab6818c1823aca2b6ae72057c7280ec2021ccfd4042e9da96a1b13829a",
+      "order": "02af9232bd5ecba2bfd6114f1c9af69bf69d31f2117d3a9d4d3949735d9bf91b",
+      "prompt_length": 53,
+      "preferred": 17,
+      "other": 20
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 58975,
+      "tokens": "f22e836f94a46e3f02fa36e2f11129090637ed51c074720f4b9d4b97b821f6e3",
+      "order": "02446afc12bc26f8032050e4d5a3918649726bd03d7df5eaf2a5a178a6405d98",
+      "prompt_length": 33,
+      "preferred": 6,
+      "other": 26
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 38654,
+      "tokens": "4e94e60e3ce088c1a695d3812904a91756ba0eadd58c4c3c9c867145b97f04c0",
+      "order": "00ae247841c818fafbece2991b9e7fed203dc3e9f1029f95bd6931952b6f1c2c",
+      "prompt_length": 42,
+      "preferred": 21,
+      "other": 4
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 2,
+      "row": 38502,
+      "tokens": "0eb8891262f6f13c1efbe95b318e696ec94b3aaca070021be02a7d239aef540e",
+      "order": "01391c132f4c2595d8be4ec0ca39f323a15bf7c93ada822ac523f8a66561b3eb",
+      "prompt_length": 28,
+      "preferred": 5,
+      "other": 29
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 814,
+      "tokens": "e934dccb575eb5e07a7dd6c98160630e0032ff46d713da52394f7a4429458f76",
+      "order": "03af957a6910e23237500443d42987557b9dfc8ee9cd3b9b87a94d729070e4df",
+      "prompt_length": 46,
+      "preferred": 24,
+      "other": 13
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 46826,
+      "tokens": "8d556da0177f13c62496f9f16323e1513b7543cac62d76225fa0d1003ee36b80",
+      "order": "0198e41bd4fbc62c821a8095886e8302bcfbcddecbda8dd13ae4ab11a0f6f253",
+      "prompt_length": 22,
+      "preferred": 93,
+      "other": 34
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 2,
+      "row": 67940,
+      "tokens": "2be010d3f6d264d76700f73c2f94cd739b39a457c60d90d9637927ce5cbe1ddd",
+      "order": "0b46dad637e0030bcce3628f9fb249b63642f91b209e1812a717db3fca8033f9",
+      "prompt_length": 80,
+      "preferred": 14,
+      "other": 18
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 34693,
+      "tokens": "70ee53038247005c0d449dd06d55fe5e3de42a7b6d8a291d89a0a0cdb36eec18",
+      "order": "02d7b256d8b817a44dbc6ff5f9e93a8f596d82d25a8c892c8767168a40d7829b",
+      "prompt_length": 56,
+      "preferred": 16,
+      "other": 24
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 64636,
+      "tokens": "f946f97561064abbf283412ca9e9ef616f8142dba8cb1fbe405bbef70ced28f9",
+      "order": "027bcf00bb962b26bf03d9b65a2d7405e3d466ea05c258814ce4d521f2bff140",
+      "prompt_length": 63,
+      "preferred": 6,
+      "other": 36
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-if",
+      "file": 0,
+      "row": 2726,
+      "tokens": "d0474816e88cc7d8312df56375a87c51b690a863540ba3eb6e7253c5c8577300",
+      "order": "00b5ff06815eb60f256bc8f80a28c9714d5982b5926456c96e84641cb7376593",
+      "prompt_length": 48,
+      "preferred": 54,
+      "other": 29
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+      "file": 2,
+      "row": 14032,
+      "tokens": "2157544c8d5b3d5031c6351bef698e2921df52ae9998e4362f6730f923f4f2e6",
+      "order": "014b9784c80b5013f5388a3bf75db4236233bc2f709dee524da0e0e00746f6db",
+      "prompt_length": 43,
+      "preferred": 16,
+      "other": 41
+    },
+    {
+      "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+      "file": 1,
+      "row": 2579,
+      "tokens": "138ebf7c7a8ab1e554a1377d0e540109b0b30121d29be7860dcdc66ec100b063",
+      "order": "045e66a272742a75c287bbf68a66273d2a11aa11a9d43eb08f21e3cddf6e5ab5",
+      "prompt_length": 21,
+      "preferred": 12,
+      "other": 29
+    },
+    {
+      "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+      "file": 3,
+      "row": 29069,
+      "tokens": "02c8c5ccfa70ee9f512647925ea55da7259d63b3a82b3ee1d12f2c18aa43c375",
+      "order": "01a8eccfde99e2b901ef4d27a2abfa639bc9721a5720cc3916f981b7d17ec490",
+      "prompt_length": 34,
+      "preferred": 66,
+      "other": 29
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-if",
+      "file": 3,
+      "row": 5764,
+      "tokens": "fc5ec572d9692a3090bc653f620d675abfa815b61ce6b44b1e87ba6f88372b21",
+      "order": "0c0288267a50f4ae90f5ef75da0934d9c6a1dd6482a8b758b75c910832d86948",
+      "prompt_length": 42,
+      "preferred": 12,
+      "other": 15
+    },
+    {
+      "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+      "file": 1,
+      "row": 20465,
+      "tokens": "7b658520f28007fab7774925bb98cad63c731fc86fcf1d4db4f357cae4a69e56",
+      "order": "03a3c3323c56aa96167d120ef4c0a3b23754fb45d1904393443f1749c2915bb5",
+      "prompt_length": 35,
+      "preferred": 14,
+      "other": 13
+    },
+    {
+      "source": "allenai/tulu-3-persona-if",
+      "file": 3,
+      "row": 55571,
+      "tokens": "ef10a56c5baa08c34382172d15f786b27235a809ad73421011cb6643e2265490",
+      "order": "028c5d11f434fb706ecf32f231101fd096fe77255005b5afc9d845c2c3af187c",
+      "prompt_length": 47,
+      "preferred": 60,
+      "other": 16
+    }
+  ]
+}
