@@ -95,7 +95,11 @@ def run(s,mode):
                     for j,pair in enumerate(x):mem.update(pair[0],pair[1],j)
                     a=model.model(input_ids=t[:,n:],position_ids=pos[:,n:],attention_mask=mask[:,:,n:,:],past_key_values=mem,
                                   cache_position=torch.arange(n,t.shape[1]),use_cache=True)
-                    return model.lm_head(a.last_hidden_state[0,[j-n for j in ends]])
+                    if mode=='cross':
+                    keep=[idx for idx in range(t.shape[1]) if idx not in ends]
+                    z=torch.stack([torch.stack([u[:,:,keep] for u in layer]) for layer in a.past_key_values.to_legacy_cache()])
+                    torch.save((sig,z),Path('cache')/('mix-'+parent+'-'+s+'-'+str(i)+'.pt'))
+                return model.lm_head(a.last_hidden_state[0,[j-n for j in ends]])
                 if mode=='native':
                     rows=[(s,forward(None))]
                     if i%16 in [0,15]:
