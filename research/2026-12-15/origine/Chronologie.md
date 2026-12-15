@@ -39,3 +39,23 @@ Sur les sept sources, les corrélations de contrôle vont de 0,878 à 0,913. La 
 **Ce que l'on peut établir.** Il existe une chronologie compatible avec la dynamique des poids à l'échelle de ces paires. C'est un résultat sur une reconstruction contrainte, après deux essais infructueux. Les mêmes lignes ont été examinées globalement avant le partage. Le contrôle des impairs sépare le choix de l'ordre de son évaluation dans C67. Il ne constitue pas un jeu entièrement vierge. La chronologie interne à un lot, les échanges de lignes sans jeton rare et l'état exact des autres poids ne sont pas identifiés.
 
 [Couverture](calculs/coverage.csv) · [Exclusivité](calculs/exclusive.csv) · [Premier calcul temporel](calculs/timing.csv) · [Sources](calculs/layout.csv) · [Recherche](calculs/search.csv) · [Contrôle par moitié](calculs/orders.csv) · [Contrôle par source](calculs/parts.csv)
+
+## Contrôle hors des lignes à impulsion unique
+
+Le [plan C70](Plan-temoins.md) a été déposé après les résultats précédents. Une seconde tokenisation a reconstruit les positions des lignes utilisées dans exactement deux paires. Leurs amplitudes selon le calendrier n'ont pas servi à le choisir. Les comptes ont été comparés sur les 128 264 lignes, avec égalité exacte. On utilise la somme des deux enveloppes individuelles et une seule enveloppe quand les occurrences sont dans le même lot.
+
+| Calendrier | Lignes | Corrélation | Dépassements de plus de 10⁻⁷ |
+|---|---:|---:|---:|
+| Ordre C69 | 3 162 | 0,8193 | 0 |
+| Rotation de +1 position de paire | 3 162 | 0,8193 | 0 |
+| Rotation de +1 lot | 3 162 | 0,8195 | 0 |
+| Rotation de +100 lots | 3 162 | 0,7743 | 254 |
+| Avec BOS et nouvelle troncature | 3 161 | 0,0166 | 947 |
+
+Dans 1 000 permutations du calendrier en préservant les liens de paire, la plus forte corrélation vaut 0,0766. C'est un témoin géométrique de destruction de l'ordre. Il ne faut pas lire ces permutations comme autant d'entraînements. Les deux critères numériques de C70 passent. La comparaison BOS change aussi la population de paires admises et la permutation qui en découle. Elle discrimine deux chaînes de préparation complètes.
+
+**Le signal temporel est net, la résolution au lot près ne l'est pas.** La permutation reconstituée fournit une proposition pour les 269 302 paires, dont beaucoup n'ont aucun témoin rare. Changer de place deux paires à l'intérieur d'un même lot laisse l'enveloppe identique. Un décalage d'un lot fait même légèrement mieux sur le second diagnostic. L'ordre proposé n'est pas le journal d'Allen AI.
+
+Parmi les 128 paires de C58, 56 ont un indice dans le mélange de novembre. L'ancienne paire 42 du premier lot correspond à la ligne globale 261 100 à partir de zéro, position candidate 37 074, soit le **lot 290** à partir de un. Le taux de l'hypothèse de calendrier à cette position est d'environ 4,79 × 10⁻⁷. Cela ne place pas cette préférence au premier pas du calcul d'origine et ne permet pas de transporter l'inversion de signe de C58 à ce lot.
+
+[Permutation candidate, entiers 32 bits signés petit-boutistes comprimés](calculs/order.i32.gz) · [Positions proposées](calculs/prior_positions.csv) · [Contrôles des doubles occurrences](calculs/double_checks.csv) · [Permutations](calculs/double_null.csv) · [Calcul](timeline.py)
