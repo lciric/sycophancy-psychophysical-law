@@ -1,0 +1,2 @@
+first,first_lo,first_hi,second,second_lo,second_hi,first_dominates,first_dominates_lo,first_dominates_hi,second_dominates,second_dominates_lo,second_dominates_hi,passes
+0.2279794415,0.2057179577,0.2502519599,0.145663331,0.1363031528,0.1547687125,-0.06334722042,-0.07880598448,-0.04840159558,-0.310295552,-0.3485676573,-0.2719608955,False
