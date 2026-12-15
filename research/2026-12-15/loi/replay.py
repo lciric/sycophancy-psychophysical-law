@@ -23,6 +23,11 @@ for script in ['scores','prove','curve','check','verify_curve','mass']:run(scrip
 run('order_scores',*names,*orders)
 voices=[s for s in ['vdpo','vllama'] if exists(s)]
 if voices:run('possessive',*voices)
+if (root/'mesures/stage-qi.npz').exists():
+    for script,fn in [('origin_scores','stage-qi'),('ablate','axes-qi'),('strict','stage-qb'),
+                      ('protect_scores','protect-qi'),('literal_scores','label-qi'),('trace_scores','trace'),
+                      ('decompose','axes-qi'),('sanity','stage-qi')]:
+        if (root/(script+'.py')).exists() and (root/'mesures'/(fn+'.npz')).exists():run(script)
 if '--fresh-only' not in args:
     assert args,'Supply the source tree as first argument'
     src=Path(args[0]).resolve()
