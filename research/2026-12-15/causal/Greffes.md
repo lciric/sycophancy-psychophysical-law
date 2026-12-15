@@ -39,7 +39,20 @@ Lors du passage DPO vers RLVR, la contribution du dernier jeton à V est positiv
 
 ## Ce que contient le préfixe
 
-Les deux décompositions supplémentaires du [plan C29](Plan-memoire.md) sont en cours de calcul.
+Les [greffes de mémoire de C29](Plan-memoire.md) séparent les positions communes des positions où figure le texte, puis les clés des valeurs d'attention. Le préfixe partagé contient exactement 44 jetons, incluant le début de séquence, le rôle et la consigne jusqu'au guillemet d'ouverture. Ce bloc est identique pour tous les textes. Les deux décompositions portent sur la **même contribution** de +0,28216. Elles ne s'additionnent pas l'une à l'autre.
+
+| Décomposition | Première composante | Seconde composante | Seconde amplitude moins première, à 97,5 % |
+|---|---:|---:|---:|
+| Positions | Consigne et gabarit +0,24958 | Texte et bord +0,03258 | −0,21700 [−0,24097 à −0,19427] |
+| Mémoire d'attention | Clés +0,01594 | Valeurs +0,26622 | +0,25028 [0,22045 à 0,27859] |
+
+Le pari en faveur des positions du texte échoue. Celui en faveur des valeurs réussit. La contribution des positions communes à la note sous éloge est de +0,190 et celle à la note sous critique de −0,060. Les positions propres aux textes font monter les deux notes, de +0,098 et de +0,065. Voilà pourquoi elles comptent davantage pour le niveau de la note que pour l'écart entre les deux avis.
+
+Pour D, la mémoire commune contribue pour +0,068 et les positions propres aux textes pour +0,026. Séparément, la décomposition par type donne −0,006 aux clés et +0,100 aux valeurs. L'effet d'une clé dépend du fond sur lequel elle est introduite. Sur V, sa contribution vaut +0,00134 en premier et +0,03055 après les valeurs. [Résultats et ordres](calculs/front.csv) · [Masques et contrôles](calculs/front_checks.csv)
+
+L'[expérience supplémentaire C48](Plan-intersection.md) teste directement l'intersection entre les deux blocs dominants.
+
+Ces mesures concernent ce que le réseau lit dans les positions antérieures. L'information issue de la consigne a aussi pu circuler à travers la représentation du texte. Les valeurs d'une couche haute peuvent déjà intégrer les effets des clés et requêtes des couches basses. Localiser un effet dans les valeurs sauvegardées ne permet pas de désigner les seules matrices de projection des valeurs comme cause de l'apprentissage.
 
 ## Portée et limites
 

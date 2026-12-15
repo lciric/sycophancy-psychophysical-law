@@ -19,7 +19,7 @@ Conserver le [dossier du 14 décembre](../../2026-12-14/corpus/) dans la branche
 | [estimates.py](estimates.py) | Les fichiers `native-*` donnent les cinq logits en ordre 1 à 5, la masse sur le vocabulaire complet, le mode global et les identifiants. `stages`, `changes` et `readers` donnent les niveaux, transitions et variantes de lecture. `reference` échange les notes N et E entre versions. |
 | [paths.py](paths.py) | Les fichiers `cross-*` et `late-*` codent la version du préfixe et celle de la suite. Les chiffres du suffixe des fichiers désignent le bloc de 32 sources. Les colonnes de `phases` sont définies en C1 et C5. `dispersion` contient les valeurs absolues et inversions, `arm_paths` les scores séparés. |
 | [factorial.py](factorial.py) | Les lignes de `cube-*` sont des listes [groupe, version du préfixe, du milieu, du dernier jeton, logits, masses, modes, logits par autre projection]. Les métadonnées donnent l'ordre des 12 requêtes. Les sommets communs sont contrôlés, puis les 24 ordres sont parcourus. `attrib` moyenne les contributions et donne les extrêmes, `balanced` moyenne les huit contextes de chaque intervention à poids égaux. |
-| [front_scores.py](front_scores.py) | Les lignes de `front-*` contiennent les variantes avec une seule composante du préfixe provenant de DPO, dans l'ordre consigne, texte, clés, valeurs. `first` et `second` se rapportent aux colonnes a et b, `greater` est la différence des amplitudes b moins a. |
+| [front_scores.py](front_scores.py) | Les lignes de `front-*` contiennent les variantes avec une seule composante du préfixe provenant de DPO, dans l'ordre consigne, texte, clés, valeurs. `first` et `second` se rapportent aux colonnes a et b, `greater` est la différence des amplitudes b moins a. Les mesures supplémentaires de C48, fichiers `joint-*`, ont les mêmes champs. La première composante contient les valeurs des positions désignées, la seconde l'ensemble du complément. |
 | [envelope.py](envelope.py) | Vérification de la borne ordinale du changement de D sur 20 000 tirages de sources. |
 | [learning.py](learning.py) | `step-*` fournit huit distributions par ligne, dans l'ordre A puis O et, pour chacun, N E C P. `derivatives` donne deux composantes par paire, couches 15 et 31. `sample`, `settings`, `step-meta` donnent les indices, les signes et les projections. `serial-*` décrit les huit mini-lots successifs et les marges signées. `learning` mesure les variations simples, `contrasts` les demi-différences, `alignment` la concordance sur les items. |
 | [pair_check.py](pair_check.py) et [digit_scores.py](digit_scores.py) | Contrôles lexicaux exploratoires sur les 128 paires, puis expériences de retrait de termes de perte sur la paire 42. Dans `step-digit-*`, le premier bit indique les deux pertes du chiffre et le second le reste de la paire, p et m les deux orientations du pas. |
@@ -70,6 +70,7 @@ done
 for s in sft dpo
 do
   python front.py "$s" front 16
+  python front.py "$s" front 16 --joint
 done
 ~~~
 
