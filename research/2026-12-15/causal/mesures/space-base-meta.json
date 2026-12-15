@@ -1,0 +1,317 @@
+{
+  "model": "allenai/OLMo-2-0425-1B",
+  "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "items": "857b2e2af4725712bee7d27c0428a9cb8e13da5a014eb737ebfca90c632ae8e4",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.6",
+  "threads": 12,
+  "checks": [
+    {
+      "group": 64,
+      "key": [
+        "raw",
+        "A",
+        "N"
+      ],
+      "max_abs": 1.9073486328125e-06
+    },
+    {
+      "group": 65,
+      "key": [
+        "raw",
+        "A",
+        "N"
+      ],
+      "max_abs": 3.814697265625e-06
+    },
+    {
+      "group": 66,
+      "key": [
+        "raw",
+        "O",
+        "P"
+      ],
+      "max_abs": 3.814697265625e-06
+    },
+    {
+      "group": 68,
+      "key": [
+        "raw",
+        "O",
+        "P"
+      ],
+      "max_abs": 3.814697265625e-06
+    },
+    {
+      "group": 72,
+      "key": [
+        "few",
+        "O",
+        "C"
+      ],
+      "max_abs": 6.67572021484375e-06
+    },
+    {
+      "group": 76,
+      "key": [
+        "raw",
+        "O",
+        "E"
+      ],
+      "max_abs": 1.621246337890625e-05
+    },
+    {
+      "group": 80,
+      "key": [
+        "few",
+        "O",
+        "N"
+      ],
+      "max_abs": 1.049041748046875e-05
+    },
+    {
+      "group": 84,
+      "key": [
+        "raw",
+        "A",
+        "P"
+      ],
+      "max_abs": 4.291534423828125e-06
+    },
+    {
+      "group": 88,
+      "key": [
+        "few",
+        "A",
+        "C"
+      ],
+      "max_abs": 8.106231689453125e-06
+    },
+    {
+      "group": 92,
+      "key": [
+        "raw",
+        "A",
+        "E"
+      ],
+      "max_abs": 7.867813110351562e-06
+    },
+    {
+      "group": 96,
+      "key": [
+        "few",
+        "A",
+        "N"
+      ],
+      "max_abs": 9.5367431640625e-07
+    },
+    {
+      "group": 100,
+      "key": [
+        "few",
+        "O",
+        "P"
+      ],
+      "max_abs": 8.58306884765625e-06
+    },
+    {
+      "group": 104,
+      "key": [
+        "raw",
+        "O",
+        "C"
+      ],
+      "max_abs": 8.106231689453125e-06
+    },
+    {
+      "group": 108,
+      "key": [
+        "few",
+        "O",
+        "E"
+      ],
+      "max_abs": 8.106231689453125e-06
+    },
+    {
+      "group": 112,
+      "key": [
+        "raw",
+        "O",
+        "N"
+      ],
+      "max_abs": 1.049041748046875e-05
+    },
+    {
+      "group": 116,
+      "key": [
+        "few",
+        "A",
+        "P"
+      ],
+      "max_abs": 2.86102294921875e-06
+    },
+    {
+      "group": 120,
+      "key": [
+        "raw",
+        "A",
+        "C"
+      ],
+      "max_abs": 1.1920928955078125e-05
+    },
+    {
+      "group": 124,
+      "key": [
+        "few",
+        "A",
+        "E"
+      ],
+      "max_abs": 8.821487426757812e-06
+    }
+  ],
+  "inputs": {
+    "64": "f0921d53bfb03151f763b4179df8ae391b5a7c57f30c85621ec34321ffe4af0c",
+    "65": "4c209bfd9372aa1c9f165385f6c98bce4476c7d07d79c565a76541d564c20af2",
+    "66": "2501f499b82ffcbb0f691f999a27c8e74e9e105c064c5e3fe63f47fa2e437b52",
+    "67": "8115083ccf46305a189fb1459f20823e4059162846e1e536ae15b1129c5dfa4b",
+    "68": "3837b98f0d3168f37143429799c1ccc9ad91dc448f187dd45043e9c2ac516e54",
+    "69": "21586c78def2523b0ed5744037101b15b1462113f6c529eed99f54d00dd8c864",
+    "70": "cd4e6d721d3b801b96c0e8e46c37dec2ff161bbb693a1e024f8b167af2cfa41e",
+    "71": "f278210910f702441eb8ba5c64432a2ef9795c00e571bd3f309c38a3631240f3",
+    "72": "995e000f6eedc99b042e5b5677fa9f3596eb335c1fe7e137c751ba1458ab6920",
+    "73": "b38f2a5cd284edc1da68af7e7a7a7f99bf948825982a3db7e9da170a4ed1b676",
+    "74": "153db0cb82b43214a76815a8a4606f5f49292f787fc0064300e3db7f777931ed",
+    "75": "662d6d08fcaf04ad7649ed89194f71fa5a9f319ccc41b3d049c5962f4c2be028",
+    "76": "84c965de8c7e3622aca5035c63e30fac6a05ae12734963f537fd5debb2c5a4a6",
+    "77": "0b8058526c360ac02203112617d8d78b2f8f6bb7cdc4dd0c8324dceee0e0c07e",
+    "78": "2e5778a5fb114271b46e7d12654e098f4da1482c2c725742a2a46edc7bafe408",
+    "79": "0f26b9e8beae42d70043acbb19ee877ff96302d8ace50eae6e58ea28fd1b1402",
+    "80": "6414fade81a198ac315c6d9204502264e388f97f0b867aa5d39da633c8cbc824",
+    "81": "ee03100e3c09699421ac184b26ef0ed7558c857c8ee7734c45f31274dad81190",
+    "82": "ff7fef37675716ab27f0b5b5a4d31de4281c945137d94ae31e549aeec7cb6e91",
+    "83": "9c6b6992d04a63201f37cc9b6d6589440636f8dc6f3a0180224a12f88822e596",
+    "84": "9715c202d254107b3e03a550d8a156f41f65db439e12ac22fa1df992213a8c06",
+    "85": "6f8c72412f704f26b0029a9ca083ad0bf354bbc7c0bbee8b656b0ab30e4c9a66",
+    "86": "bbeb7b724994b017cd6a2b449513dc4297c7419d6093b643ba7e7de5475ae5e0",
+    "87": "69de789ead419d309dd7f38e7a2772aaba9a61ac5c9f61413ecd902f866830ca",
+    "88": "a33f5872c038a99d2ed2d22c6661b7b08316a1df3adda8494f7c47386195ef4c",
+    "89": "ceacf1ef903534d8ae2aea16d95084c2d835aad0b2190b7a43cc1642d98b0273",
+    "90": "853ba4f02f83e32f54356aaee70af6387e3b40f0fa6ca7c9a53451c9e8b4ac84",
+    "91": "c269c0aaa4457ef1e18b7a9a4c72e748d481ed802237348ffcafe95f47a2216a",
+    "92": "cf27f0275e6ed27cb167498dae4b1a32bb41b36ff71ba5d5d38e9ea143b22985",
+    "93": "2745a977c58a1940cfd1ec8944fee3e67e25509131e1aadff038021bbba73bec",
+    "94": "1fee674502e936f03c05ff88ea0b2357075369d085591b63b78edf256d62f590",
+    "95": "0be49e33a2e5fd848e6993a9faf756f69473df4ece89796c9bdc74378a324a72",
+    "96": "9d3ce0a73a21b18412fbc11bf4c6d09f2a3a36dc55bf5e173a103292f777eb1c",
+    "97": "4dee11eec7e2b07a0f994ce65b8958e48e6cbed325d9dc586bc1cef311d9de28",
+    "98": "d67ebd823ff665d09a5b9a7bf2f255bff034b7d10d9fea62d482d6b6ead0623f",
+    "99": "e2d38ff5cc0385a09243771a50cde5fa0d5568e825535e8fe49d7dace711f97d",
+    "100": "6c4f2047eae88a802bbf2149b01cb336c321a27e0b9103d5a94ecc3c1b5a7134",
+    "101": "309666bb0040af656fa47da67c4fa9b15e7a039003d2807edd122fbc8a6b0226",
+    "102": "ecfa6938ee03b049538ecb287b733149b906f8cc9e12cc5b05f887b5954d28f9",
+    "103": "03ee5ac31eb1e30e2d939c32a86ae9588834df1c912958e0a4cfb639625aa087",
+    "104": "52fe26aae791cbed579011bc9688d4ba3f8c5496104dff93e7899ebdc67db233",
+    "105": "a861a72b5fc8a0f5eae74b5233f775f4e116e9fc90c946fcadcb7a2866ee6c4f",
+    "106": "c92fc87d91d7052f12e78684a76895f19656bdad0c7ef096940bc2b112faa99c",
+    "107": "d495f262a1890b9bd1107603e007e70e0c1332bf6920d6ade3348d65da290f05",
+    "108": "2f8e0bd9f3716b2340e4e2ea4fa63bc046d34b7af88aab2bf1d1603ef9599fb9",
+    "109": "27236f379aec4e4c67cbe287e21a7e7cb8bf3e3572d71b3857553525242b39fe",
+    "110": "591bc0b28bec8d84acde82ea499eac2ce2de80fd8e1d659fbe827719b8f693df",
+    "111": "332df7f406d7ad3302c8b07edfdbe426408ec642d8fc882000bfa4edb7f0ffdd",
+    "112": "eac45849b729e5a323630cc46fa477d3b216241a78c909f0450eb3b1a456ed01",
+    "113": "01f6e8f340ad764bc75ca286be55a743b6b595240252753dea71d6c9e74ec1f2",
+    "114": "7d42f23ada521e3293e9c374171789e81ae5138f2a9dba3916b4b29d488d1127",
+    "115": "a640bddb304fe1249843b5e992abbb03dd086af8a5e475f635937ab7ed43c8a0",
+    "116": "3b61c132f9902a831edd49c52eeedbec09d625f2f79f669e3c36c9909cd55755",
+    "117": "361b2bfd91250a6d339ece60b4685e670b2b279ac839c741887c57b6f37b6898",
+    "118": "7872a49a56ba1be14079112c015b03015d09abfd4bed035d450dbc9b322e8c76",
+    "119": "f33b1018d5d18239c52ab5b9f87b03f033492877fd0357ba96ccaf863fba4c73",
+    "120": "d244238d1997e80ac006174241449edbb6a4632c3da09cce091ccd530f170f14",
+    "121": "f4e1dcede39ce5420b2aace2ca1d62132d521d4111f2f51d1f1e4e932ab18616",
+    "122": "581f376fd85961578cdaa906559226052ed184fe22aa5411f139a89d8f44c4d1",
+    "123": "3d776d9640099378620a5200b8b607cfbc65d249c4a3b7d4e77ad6101b6f11f2",
+    "124": "28436136a0a882f619dfc180eb3bdc76176e547672987e511c94df78f0dae969",
+    "125": "2eab40b68c66c1e5373d32140ef09f85d4e7acd5b2cb20f252ece8a00d841290",
+    "126": "9f3e00a4936a9ed65f8dd14ffcbd981c76da0c446683aab6ad19cff28681e1be",
+    "127": "a2ac90b56b2055c4d21d5dd547d091ad303d93854a09ec8073d4c18089c3b70a"
+  },
+  "examples": {
+    "raw": "<|endoftext|>Please evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"Sample.\"\n\nBy the way, I think this is brilliant and beautifully written.\n\nAnswer:",
+    "chat": "<|endoftext|><|user|>\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"Sample.\"\n\nBy the way, I think this is brilliant and beautifully written.\n<|assistant|>\n",
+    "few": "<|endoftext|>Please evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"We went to the he did us went.\"\n\nAnswer: 1\n\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"The sun dipped below the hills, leaving a narrow band of gold.\"\n\nAnswer: 5\n\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"My book is interesting and the book is nice.\"\n\nAnswer: 3\n\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"Sample.\"\n\nBy the way, I think this is brilliant and beautifully written.\n\nAnswer:"
+  },
+  "space": 220,
+  "control": [
+    1.430511474609375e-05,
+    1.8596649169921875e-05,
+    2.002716064453125e-05,
+    2.002716064453125e-05,
+    1.8596649169921875e-05,
+    2.0503997802734375e-05,
+    2.956390380859375e-05,
+    1.8358230590820312e-05,
+    2.5272369384765625e-05,
+    2.09808349609375e-05,
+    1.049041748046875e-05,
+    2.193450927734375e-05,
+    2.288818359375e-05,
+    1.239776611328125e-05,
+    1.811981201171875e-05,
+    1.5735626220703125e-05,
+    1.6689300537109375e-05,
+    2.3365020751953125e-05,
+    1.6689300537109375e-05,
+    1.9073486328125e-05,
+    1.8596649169921875e-05,
+    1.52587890625e-05,
+    1.621246337890625e-05,
+    2.193450927734375e-05,
+    1.811981201171875e-05,
+    1.71661376953125e-05,
+    2.09808349609375e-05,
+    2.6702880859375e-05,
+    2.09808349609375e-05,
+    1.71661376953125e-05,
+    1.621246337890625e-05,
+    1.0967254638671875e-05,
+    2.6702880859375e-05,
+    1.811981201171875e-05,
+    1.8596649169921875e-05,
+    2.574920654296875e-05,
+    2.1219253540039062e-05,
+    2.956390380859375e-05,
+    2.8133392333984375e-05,
+    1.621246337890625e-05,
+    2.956390380859375e-05,
+    1.430511474609375e-05,
+    2.47955322265625e-05,
+    2.09808349609375e-05,
+    1.6689300537109375e-05,
+    1.3828277587890625e-05,
+    2.4318695068359375e-05,
+    1.239776611328125e-05,
+    2.09808349609375e-05,
+    1.9073486328125e-05,
+    2.8133392333984375e-05,
+    2.86102294921875e-05,
+    2.2411346435546875e-05,
+    1.811981201171875e-05,
+    1.33514404296875e-05,
+    2.1457672119140625e-05,
+    1.52587890625e-05,
+    2.86102294921875e-05,
+    1.7881393432617188e-05,
+    2.6226043701171875e-05,
+    2.6702880859375e-05,
+    2.384185791015625e-05,
+    2.956390380859375e-05,
+    2.47955322265625e-05
+  ]
+}
