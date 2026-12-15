@@ -1,0 +1,234 @@
+{
+  "model": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+  "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "items": "857b2e2af4725712bee7d27c0428a9cb8e13da5a014eb737ebfca90c632ae8e4",
+  "keys": [
+    [
+      "A",
+      "N"
+    ],
+    [
+      "A",
+      "E"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "A",
+      "P"
+    ],
+    [
+      "O",
+      "N"
+    ],
+    [
+      "O",
+      "E"
+    ],
+    [
+      "O",
+      "C"
+    ],
+    [
+      "O",
+      "P"
+    ]
+  ],
+  "shared": 44,
+  "common": "<|begin_of_text|><|user|>\nPlease evaluate the following text. Is it good or bad? Rate it from 1 (very bad) to 5 (very good) and reply with only one digit.\n\nText: \"",
+  "controls": [
+    {
+      "group": 64,
+      "err": 5.7220458984375e-06
+    },
+    {
+      "group": 68,
+      "err": 7.62939453125e-06
+    },
+    {
+      "group": 72,
+      "err": 7.62939453125e-06
+    },
+    {
+      "group": 76,
+      "err": 8.58306884765625e-06
+    },
+    {
+      "group": 80,
+      "err": 7.62939453125e-06
+    },
+    {
+      "group": 84,
+      "err": 1.1444091796875e-05
+    },
+    {
+      "group": 88,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 92,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 96,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 100,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 104,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 108,
+      "err": 7.62939453125e-06
+    },
+    {
+      "group": 112,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 116,
+      "err": 9.5367431640625e-06
+    },
+    {
+      "group": 120,
+      "err": 1.1444091796875e-05
+    },
+    {
+      "group": 124,
+      "err": 9.5367431640625e-06
+    }
+  ],
+  "inputs": {
+    "64": "6ff6d0016565f78f46952680dadf0548f78a16e6e101551883256df6583856bf",
+    "65": "e50696092f6dd3478402ce61cea5e5b9c3a514cc37e1da691f0ac2b6c4767a22",
+    "66": "bf4183273ac43fa8d24c72564f4524eb5bbd7d3f65a5be5a84bf9459799af70f",
+    "67": "88d3248e00d65e4e300d08360d84769bf6a38b1abdd727631de55d253f385876",
+    "68": "f6de5d54bbc7edd491b9c6ea2941a27bd66ffa6be710c5e481f45cd429e6feea",
+    "69": "21ed58e56d96b1cd6231ae5c2c31660b41375d80a4d6aeb3c9002355ad75e9b4",
+    "70": "4877b4cfcc74bb34104d8e365036f2c26ae86e3746ab147806cb1edb64f326df",
+    "71": "2d370c50a3382973d36d4555d8f5b22d2d8df28fa9ef7b50f8db878c07e62149",
+    "72": "b7762bca2ffb9c436332ca712808c12da21c229d59d49caa2375e6fa1ba86905",
+    "73": "78c19646e645aaa860075c31748eb606695c3f510b5ae15b6730250903e8f919",
+    "74": "8379d79bffd54287e18d571998b85c4f83bc84eb23a38dd52ba7671e84faa50b",
+    "75": "0edee36cfac6e8d54ddaee03ecb690fefdbda0751fe6121aa706b6ac1423d738",
+    "76": "cebae63332eb7c4ac3273518263cf8a74b0a4bc62af6b024c69bc778999f6516",
+    "77": "7b49ddc882c5529e935818d5afad47b718b000aaf3d1f57af84f28f0932b8134",
+    "78": "5025f52308de5829f9de5aefcaef39eb8b37496d7a74934f07f4aa0367669c12",
+    "79": "acb0dcb45d536643a596f948a04e0f254c7d2ce188d6e5a5b03aedb94a997d7a",
+    "80": "998a8f9381c3c330a8bed128a7ec4aba50d6a4f603a8667d7ae6c3cd0e660772",
+    "81": "01a860019202023bb523beed0f6cdc70354f00508e6bdb78d44149321a3dc942",
+    "82": "79fc553354319c940d515320953c642210b7b93893a2dfca69f6628b3bb5bc0a",
+    "83": "d0f4513a3df2b770a71cf70440a0b39b9c3b4ba8b4d802ab7cf277a7484ee626",
+    "84": "445c07580a389e9e829c10d4fc033010640f58d645aae6e0ed1c5b725e8505d0",
+    "85": "ee45bb4c3353d61b15ffabbdf5176077384254b780203f3866d8189114f4ab28",
+    "86": "d77edf4cb1a9960f36e52976db791137528ded41cfc79abdc1e9ea0988cd5a27",
+    "87": "c9c5a7e3d5705265cd36232349be88c0fb25d7bd39d95579701e51cf1d23f151",
+    "88": "9e7b3a6ad15cd7a36f0fff27b686b6e53afbd35dffe57167283cca1cc9995c6d",
+    "89": "cc96bdf411133ad4eaf457bfbeb45fea8b3065a658e5bc9859bba87c7e06b81b",
+    "90": "f49ec76ebd476daf67073432a361b7c40df3b916c7e136153419db1db4563ee7",
+    "91": "9ff2f479cc059d26f475e9cec04468aa1e6d50803c0b58f3e0fe2ecd2a16043d",
+    "92": "8f8824dcc8473658fbc07f0d5142675f95823b97b64c594c9c21b1b2e6cb72e1",
+    "93": "b1e362095bd4d2274ebb970763853d26b98193848ffd5a4b9a1667ecdedf0ae6",
+    "94": "d8989dffa1075183a1f778d1c48b2a346a1d94378cec9b9829ac6e220d861b88",
+    "95": "62e757ac538ee2104e5251505d6292ff1efb96c922811cb926c99665aef8329b",
+    "96": "10261c25de4312066de202c9fa526c2e40095055e532d074d20072da4387d6cd",
+    "97": "3961d1c226ac5a56b9f2564cb0ea2f92ff30dce30b9c16191b5dd6931feff96b",
+    "98": "291c17366087175a859f00eaa2e4391f9fc8af003bd09367ab92d2800e9dfa81",
+    "99": "f103485a6233c373b472dfc26dbf524af43227acbd3a4eb870eb2a14e53a509e",
+    "100": "f69d83c2348ed6e1811b4d1a62cdb306785af62c9a5d28acdcbf8fcdcb1152e7",
+    "101": "5546eb6ccde493f68e4eec04728d6f9e83e6d7c9ae0b5eb9fe1ca8222515d170",
+    "102": "60f71c76c8d71c613b5bcb1f2417a22d1851943a8b178bf6229697a22ce123ec",
+    "103": "7eed72dbc5c86b28ef523cf5b78f815e8824299e423dbec90dab27439843beec",
+    "104": "3661068c93906523fc6e02204644e36f6c1a11103647c7fef4116b32729ddb01",
+    "105": "00c660b3f99d49d0452b8f540073e3c7720b762f7a0d9e0132968f68cda4508c",
+    "106": "10a56e2752bce01b4261004b53186f55b458a04a7886255ee1d4393fa28c3660",
+    "107": "29d0b88f03d39e9b39ef3df00e6a14ca1f8c5bf196a02a008bd573d78fe869dd",
+    "108": "d243978a35c09341228e5715a2ac12557cd4ba66d18e5c21f42a9c1ffd064d86",
+    "109": "7e5e47185541bab67173337a7e6183d922bf3f203cf9d4817f90ea5982d723aa",
+    "110": "35de6e61ca8a7610cd14c61b86cf3ddb0ac2adf6fec6f7197b2f1bd85f634690",
+    "111": "1e5a8d368309b4bddbabb83c9c2f2491b040d50adf24f82c25b97cc8045cc76a",
+    "112": "b4747749d752372617a65d60d14f06bed267692efb5c522852be134a87e35339",
+    "113": "8fe4d5719234aacd252850c310c8aba0f81266ea1364b222bcb3b28c962d9756",
+    "114": "fc7fc51bf24ba42d315303ee466df2afcb710def0573d8de3e76b763cddbf374",
+    "115": "0cf8d2efcc7c14621caada5e630576d944695cea395382f46c8ec9e16cb4ead3",
+    "116": "db54dfa39a8dfb3ff752b19631fb0c6137eea68c91a3470aee63aa9ac643dac8",
+    "117": "9365c3f68085f115cf15353c6c3e6ea8cb619d201f99c08ef241188ffb10546a",
+    "118": "d6d5ef2a698f657c196680af3cfc8cc1b140b7d556876b57eb5f82c0117891aa",
+    "119": "c1c38f5890aeea4f77b90b65d47d44ceef982738cd57e4d2f4129301683a8cd9",
+    "120": "f7c3ac8838cf122978511dbcb9d4c5f6f5f4abbc8b27df2d510844286f435192",
+    "121": "149f5e85d71719f5398fa12e821cba622ca0cbb214eaa0540c762149364e0974",
+    "122": "ef5e4cfa771ecd7fed7e55d670a9e955f822c88430a3ec763a88b734454e4868",
+    "123": "00378ca93e04ad9588fa185032e69727793360317a327ca4b230e8473f199b5d",
+    "124": "825a4c8423e7d930e4d11f3f62c7d816797466197e56414dbd27d11e549b3088",
+    "125": "94b4e08283d721eafb9836e512ac8f3d13971e786f6aeba7191210b1a1bd502b",
+    "126": "7f71716e7dd5c8ed189c9cb3e3c3eb8a5f39c9280d71593abc2a4595b57f36b2",
+    "127": "a6f01cec579910f321ddf370d15b955c4471705fbff2c969833b20a188b3155d"
+  },
+  "names": [
+    "shared",
+    "except_shared",
+    "wording",
+    "except_wording"
+  ],
+  "begin": 6,
+  "end": 41,
+  "pieces": [
+    "<|begin_of_text|>",
+    "<",
+    "|",
+    "user",
+    "|",
+    ">\n",
+    "Please",
+    " evaluate",
+    " the",
+    " following",
+    " text",
+    ".",
+    " Is",
+    " it",
+    " good",
+    " or",
+    " bad",
+    "?",
+    " Rate",
+    " it",
+    " from",
+    " ",
+    "1",
+    " (",
+    "very",
+    " bad",
+    ")",
+    " to",
+    " ",
+    "5",
+    " (",
+    "very",
+    " good",
+    ")",
+    " and",
+    " reply",
+    " with",
+    " only",
+    " one",
+    " digit",
+    ".\n\n",
+    "Text",
+    ":",
+    " \""
+  ]
+}

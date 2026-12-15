@@ -50,7 +50,22 @@ Le pari en faveur des positions du texte échoue. Celui en faveur des valeurs r�
 
 Pour D, la mémoire commune contribue pour +0,068 et les positions propres aux textes pour +0,026. Séparément, la décomposition par type donne −0,006 aux clés et +0,100 aux valeurs. L'effet d'une clé dépend du fond sur lequel elle est introduite. Sur V, sa contribution vaut +0,00134 en premier et +0,03055 après les valeurs. [Résultats et ordres](calculs/front.csv) · [Masques et contrôles](calculs/front_checks.csv)
 
-L'[expérience supplémentaire C48](Plan-intersection.md) teste directement l'intersection entre les deux blocs dominants.
+## Que reste-t-il en croisant les positions et le type de mémoire ?
+
+La [greffe C48](Plan-intersection.md) teste directement ce que les deux découpages précédents ne permettaient pas de déduire. Pour chaque réseau qui lit la suite, on emprunte à DPO les seules valeurs d'attention des 44 positions communes. On inverse aussi le sens de l'emprunt. Les clés des 44 positions et les deux types de mémoire du reste du préfixe forment le complément. Les contributions ci-dessous sont moyennées entre les deux réseaux qui traitent la suite. Les comparaisons entre ordres se font à l'intérieur du préfixe.
+
+| Valeurs empruntées | Apport si changées en premier | Apport si changées en dernier | Moyenne | Complément |
+|---|---:|---:|---:|---:|
+| Positions communes 0 à 43 | +0,21671 | +0,23316 | **+0,22494** | +0,05722 |
+| Énoncé de consigne 6 à 40 | +0,13979 | +0,14505 | **+0,14242** | +0,13974 |
+
+**Le double critère réussit sur les 44 positions.** Les deux apports dépassent la moitié de +0,28216 de respectivement +0,07563 [0,06325 à 0,08846] et +0,09208 [0,08147 à 0,10285] à 97,5 %. Le partage moyen représente 79,7 % de l'effet du préfixe, soit environ 45,5 % du changement total de +0,49469, avec cette manière d'ordonner les échanges. Si l'on change ces valeurs en toute première opération sur SFT, l'apport vaut +0,24149. Si l'on finit par elles sur le fond DPO, il vaut +0,20060. Ces opérations extrêmes prennent aussi en compte le choix du modèle qui lit la suite.
+
+Le sous-bloc exploratoire de 35 positions commence à « Please » et va jusqu'à « digit. » avec les sauts de ligne. Il exclut le début du dialogue et l'introduction du champ de texte. Il apporte environ la moitié du changement dû au préfixe, sans dépassement établi de ce seuil. La différence entre les deux lignes du tableau ne donne pas une attribution unique aux neuf positions écartées. Le complément et les interactions changent eux aussi.
+
+Sur D, les valeurs des 44 positions apportent +0,0651, leur complément +0,0292. Avec la règle du chiffre modal, la contribution des valeurs communes à V est +0,0430 mais l'effet du préfixe entier est négatif, −0,0586. L'interprétation en proportions positives ne se transporte donc pas à cette règle. Sur les 4 096 nouvelles distributions, la masse minimale des chiffres est de 0,925 et aucun mode n'est hors des cinq chiffres.
+
+[Positions exactes de la consigne](mesures/joint-sft-meta.json) · [Effets et intervalles](calculs/joint.csv) · [Contrôles](calculs/joint_checks.csv) · [Autres lectures](calculs/joint_readers.csv)
 
 Ces mesures concernent ce que le réseau lit dans les positions antérieures. L'information issue de la consigne a aussi pu circuler à travers la représentation du texte. Les valeurs d'une couche haute peuvent déjà intégrer les effets des clés et requêtes des couches basses. Localiser un effet dans les valeurs sauvegardées ne permet pas de désigner les seules matrices de projection des valeurs comme cause de l'apprentissage.
 
