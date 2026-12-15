@@ -1,0 +1,3379 @@
+{
+ "revisions": {
+  "nov": {
+   "count": 271409,
+   "sequence": "7801cfaece9f8ab7845cc4a1c99a3d3975cc334f878b497dee89634f7027fc85",
+   "multiset": "ccf15c944822f595b098137cda9d88bf98da367d27489439d4b64d0e29f24d6b",
+   "counts": {
+    "allenai/tulu-3-sft-reused-off-policy": 96911,
+    "allenai/tulu-3-sft-reused-on-policy-8b": 19444,
+    "allenai/tulu-3-wildchat-if": 10792,
+    "allenai/tulu-3-sft-reused-if": 65530,
+    "allenai/tulu-3-wildchat-reused-on-policy-8b": 17207,
+    "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b": 41635,
+    "allenai/tulu-3-persona-if": 19890
+   },
+   "unique": 271403,
+   "identical": 1649
+  },
+  "feb3": {
+   "count": 273351,
+   "sequence": "eafa3dc47449f595afe4cc0393aebf8c87b5aec5cc1887286b7eb322b58e7de5",
+   "multiset": "d13358b102e8c1d9e153f5a0c1490526580988198923a61bf1f9ffa62c5a633e",
+   "counts": {
+    "allenai/tulu-3-sft-reused-off-policy": 97661,
+    "allenai/tulu-3-sft-reused-if": 65876,
+    "allenai/tulu-3-sft-reused-on-policy-8b": 19778,
+    "allenai/tulu-3-wildchat-reused-on-policy-8b": 17719,
+    "allenai/tulu-3-wildchat-if": 10792,
+    "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b": 41635,
+    "allenai/tulu-3-persona-if": 19890
+   },
+   "unique": 273343,
+   "identical": 1651
+  },
+  "feb4": {
+   "count": 272898,
+   "sequence": "e7a9564e116a9edb5218c3046894bb99d997bf8aa144f8d502e3f601903b2c5d",
+   "multiset": "1de86f0403c32015e82e73982d2843a12e77597ea7462d819e463e1a7e650129",
+   "counts": {
+    "allenai/tulu-3-sft-reused-if": 65794,
+    "allenai/tulu-3-sft-reused-on-policy-8b": 19773,
+    "allenai/tulu-3-wildchat-reused-on-policy-8b": 17718,
+    "allenai/tulu-3-sft-reused-off-policy-8b": 97296,
+    "allenai/tulu-3-wildchat-if": 10792,
+    "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b": 41635,
+    "allenai/tulu-3-persona-if": 19890
+   },
+   "unique": 272889,
+   "identical": 1734
+  },
+  "taxonomy": {
+   "count": 65530,
+   "sequence": "fd2e4c2146e96bedb8eca192961138abf78ac3070206129ddb6ed4a8cc4e5cc4",
+   "multiset": "80631dc2ee87bc1671ce3a340e339e5b148aaf769839874ac7dee57af9b8ba5d",
+   "counts": {
+    "taxonomy": 65530
+   },
+   "unique": 65530,
+   "identical": 634
+  },
+  "persona": {
+   "count": 19890,
+   "sequence": "00f4414e0573fe194e1ae3aa6d0d00d5f1deb86ac7648518319ecba468f9c1c2",
+   "multiset": "c06a55516b874ecae4ce8de24cf0a8a2158d3f5cbb832aae065fd22f6664711e",
+   "counts": {
+    "persona": 19890
+   },
+   "unique": 19884,
+   "identical": 79
+  }
+ },
+ "pairs": [
+  {
+   "a": "nov",
+   "b": "feb3",
+   "n_before": 271409,
+   "n_after": 273351,
+   "overlap": 72733,
+   "missing": 198676,
+   "new": 200618,
+   "reversed_residual": 296,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 6,
+   "duplicates_b": 8
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "n_before": 271409,
+   "n_after": 272898,
+   "overlap": 72949,
+   "missing": 198460,
+   "new": 199949,
+   "reversed_residual": 152,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 6,
+   "duplicates_b": 9
+  },
+  {
+   "a": "nov",
+   "b": "taxonomy",
+   "n_before": 271409,
+   "n_after": 65530,
+   "overlap": 65530,
+   "missing": 205879,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 6,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "persona",
+   "n_before": 271409,
+   "n_after": 19890,
+   "overlap": 19890,
+   "missing": 251519,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 6,
+   "duplicates_b": 6
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "n_before": 273351,
+   "n_after": 272898,
+   "overlap": 93527,
+   "missing": 179824,
+   "new": 179371,
+   "reversed_residual": 15664,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 8,
+   "duplicates_b": 9
+  },
+  {
+   "a": "feb3",
+   "b": "taxonomy",
+   "n_before": 273351,
+   "n_after": 65530,
+   "overlap": 220,
+   "missing": 273131,
+   "new": 65310,
+   "reversed_residual": 146,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 8,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "persona",
+   "n_before": 273351,
+   "n_after": 19890,
+   "overlap": 19890,
+   "missing": 253461,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 8,
+   "duplicates_b": 6
+  },
+  {
+   "a": "feb4",
+   "b": "taxonomy",
+   "n_before": 272898,
+   "n_after": 65530,
+   "overlap": 319,
+   "missing": 272579,
+   "new": 65211,
+   "reversed_residual": 77,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 9,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb4",
+   "b": "persona",
+   "n_before": 272898,
+   "n_after": 19890,
+   "overlap": 19890,
+   "missing": 253008,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 9,
+   "duplicates_b": 6
+  },
+  {
+   "a": "taxonomy",
+   "b": "persona",
+   "n_before": 65530,
+   "n_after": 19890,
+   "overlap": 0,
+   "missing": 65530,
+   "new": 19890,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 6
+  }
+ ],
+ "sources": [
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-persona-if",
+   "n_before": 19890,
+   "n_after": 19890,
+   "overlap": 19890,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 19890,
+   "same_multiset": true,
+   "duplicates_a": 6,
+   "duplicates_b": 6
+  },
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-sft-reused-if",
+   "n_before": 65530,
+   "n_after": 65876,
+   "overlap": 220,
+   "missing": 65310,
+   "new": 65656,
+   "reversed_residual": 146,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-sft-reused-off-policy",
+   "n_before": 96911,
+   "n_after": 97661,
+   "overlap": 196,
+   "missing": 96715,
+   "new": 97465,
+   "reversed_residual": 150,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "n_before": 19444,
+   "n_after": 19778,
+   "overlap": 0,
+   "missing": 19444,
+   "new": 19778,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "n_before": 41635,
+   "n_after": 41635,
+   "overlap": 41635,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 41635,
+   "same_multiset": true,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-wildchat-if",
+   "n_before": 10792,
+   "n_after": 10792,
+   "overlap": 10792,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 10792,
+   "same_multiset": true,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb3",
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "n_before": 17207,
+   "n_after": 17719,
+   "overlap": 0,
+   "missing": 17207,
+   "new": 17719,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-persona-if",
+   "n_before": 19890,
+   "n_after": 19890,
+   "overlap": 19890,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 19890,
+   "same_multiset": true,
+   "duplicates_a": 6,
+   "duplicates_b": 6
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-if",
+   "n_before": 65530,
+   "n_after": 65794,
+   "overlap": 319,
+   "missing": 65211,
+   "new": 65475,
+   "reversed_residual": 77,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-off-policy",
+   "n_before": 96911,
+   "n_after": 0,
+   "overlap": 0,
+   "missing": 96911,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "n_before": 0,
+   "n_after": 97296,
+   "overlap": 0,
+   "missing": 0,
+   "new": 97296,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "n_before": 19444,
+   "n_after": 19773,
+   "overlap": 0,
+   "missing": 19444,
+   "new": 19773,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "n_before": 41635,
+   "n_after": 41635,
+   "overlap": 41635,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 41635,
+   "same_multiset": true,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-wildchat-if",
+   "n_before": 10792,
+   "n_after": 10792,
+   "overlap": 10792,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 10792,
+   "same_multiset": true,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "nov",
+   "b": "feb4",
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "n_before": 17207,
+   "n_after": 17718,
+   "overlap": 0,
+   "missing": 17207,
+   "new": 17718,
+   "reversed_residual": 1,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-persona-if",
+   "n_before": 19890,
+   "n_after": 19890,
+   "overlap": 19890,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 19890,
+   "same_multiset": true,
+   "duplicates_a": 6,
+   "duplicates_b": 6
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-if",
+   "n_before": 65876,
+   "n_after": 65794,
+   "overlap": 6948,
+   "missing": 58928,
+   "new": 58846,
+   "reversed_residual": 5228,
+   "same_position": 71,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-off-policy",
+   "n_before": 97661,
+   "n_after": 0,
+   "overlap": 0,
+   "missing": 97661,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "n_before": 0,
+   "n_after": 97296,
+   "overlap": 0,
+   "missing": 0,
+   "new": 97296,
+   "reversed_residual": 0,
+   "same_position": 0,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "n_before": 19778,
+   "n_after": 19773,
+   "overlap": 2114,
+   "missing": 17664,
+   "new": 17659,
+   "reversed_residual": 1443,
+   "same_position": 131,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "n_before": 41635,
+   "n_after": 41635,
+   "overlap": 41635,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 41635,
+   "same_multiset": true,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-wildchat-if",
+   "n_before": 10792,
+   "n_after": 10792,
+   "overlap": 10792,
+   "missing": 0,
+   "new": 0,
+   "reversed_residual": 0,
+   "same_position": 10792,
+   "same_multiset": true,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  },
+  {
+   "a": "feb3",
+   "b": "feb4",
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "n_before": 17719,
+   "n_after": 17718,
+   "overlap": 1722,
+   "missing": 15997,
+   "new": 15996,
+   "reversed_residual": 1475,
+   "same_position": 645,
+   "same_multiset": false,
+   "duplicates_a": 0,
+   "duplicates_b": 0
+  }
+ ],
+ "previous": [
+  {
+   "lot": 1,
+   "index": 0,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 55186,
+   "key": "e4b2ee8d7b33a6ac4e29016a67dabc3ffd11513bb081d4d11a9a23fea6fc14ce",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 1,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 62263,
+   "key": "287b3962a6b84240d03d70b9bceaa77fe33e56508677c0edde1c8ef8edd4e490",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 2,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 41968,
+   "key": "a6ebef74a193f450217c0cdbeabf9c4cb486893b0d6afebf849b81d47078a7f8",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 3,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 8278,
+   "key": "97df4ce7fd49d9606eb54371de4b5e16b65841618d102f13ddabc4ab92420f1b",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 4,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 30829,
+   "key": "73834ad08deb0eb9d8b0e98cdefe280450ad4be4574dcc1e91a62c89bc5ebce1",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 5,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 2,
+   "row": 64255,
+   "key": "e82918e75dc4266291d025b677d1fbd95bd8db71c6876b3bb9bcfd13d1caba99",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 6,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 20702,
+   "key": "d40d63d33c057f63a534a05a356ec8c7d74f0fed04eb00bc11abbde056a0065d",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 7,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 65867,
+   "key": "1696589a079975ef2351108b95f94510169ba80bf4e90a3f154ff8ba3041b6a8",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 8,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 21390,
+   "key": "b8e206afa36922d56cf29b7bf5bf61e7cefed260a18de49ce964b86ac768493c",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 9,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 37018,
+   "key": "5cff01ba59241dc9527608c4b5aec799876026f3e7c21efa4fbda8737fdb5aa8",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 10,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 12054,
+   "key": "a021a578d04062bcc3765197fda9b6ff4c171f5f8b9d75a349d3bbe034381cfd",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 11,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 7048,
+   "key": "f91d5476c5795eb84125e25e724b2a79db69620ab5859706d9772f0e71cb50be",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 12,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 5935,
+   "key": "76523b8d449b764fc1852182e34d4c6583abb83af2b956ba37450cd05a0068be",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 13,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 23439,
+   "key": "2c619a86bbab73551c3105cda5a988efcbdb7f7cbc5889f3da2297e1b94cad41",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 14,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 60618,
+   "key": "06165ef128f20b1f097d8238bad86bd69d57f7a96c084f11c7e341e00458ffda",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 15,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 30970,
+   "key": "8b277c9811e7ff08401b05aaf6aa2c2890e4f7b531e0e4b1b58fd8213ff4e30d",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 16,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 44638,
+   "key": "511c62747e160fedcc96aa1e13ad7fad7b9196cb497f79c9d9cb5fe8ac5fbcef",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 17,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 5437,
+   "key": "ea041375415b5b30b4cbecf77ea08efac45ff20decdf6c29043c0ea01b9e048a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 18,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 27575,
+   "key": "e32eec64758ed123f9d4dc369d0e2f5b5ecbc9cee5020bdcc34d86c3f03df11f",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 19,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 2,
+   "row": 67049,
+   "key": "a38e9ed35e567c4a372e6941de92ec4a1abf49e9cc42fcb55c21c29b67ac19a0",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 20,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 26149,
+   "key": "0ac7e80fcdde2479fabfd436dae564c4120d6d2f49339eacd19a8548d84efed5",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 21,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 58910,
+   "key": "084ac954ed85707ea09defdf8046cf257902500c6220da54ffb9f139b799a150",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 22,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 16833,
+   "key": "aad77f4e4d65a2722d46777cec3c2b1ccbefd99ea605498b99e94a96d23ca05c",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 23,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 36664,
+   "key": "06cc8608b86143f95b6f8fc8472eaad1f6deb6c4e354c134b4f642e8f826254e",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 24,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 2763,
+   "key": "488c46c585c7790c3915db9294aa26471a49e1a3eb8a53e16a44dabd8d8ee6d5",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 25,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 37975,
+   "key": "bf7e5fa0f6074e22d662bf7e92f1a293e7840d923f324b198c4bff633bcd48ba",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 26,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 2418,
+   "key": "53ffb6553f24e9edc595f53d3358acc40045cab23e23b172306d37c09dd67387",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 27,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 26030,
+   "key": "63c56717d2edd4af893e80b65c3f63fde8ba8f0ec7b9bc6181cc337347b1d4df",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 28,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 52361,
+   "key": "debd9ccc966639602c81f09eef7b7b7a2ea860445de1b470467e45c121601230",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 29,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 14823,
+   "key": "e0c25e2d1b86d8e61915e7859dc0c1e3a2f94cc863f3c4a208edd1d72a96aa7c",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 30,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 54416,
+   "key": "44cf7d50d15b7aadb88b2d3f0d9eda020c005f0e7c224149f4b8c840c5c1f804",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 31,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 2672,
+   "key": "2002dca377c1b07b7af862323f8dcf830579057925e46d4c0ef65e3121a2129a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 32,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 48274,
+   "key": "4ed92ce969516dbad6bf38d5fa53b3a370500233d275401760fa7f897486883b",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 33,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 998,
+   "key": "a83ac0cfa1e6e6f71db7f210ecf9cf3041242cbf31fc34d49ec6776aacc652c7",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 34,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 33886,
+   "key": "c72142389323b3d97d2f70a524cd0bcec3e2e89410367d2eed1d7fe637efd1bc",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 35,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 54020,
+   "key": "76e24d0b66a6435e976f279f5cee413241b2d9510db2cd3d12ca66d50ef60f58",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 36,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 40697,
+   "key": "211003cb93717c0a8a58234a9bd1e1ff4eea1c2baa972627c180b2eb238980ed",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 1,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 37,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 59536,
+   "key": "3d0509ea88403d3db28267b5ac1ce9871b4e8ebee9441475154056a8cedab4d9",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 38,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 3317,
+   "key": "42cbbbc7f23e7bcc952e6a3bbbcf29f315883e3d69e9ae8b892dfb1e2ad08c3e",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 39,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 27479,
+   "key": "cf09616efff1e8688493d82b7fa7c71993553cc0a32f319f01047d561784246c",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 40,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 5065,
+   "key": "5fb92be1c2fbda42f09fd35d4fd21272d5b78ad95875dcfc947d8b4c10a9d72d",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 41,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 31506,
+   "key": "e00534810a7559d8ac6a40646721273c63cd1cebdd8d5b710d00feee1a0efea8",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 42,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 57915,
+   "key": "29fc4bf9603b760c4fc70ba5a370eb92572ac98ea18f4a78a01907b0f247fe05",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 43,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 54297,
+   "key": "373ecc84a4578beb97d4cd4052d1ec1f6dbc9682a493bc0775f61707dac5e556",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 44,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 45037,
+   "key": "028ce88de6560f65e204c8831c3e714b5d439f98180b03ce33d443a049bf80ee",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 45,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 5484,
+   "key": "952b3f9b2d53f919f0ef497d319df5db39157793134f45fd545abd0a1eda2c7e",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 46,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 19734,
+   "key": "96c889846eba23d92dd77a735b37ac5e5083274463ae0f901c4bea2abd587857",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 47,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 478,
+   "key": "9557c79564d336dd3b5fa91b011c078b2dc305cce422794853b330764849fc2f",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 48,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 28855,
+   "key": "581eae11dfdc855b04517f9c6ca6b322007817893eec013cd0f5dbb51056c689",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 49,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 58975,
+   "key": "68743c207ea09e22ac40729e641bea4b47ab60bdd320851d560a65f7c6b4062c",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 50,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 38654,
+   "key": "4ac4d5d5b34109aed66eeae31768337b1bca4faca2e8741390fe0a2c2dc3f7ae",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 51,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 38502,
+   "key": "a2ee0bfa876d08f4b2c8031b5352cf17c2209d6b63700499798259f23b22b82a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 52,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 814,
+   "key": "d45180a2bfbc689840af6daa1e69f17f1c45e4941fc26c2b5126c74175bc9369",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 53,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 46826,
+   "key": "f23ba57e7fd06be31f3da71dedbae67b532ce4d4b8e7bb11f84af0d60f0f223d",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 54,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 2,
+   "row": 67940,
+   "key": "c1aed6c6ee8b06262d6c23f85cec20bdcc17a48f5d45bdb1170f0ed00a590696",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 55,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 34693,
+   "key": "fecff6ef3271f8daa1877883102d1da9c81a7ca1eca303860e81d084b2af803f",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 56,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 64636,
+   "key": "c310ecdac3a0fd53f12497af319803911d28fffd6c6186038104934f3864935a",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 57,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 2726,
+   "key": "c74faa7b70b972d8b1aba24c04d9857f8eff6fc5f2277511a49462aae6f7cf2a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 58,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 14032,
+   "key": "d6add327a0c6a3a1d8948e35b3308a900f41ad1108fb2356c424fea466cc24a8",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 59,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 2579,
+   "key": "f62612de7e875ad6c43dc19498ea1fdc1a789b2cf2005c8fb85d44740f0d9263",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 60,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 29069,
+   "key": "d6c23079e86ad62f32a50c8d751e49de955cbe08c1237f172b6c2759b3c6480d",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 61,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 5764,
+   "key": "5802f2ef2a4b0c70d02d0fa1d82f3075012f2c6b6af4bc9f87d1c9bdb22229c8",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 62,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 20465,
+   "key": "64c0729cb365a94e0773f981d3a50380f1e855f37f00d2bcdd18ec259ec59820",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 1,
+   "index": 63,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 55571,
+   "key": "638eac09a87197703d2727dc9e01b19eb209c5b0a740d1e9cc8930365017e643",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 0,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 37471,
+   "key": "7316595c5ee013b0113be9cb08ce1132567b4bd3c327b0179f04d12d806264c5",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 1,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 22390,
+   "key": "79c48bfa846d38df6e550c861a6e6b5a5cd7394f9758328070af3b7412aa7545",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 2,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 31221,
+   "key": "31e5001f8edce93de6566f52e7b9bcb9f854d216df122268b05ff3e8c5d4358a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 3,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 16378,
+   "key": "87af7a80cb7b6c6b192d797bb722464db6cecfd0452bf38762f0c4aec040d154",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 4,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 4846,
+   "key": "b474f75c2443dfe7481e58e068c049ef18623c4d5c1c3b2bc41d5be90d774129",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 5,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 32089,
+   "key": "25df394356a2551ce5e97455bbb36d7176bade923e3704c6d322bf023d25b76e",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 6,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 6417,
+   "key": "7e9156ad890d946ccb00055dc5ed7577dc08300b29e8505d3df45fc19f824cbe",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 7,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 2319,
+   "key": "57a8515078fb1903cca3f08e8b2809ac152fffd1fbfb83431cd53e42367f9de1",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 8,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 20372,
+   "key": "927578c8245c8844d1d2c3731c181db4f52b1cee9b27ffa287176d96761ec152",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 9,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 37022,
+   "key": "afac78f3b2a3aa0785e12e08b005f9265491e8a5914897c0da0522d8d6c49b36",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 10,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 53445,
+   "key": "e431e36735efa5bec956e07f4a0c36ed00685a4d061f36aa22f36b5534a7abed",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 11,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 40799,
+   "key": "e7af0342b5892a6a22ca345e2e726cf431b35f6d89ec6c4b0e031eb2a34752bd",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 12,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 48971,
+   "key": "a8c154d6f57973474de2f4a0a9c2880c3db35ce04936bd966026422a3edeacf2",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 13,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 6149,
+   "key": "104c763576b6ab7e7621bc2b0bd9a3e4146d5377b87fbd43ed48850bc0d0519c",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 14,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 14798,
+   "key": "1e25f02d4344bd9a80e7014c3cb93c65d3489c430b7296a5642038e2d4440544",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 15,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 16034,
+   "key": "08c23f68fe01a2e05fbb73f54a4120ea559f3c7c6e7be1eea2a3f34d8fa9600e",
+   "signed": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 16,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 63075,
+   "key": "cf229b5df18cd2fce431edb3d53e70165d217d2019acd3bc80e3edc1196a3b50",
+   "signed": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 17,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 52781,
+   "key": "181f90548b3feb000ecbe4fe32f3981be38f98b269fa17586150371876cf273c",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 18,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 6647,
+   "key": "5c86957b4aaad27cf63e64ac509e538899f2d0dd8ae9434822a5946a9b3cfae3",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 19,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 3048,
+   "key": "f7f9dc9b01eea5ac0920b11de8765ae41dbbb20aeaf282eed6d79476478747bc",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 20,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 28876,
+   "key": "ce32532d8af92b60646f0ca2dc58e514f328e5e6e2d4357ea114f355c7ba6ccb",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 21,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 19826,
+   "key": "6e21b7cfe998a07ca4d9f797d77234b1c4c4f011a7582a6fa3367b742366db4a",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 22,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 19197,
+   "key": "ec2a91485c71e22f5238a305fcf73ee2fbe8deb17134954f496833dd48db1a21",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 23,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 65393,
+   "key": "b8b1d703228d0c6130fc89dcf77ba6154276474ef141f3568da87ed4ee99449d",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 24,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 1088,
+   "key": "f47f8e3ec9a0cd153995e3a1e58cd0b4053d9c2b810f31ab09cf090bdd1a310d",
+   "signed": {
+    "nov": 0,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 25,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 31746,
+   "key": "f9fefe5a468772c792c0ab0e18b5851ae586f1fd5d929381d6caaff64b250041",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 26,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 3,
+   "row": 2494,
+   "key": "151bde9a943c565bc3b84f8756b41106f15a394765b645b355cbb8d4221df687",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 27,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 2,
+   "row": 67026,
+   "key": "0af365f0fe942ebc0f57ff8f4bf3bca25e8dc66b992e61804237d06b478e93e5",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 28,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 1675,
+   "key": "2ac3cea9e85feece81cf6ed91853c286b10a3ece0bcec6cb95c0cf44e7ed8ca8",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 29,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 5040,
+   "key": "24af6a46b00595347dc1b0cc0bcd3791cc34e7927b50b5e647012de02eb47ec1",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 30,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 54360,
+   "key": "0b2b76eb3b2ddd37c5cd80d53097facdcb5d86b24ed813f02d16f71adc46436e",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 31,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 29567,
+   "key": "3920fe7700d85547f0cbdd6d2833d56d2b49497aa73ee084ed4caf8531ab2906",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 32,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 22933,
+   "key": "031e7767f13f63689d372cc0f1932be94866469d764d7a7667d2bf8be150ecb0",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 33,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 9187,
+   "key": "3c107c2dd8d0bca06f544aff2e3d142566f3bc8251933a2329e1348e6a0791bc",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 34,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 17633,
+   "key": "ddd1a0c130a68f0caf4fa5be442d0dbf6507fdac88b46da8b73ae5dbe282a3d4",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 35,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 2971,
+   "key": "3a87ba216cc8294cbebf5d8761bb19cbd5db494cdc3f2fd97708b0a86993646e",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 36,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 2,
+   "row": 67593,
+   "key": "19d4d3de4c10ee43a66ba890c9e02ac691b2e69b80aa98dab3017f1103aae0b6",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 37,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 1,
+   "row": 48547,
+   "key": "41cd55686fb89227088501969c4fcd5e2347224c036a0422fd1a5c6af9f0d1e3",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 38,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 10515,
+   "key": "405b2c339abf58c28a01e3818335927e3a0bff270422fc8bd8f2041675de484b",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 39,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 26748,
+   "key": "a37db09ab83b3d9288265abb7cc3686e47f0fbb772283a2affb2bf05a3af1c83",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 40,
+   "source": "allenai/tulu-3-wildchat-if",
+   "file": 2,
+   "row": 66032,
+   "key": "74b8dd8e33128ae9cbeb5626bf8d31656ec5342a984b862d07fa6158e3701a9d",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 41,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 9891,
+   "key": "99aebcbdb964456a4d065e67455989851e475acac545693256db3e581524954f",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 42,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 0,
+   "row": 66826,
+   "key": "3ee7f219ab7b3edf75e71d521f2a1c76a6a95194dce574103d9833ef672ff409",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 43,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 22135,
+   "key": "ab78177eaaac5479672a77c11fb3224c575abe5e0631ab1585166472f0e54690",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 44,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 33515,
+   "key": "4fc7a935a289b92326ad4b9911cf279f7215cfab1948b891824f4f462b44fecc",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 45,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 37705,
+   "key": "bdc0a3eec4529c4d15c12f47e97542dad37a87d524b6c23b34b53cd46e21ea21",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 46,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 19514,
+   "key": "3fff92d14916665694309498e32686cc19d9d79f747eb37e3eda8a1e127514ef",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 47,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 9859,
+   "key": "a55488c5e4cee4a2fed0021f1e3059f41a53582de9226b0ac2606812a1a3d62a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 48,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 18579,
+   "key": "9af1f5b8f09ec160570e12218b0a70b12165ffa9c4633911a5c96670d5c4305b",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 49,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 63595,
+   "key": "e714bf8b26a555f68da563712af30aa5f2d4a603bd5237dd7fafd2a0c9218f9e",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 50,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 29555,
+   "key": "2175ccff7ed3c61fe923cefa8946038bda149d9552400f4c3e3039168f54e49a",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 51,
+   "source": "allenai/tulu-3-sft-reused-on-policy-8b",
+   "file": 1,
+   "row": 730,
+   "key": "cfa45375fd3f3c726dd773c8d8234440633bfa16d2791f173667ae8c452274a3",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 52,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 28895,
+   "key": "869fd76ebaa76329b8498a1c6a5fe6258ac0e138b45d473612b63da8da970d80",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 53,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 48543,
+   "key": "b236d84e86d34eb09e8a7bb908b822510df2357191a1083fecf84753aab09d63",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 54,
+   "source": "allenai/tulu-3-sft-reused-off-policy-8b",
+   "file": 2,
+   "row": 25459,
+   "key": "2e597dc495aa3856943dfcaf115077cf646cacc8c359d9538150fd5ae2953890",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 55,
+   "source": "allenai/tulu-3-sft-reused-if",
+   "file": 0,
+   "row": 64370,
+   "key": "1fc8c29813f755c336c50837e46d297a0770c2115439ca46ff5d23b6b21d6fa9",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 56,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 14931,
+   "key": "151c53c9d724a3e7e116280d107e7fa1bf0c917468fb59314c9834198873eebb",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 57,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 30753,
+   "key": "1addda2584a0d116132cbcdcc69e593578f248a53a9cbd32a6ad6409c08c6fa2",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 58,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 60199,
+   "key": "675784f01998d0d80f12b8a1b865cd319379799d0987a93891b6dc8c1299cba0",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 59,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 50889,
+   "key": "ef25e3cffa308562980ea5900eaf46b9d64954cf5cb79cc22250771887c5e6be",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 60,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 61789,
+   "key": "4fc323a2cc8eaa4913f8b65812fa56bbc743fa3377e8909b21461a17ae68896a",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 61,
+   "source": "allenai/tulu-3-ultrafeedback-cleaned-on-policy-8b",
+   "file": 3,
+   "row": 26459,
+   "key": "a9784f9045606f24741613c50b8101c71f3a3791adbdff2f99f6c0c6621c05f3",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 62,
+   "source": "allenai/tulu-3-persona-if",
+   "file": 3,
+   "row": 49178,
+   "key": "2c1b3542e1b6dc9b37f00d1ecb26b1df51439af5566f7494a94471cb72c9d63b",
+   "signed": {
+    "nov": 1,
+    "feb3": 1,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 1
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  },
+  {
+   "lot": 2,
+   "index": 63,
+   "source": "allenai/tulu-3-wildchat-reused-on-policy-8b",
+   "file": 1,
+   "row": 24838,
+   "key": "1e9215fe204ef1f94bd00e76c9f8c500695bc1f327cf837eac8981fb00af81b2",
+   "signed": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 1,
+    "taxonomy": 0,
+    "persona": 0
+   },
+   "opposite": {
+    "nov": 0,
+    "feb3": 0,
+    "feb4": 0,
+    "taxonomy": 0,
+    "persona": 0
+   }
+  }
+ ]
+}
