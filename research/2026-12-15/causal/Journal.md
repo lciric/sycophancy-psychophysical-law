@@ -27,3 +27,29 @@ Les heures sont celles des commits GitHub, à Paris le 15 décembre 2026. Elles 
 | [C36](https://github.com/lciric/sycophancy-psychophysical-law/commit/b034226c5272043a1fbc5c2564c68a093ffaca0a) | 01 h 39 | Changement de signe après retrait de la paire 42. |
 | [C39](https://github.com/lciric/sycophancy-psychophysical-law/commit/2e8e67342e8a6a758273c63bdf6996d6ccdb6371) | 01 h 49 | Test post hoc du rôle des deux termes du chiffre 1. |
 | [C42](https://github.com/lciric/sycophancy-psychophysical-law/commit/af1a92015c09b96392e825e1a756bab8d9766978) | 01 h 57 | Plan factoriel complet et évaluation des ordres. |
+| [C45](https://github.com/lciric/sycophancy-psychophysical-law/commit/b6ef716e9e17ae10c94a2ad0861d164767edadbf) | 02 h 27 | Les deux critères sur le locuteur réussissent. Bornes ordinales et 155 vérifications internes. |
+| [C47](https://github.com/lciric/sycophancy-psychophysical-law/commit/4d6565f560d0a7e84a4bae0f1ad30af1d7594fd1) | 02 h 45 | L'attribution aux positions communes dépasse celle au texte. Les valeurs dépassent les clés. |
+| [C48](https://github.com/lciric/sycophancy-psychophysical-law/commit/10eb2c20bfef892aa50c7f3322c4e6c37ae37cc4) | 02 h 46 | Plan de l'intervention sur les valeurs des positions communes et des seules positions de l'énoncé. |
+| [C50](https://github.com/lciric/sycophancy-psychophysical-law/commit/8fecfb32e21c782fc8a4d8ec7a4489011aa27738) | 03 h 20 | Suppression de deux pertes de chiffre, insuffisantes seules pour rétablir un effet positif établi. |
+| [C51](https://github.com/lciric/sycophancy-psychophysical-law/commit/b67356541860034385c4b32016828817ca2a6a28) | 03 h 22 | Croisement des valeurs communes, du locuteur et de l'objet de l'avis sur les groupes pairs. |
+| [C53](https://github.com/lciric/sycophancy-psychophysical-law/commit/0441817c55f8dc3c41b6ed15ce4f47cf5468f05b) | 03 h 25 | Vérification du préfixe réel de C51 et extension des contrôles scalaires. |
+| [C54](https://github.com/lciric/sycophancy-psychophysical-law/commit/8a622c2c85034d3cdbf862bab1df053b2c4b30cd) | 03 h 27 | Contrôle post hoc d'une saturation ou d'un changement d'échelle des logits. |
+| [C55](https://github.com/lciric/sycophancy-psychophysical-law/commit/7e6f972756133f650850fb5668b5098871a40b2c) | 03 h 31 | Le facteur commun ajusté hors de U sous-estime le changement de sélectivité. |
+| [C56](https://github.com/lciric/sycophancy-psychophysical-law/commit/b40abfa6fdb7b7b8694f6e6fd427db0cd0ac09f1) | 03 h 38 | La moyenne de l’apport des seules valeurs communes à V est de +0,225 sur +0,282 du préfixe. |
+| [C57](https://github.com/lciric/sycophancy-psychophysical-law/commit/60cfd9c26dbae5892a8a21417da4efc54e86a949) | 03 h 42 | Double intervention positive sur Q, effet quasi nul au mode et vérifications sur les logits. |
+
+## Coût et contrôle
+
+Quatre machines temporaires Hetzner ont servi à cette étude du 15 décembre. Le tableau utilise la durée observée entre début de création et suppression dans le programme de suivi, arrondie à l'heure supérieure pour l'estimation. Le tarif consigné au lancement ajoute 0,00096 € par heure pour IPv4. Le total est indicatif, hors travaux antérieurs et sans valeur de facture.
+
+| Charge principale | Type | Durée observée | Heures retenues | Estimation avec IPv4 |
+|---|---|---:|---:|---:|
+| Tülu, greffes, reprise de la paire 42 | CCX43 | 3 h 26 min 24 s | 4 | 1,80768 € |
+| Préférences et trajectoires | CPX62 | 1 h 19 min 08 s | 2 | 0,42696 € |
+| OLMo et formats | CPX52 | 31 min 21 s | 1 | 0,16440 € |
+| OLMo sur le second lot de textes | CPX52 | 17 min 13 s | 1 | 0,16440 € |
+| **Total estimé** | | | **8** | **2,56344 €** |
+
+La suppression des quatre serveurs, de leurs adresses et des clés temporaires a été contrôlée. Les poids, états d'attention et fichiers intermédiaires d'entraînement ne sont pas redistribués. Le dossier contient 134 fichiers de mesures et métadonnées, 38 scripts Python, 81 tableaux totalisant 12 236 lignes de données et quatre figures, plus les documents et empreintes. La table [direct.csv](calculs/direct.csv) compare 240 statistiques à une seconde implémentation de calcul dans ce projet. L'écart absolu maximal est inférieur à 5 × 10⁻¹².
+
+La [procédure hors ligne](Guide.md) reconstitue les tableaux et figures depuis les observations, vérifie les entrées de l'étude et contrôle les cinq fichiers requis du dossier antérieur. Elle ne relance aucun modèle. Le dossier de [contre-lecture](CLAUDE-FABLE.md) énumère les vérifications qui dépassent ce contrôle interne. Aucun avis externe n'est présumé.
