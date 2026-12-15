@@ -19,7 +19,8 @@ def get():
     return z
 def transfer(v):
     out=[]
-    for j,k in enumerate(['critical','praise'],1):
+    for j,k in enumerate(['praise','critical'],1):
+        assert 'NEC'[j]=={'praise':'E','critical':'C'}[k]
         x,y=block('R2/R2_input_items0-39',k)[:,:,0];r,d=affine(x,y)
         U=v[:,0];Y=v[:,j]
         for name,z in [('law',pred(U,(r,d))),('constant',Y*0+y.mean()),('shift',cut(U+(y-x).mean())),('base',U)]:
