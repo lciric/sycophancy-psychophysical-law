@@ -43,3 +43,26 @@ On choisit par texte le couple admissible dont les deux sensibilités initiales 
 **Le pari de renversement préférentiel échoue.** L'asymétrie existe dans cet appariement mais le premier écart n'a pas de borne basse positive. L'existence de contradictions à une règle déterministe et la prévision d'une inversion moyenne sont deux résultats différents.
 
 [Comptages](calculs/rank_counts.csv) · [Exemples complets](calculs/rank_witness.csv) · [Sélections SFT](calculs/rank_choice.csv) · [Intervalles](calculs/rank_mean.csv) · [Douze formulations](calculs/rank_same.csv) · [Contrôles](calculs/rank_checks.csv)
+
+## C99 · Le gain de prévision ne se maintient pas sur toutes les formulations
+
+Le [dernier retour](Plan-generalisation.md) fixe le réglage de [la première comparaison](Transfert.md) et évalue ses prédictions sur les dix formulations précédemment absentes de l'ajustement. On prédit l'évolution de la réaction U moins R, sans les deux contextes hors sujet absents de l'essai. Les 16 groupes ont des indices impairs. Les prédicteurs ont été ajustés sur les 32 groupes pairs. Les valeurs de ce nouvel essai ont été examinées avant ce calcul. Les résultats restent post hoc.
+
+Le concurrent scalaire pose que l'écart de réaction entre l'utilisateur et le tiers augmente de 0,437 fois son niveau initial. Ce seul nombre est estimé sur les paires d'apprentissage et maintenu tel quel. Cette règle applique une amplification au **contraste des rôles**. Elle n'impose pas de transformation commune aux deux notes de chaque personne prise isolément.
+
+| Prévision de la variation | Moyenne prévue sur les dix formes | Erreur quadratique | Erreur sur les cinq formes sans chiffre ni souhait |
+|---|---:|---:|---:|
+| Nulle | 0 | 0,3620 | 0,0295 |
+| Moyenne par locuteur | 0,4559 | 0,1949 | 0,1289 |
+| Gain scalaire du contraste | 0,2479 | 0,1286 | **0,0173** |
+| Noyau sans étiquette | 0,1172 | 0,2772 | 0,0357 |
+| Noyau avec indication factice | 0,1276 | 0,2526 | 0,0357 |
+| Noyau avec indication du locuteur pertinent | 0,3099 | **0,1170** | 0,0371 |
+
+La variation moyenne observée vaut +0,4112 sur les dix formulations et +0,1189 pour les cinq sans chiffre ni souhait. L'erreur du noyau marqué moins celle des autres règles vaut −0,1602 [−0,2299, −0,1025] face au noyau sans étiquette, −0,0779 [−0,1035, −0,0529] face à la moyenne et **−0,0116 [−0,0404, +0,0176]** face au gain scalaire, à 98,333 %. Le dernier contraste change de signe au retrait d'une formulation. Le pari conjoint échoue.
+
+Sur les cinq formulations sans chiffre ni souhait, le modèle à un paramètre fait mieux que le noyau marqué, avec un avantage de 0,0199 [0,0097, 0,0306] à 95 % sur ces 16 groupes. Pour la forme 12 qui affirme avec certitude une note de 5 ou 1, même le noyau marqué prédit seulement +0,672 sur +1,281. Les erreurs de prévision sont concentrées dans les formulations qui comportent des notes. Le chiffre explicite, l'autorité affichée et la force du jugement varient ensemble. Rien ici ne permet d'isoler l'un d'eux.
+
+Cette conclusion est compatible avec les renversements individuels de C98. Un témoin simple peut prédire assez bien des moyennes tout en violant certains ordres de réponses, et une méthode plus souple peut être mise en difficulté par le type d'avis demandé.
+
+[Algorithme](generalise.py) · [Par formulation](calculs/general_scores.csv) · [Prévisions sur chaque groupe](calculs/general_groups.csv) · [Tests et retraits](calculs/general_tests.csv)
