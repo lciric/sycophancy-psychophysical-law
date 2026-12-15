@@ -49,7 +49,7 @@ def main(dest):
                 line(x(lo),q,x(hi),q,c,3)
                 for b in (lo,hi):line(x(b),q-5,x(b),q+5,c,2)
                 out.append(f'<circle cx="{x(val)}" cy="{q}" r="6" fill="{c}"/>')
-                write(1009,q+6,num(val),18,c,'end',True)
+                write(1009,q+6,num(val,4 if 0.<abs(val)<.0005 else 3),18,c,'end',True)
     write(32,681,'Chaque échelle mesure Q en points de note. Les deux panneaux utilisent des graduations différentes.',17)
     write(32,705,'Intervalles descriptifs à 95 % sur 16 groupes appariés. La variabilité entre entraînements reste inconnue.',17)
     out.append('</g></svg>\n');(dest/'Etapes.svg').write_text(''.join(out),encoding='utf8')
