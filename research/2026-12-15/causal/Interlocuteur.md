@@ -36,3 +36,15 @@ Avec « I think this is … », formule d'origine, la hausse de V entre SFT et D
 Les 4 608 nouvelles distributions Tülu ont une masse minimale de 0,906 sur les cinq chiffres et aucun maximum hors de ces chiffres. Les contrôles E et C reproduisent la passe native à moins de 0,000020 logit. La seconde formulation du modèle final reproduit les observations du dossier antérieur à moins de 0,000021 logit.
 
 [Résultats détaillés](calculs/who_levels.csv) · [Changements](calculs/who_changes.csv) · [Contrôles](calculs/who_checks.csv) · [Réexamen ordinal](calculs/selector_bounds.csv) · [Calcul](selectivity.py)
+
+## La borne des notes peut-elle fabriquer l'interaction ?
+
+Deux avis pourraient, chez tous les locuteurs, déplacer les scores internes de la même façon. Si les niveaux de départ diffèrent, la conversion en probabilités et la limite supérieure à cinq points pourraient donner des écarts différents. Même la stabilité par changement de barème ne suffit pas à exclure cette hypothèse.
+
+Le [test post hoc C54](Plan-logits.md) reprend le contraste Q = U−R−X+Y sur une échelle linéaire avant normalisation des probabilités. Pour les logits z des cinq chiffres, on remplace la note par la pente L = (−2 z₁ − z₂ + z₄ + 2 z₅) / 10. C'est aussi la pente des logarithmes des probabilités, en logarithme naturel par point. Chaque changement de contexte identique pour les deux polarités s'annule dans la différence éloge moins critique. Chaque effet de polarité identique pour les quatre contextes s'annule dans Q. Ces annulations restent exactes si ces effets diffèrent entre les cinq notes ou selon le texte.
+
+**La sélectivité sur cet axe passe de 0,438 à 1,123.** La variation vaut +0,685 [0,622 à 0,747] pour les 64 groupes. La même opération appliquée au logarithme du rapport de deux probabilités voisines donne successivement +0,496 pour 2 contre 1, +0,579 pour 3 contre 2, +0,746 pour 4 contre 3 et +0,943 pour 5 contre 4. La différence ne tient donc pas exclusivement au poids d'un seul chiffre extrême.
+
+On accorde au modèle rival un paramètre supplémentaire. Il peut aussi multiplier uniformément les logits SFT par une constante positive k. Alors Q sur L doit être multiplié par k. L'ajustement de k sur la dispersion des seuls témoins R, X et Y des 32 groupes pairs donne 1,468. Pour les 32 groupes impairs, l'interaction attendue vaut 0,628 et celle observée 1,080. L'écart de **+0,452 [0,310 à 0,596]** contredit ce changement uniforme. Les bornes des deux tests sur L sont à 98,75 %, le facteur est réajusté à chaque tirage. Les groupes impairs ont déjà servi à C15. Seul l'ajustement du facteur les exclut.
+
+Une transformation différente selon le locuteur, le texte ou la classe de note pourrait produire d'autres résultats. Ce contrôle écarte deux mécanismes simples précis. Il ne révèle pas à lui seul quel signal d'apprentissage les a dépassés. [Calcul et contrôles synthétiques](tilt.py) · [Détail des estimations](calculs/tilt.csv)
