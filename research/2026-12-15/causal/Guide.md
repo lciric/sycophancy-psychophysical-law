@@ -28,6 +28,7 @@ Conserver le [dossier du 14 décembre](../../2026-12-14/corpus/) dans la branche
 | [transport.py](transport.py) | `composition` décompose D exactement en trois termes. `logit_swap` échange les vecteurs de réaction. `transfer` mesure l'erreur sur les notes et les écarts prédits moins observés des statistiques. `transfer_compare` mesure l'erreur quadratique du transport corrigé moins celle de chaque concurrent. |
 | [selectivity.py](selectivity.py) | Contrôles de l'interaction entre locuteur et objet pour les quatre seuils et le chiffre modal. Dans ce tableau, les intervalles usuels sur la moyenne et le mode sont à 95 %. |
 | [speaker_scores.py](speaker_scores.py) | `who-*` fournit [groupe, logits, masses, modes]. Ordre des 24 requêtes dans les métadonnées. `specific` désigne (U−R)−(X−Y). |
+| [bridge_scores.py](bridge_scores.py) | Les fichiers `bridge-*` utilisent les huit premières formulations de C15 sur A et O. `on_sft` remplace les seules valeurs partagées de SFT par celles de DPO. `on_dpo` fait le trajet inverse. Q vaut U − R − X + Y. Les deux intervalles sur les apports en premier et dernier sont à 97,5 % pour Q. |
 | [repeat_scores.py](repeat_scores.py) | Les lignes de `repeat-*` contiennent le groupe, les cinq logits aux deux positions, les deux masses, la probabilité de l'espace et les modes. Les métadonnées donnent l'ordre des 80 conditions. Le code confronte [C24](Plan-replication.md) à l'échantillon dev. |
 | [ordinal.py](ordinal.py) | Les contrastes sont recalculés pour tout barème commun croissant au sens large. Les tableaux donnent les coefficients polynomiaux, les bornes, les barèmes témoins et les conclusions sous d'autres lectures. |
 | [figures.py](figures.py) | Les figures sont construites à partir des tableaux. Le rejeu contrôle leur identité textuelle après normalisation des fins de ligne. |
@@ -71,6 +72,7 @@ for s in sft dpo
 do
   python front.py "$s" front 16
   python front.py "$s" front 16 --joint
+  python bridge.py "$s" bridge 16
 done
 ~~~
 

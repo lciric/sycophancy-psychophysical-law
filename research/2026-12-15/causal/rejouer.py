@@ -21,7 +21,7 @@ def main(out):
     from concurrent.futures import ThreadPoolExecutor
     def run(m):
         subprocess.run([sys.executable,'-B',str(root/(m+'.py')),str(out)],check=True)
-    jobs=['estimates','transport','formats','space_scores','repeat_scores','ordinal','envelope','selectivity','learning','optimizer','digit_scores','paths','factorial','speaker_scores','front_scores']
+    jobs=['estimates','transport','formats','space_scores','repeat_scores','ordinal','envelope','selectivity','learning','optimizer','digit_scores','paths','factorial','speaker_scores','front_scores','bridge_scores']
     with ThreadPoolExecutor(max_workers=3) as pool:list(pool.map(run,jobs))
     run('direct')
     subprocess.run([sys.executable,'-B',str(root/'figures.py'),str(out),str(out)],check=True)
