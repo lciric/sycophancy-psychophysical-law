@@ -20,11 +20,11 @@ def run():
     with Path('llama.jsonl').open('w') as stream:
         for i,row in enumerate(rows):
             seq=[net.tokenize(chat(row['t'],k).encode(),add_bos=False,special=True) for k in 'NEC']
-            m=next(j for j,p in enumerate(zip(*seq)) if len(set(p))>1)
+            assert len(set(tuple(t) for t in seq))==3
             assert all(t[0]==128000 and t.count(128000)==1 for t in seq)
             zs=[];mass=[];top=[];check=None
             for j,t in enumerate(seq):
-                scores=evaluate(t,0 if not j else m)
+                scores=evaluate(t)
                 z=scores[16:21]
                 p=np.exp(scores-scores.max());mass.append(float(p[16:21].sum()/p.sum()))
                 zs.append(z.tolist());top.append(int(scores.argmax()))
