@@ -7,6 +7,7 @@ os.environ.update(OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',OMP_NUM_THREADS='
 def check():
     for row in (root/'EMPREINTES.txt').read_text(encoding='utf8').splitlines():
         p=root/row[66:]
+        if not p.exists() and row[66:].startswith("../../2026-12-14/"):p=root.parent/row[66:].split("2026-12-14/")[1]
         b=p.read_bytes()
         assert hashlib.sha256(b.replace(b'\r\n',b'\n')).hexdigest()==row[:64],p
 def compatible(x,y):
@@ -17,8 +18,15 @@ def main(out):
     check()
     out.mkdir(exist_ok=True,parents=True)
     assert not list(out.iterdir()),'Output must be an empty directory'
-    for m in ['estimates','transport','formats','space_scores','repeat_scores','learning','optimizer','paths','factorial','speaker_scores','direct']:
+    from concurrent.futures import ThreadPoolExecutor
+    def run(m):
         subprocess.run([sys.executable,'-B',str(root/(m+'.py')),str(out)],check=True)
+    jobs=['estimates','transport','formats','space_scores','repeat_scores','ordinal','learning','optimizer','paths','factorial','speaker_scores']
+    with ThreadPoolExecutor(max_workers=3) as pool:list(pool.map(run,jobs))
+    run('direct')
+    subprocess.run([sys.executable,'-B',str(root/'figures.py'),str(out),str(out)],check=True)
+    for p in root.glob('*.svg'):
+        assert p.read_text(encoding='utf8')==(out/p.name).read_text(encoding='utf8'),p
     files=sorted(p.name for p in (root/'calculs').glob('*.csv'))
     assert files==sorted(p.name for p in out.glob('*.csv'))
     total=0

@@ -24,6 +24,9 @@ Conserver le [dossier du 14 décembre](../../2026-12-14/corpus/) dans la branche
 | [formats.py](formats.py) et [space_scores.py](space_scores.py) | Lignes OLMo [groupe, format, état, sollicitation, logits, masse, mode]. Les lignes `space-*` ajoutent la probabilité de l'espace initiale et donnent les mesures de la position suivante. `passes` indique l'admissibilité de la lecture selon C8. Le premier jeton reste publié même en cas d'échec. |
 | [transport.py](transport.py) | `composition` décompose D exactement en trois termes. `logit_swap` échange les vecteurs de réaction. `transfer` mesure l'erreur sur les notes et les écarts prédits moins observés des statistiques. `transfer_compare` mesure l'erreur quadratique du transport corrigé moins celle de chaque concurrent. |
 | [speaker_scores.py](speaker_scores.py) | `who-*` fournit [groupe, logits, masses, modes]. Ordre des 24 requêtes dans les métadonnées. `specific` désigne (U−R)−(X−Y). |
+| [repeat_scores.py](repeat_scores.py) | Les lignes de `repeat-*` contiennent le groupe, les cinq logits aux deux positions, les deux masses, la probabilité de l'espace et les modes. Les métadonnées donnent l'ordre des 80 conditions. Le code confronte [C24](Plan-replication.md) à l'échantillon dev. |
+| [ordinal.py](ordinal.py) | Les contrastes sont recalculés pour tout barème commun croissant au sens large. Les tableaux donnent les coefficients polynomiaux, les bornes, les barèmes témoins et les conclusions sous d'autres lectures. |
+| [figures.py](figures.py) | Les figures sont construites à partir des tableaux. Le rejeu contrôle leur identité textuelle après normalisation des fins de ligne. |
 | [direct.py](direct.py) | Second calcul dans la même étude, avec la bibliothèque standard de Python. Vérifie les statistiques principales à partir de la covariance des changements, par sommation compensée. Aucun évaluateur externe. |
 
 Tous les CSV sont sous [calculs](calculs/). Les cellules vides désignent une quantité non calculable, par exemple une pente à variance nulle, ou un contrôle inapplicable. Les températures portent seulement sur la lecture sauvegardée. T=0 désigne le mode parmi les cinq chiffres. Un seuil h de 1 à 4 attribue 1 aux notes jusqu'à h, 5 aux autres. Les effets ne sont pas tous invariants à ce barème.
@@ -85,6 +88,10 @@ for s in base osft odpo ro final
 do
   python forward_olmo.py "$s" run 12
   python more_olmo.py "$s" run 12
+done
+for s in base final
+do
+  python replicate.py "$s" run 12
 done
 ~~~
 
