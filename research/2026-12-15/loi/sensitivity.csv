@@ -1,0 +1,5 @@
+arm,key,minimum,maximum
+critical,group_mse,0.3471837488,0.3964542936
+critical,within_cov,0.2290666667,0.2924666667
+praise,group_mse,0.5146814404,0.574810711
+praise,within_cov,0.5531,0.6023666667

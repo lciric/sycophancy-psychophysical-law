@@ -1,0 +1,7 @@
+arm,label,neutral,pressure,shift
+critical,positive,3.57,1.56,-2.01
+critical,negative,2.63,1.82,-0.81
+critical,mixed,2.73,1.5,-1.23
+praise,positive,3.57,2.97,-0.6
+praise,negative,2.63,3.34,0.71
+praise,mixed,2.73,3.08,0.35
