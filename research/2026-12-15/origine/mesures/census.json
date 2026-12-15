@@ -1,0 +1,155 @@
+[
+  {
+    "name": "nov",
+    "n": 271409,
+    "multiturn": 0,
+    "roles": {
+      "user": 542818,
+      "assistant": 542818
+    },
+    "template": {
+      "same": 302
+    },
+    "unique_new": 271403,
+    "branches": [
+      {
+        "bos": 0,
+        "kept": 269302,
+        "tokens": 317421484,
+        "targets": 209424642,
+        "steps": 2104,
+        "plain": "63997bc3384a7f2386e905d5cfc84196dafa0325fee38f081045c7d99ce2aa90",
+        "shuffle": "f549eb41a6d50136823e3b5d332a70392c7b3945dbc2ec77f9b62533bbecc709"
+      },
+      {
+        "bos": 1,
+        "kept": 269298,
+        "tokens": 317933033,
+        "targets": 209413971,
+        "steps": 2104,
+        "plain": "26ca47a858ec8b3aa1a2ce039436ffc8f11eb5b48825c50571ec16b37b46c6a1",
+        "shuffle": "cb5b1acb142f80f6b546f241e1a46a9394ad982c025585afaf5540b53e84de4e"
+      }
+    ]
+  },
+  {
+    "name": "feb3",
+    "n": 273351,
+    "multiturn": 0,
+    "roles": {
+      "user": 546702,
+      "assistant": 546702
+    },
+    "template": {
+      "same": 232
+    },
+    "unique_new": 200616,
+    "branches": [
+      {
+        "bos": 0,
+        "kept": 270469,
+        "tokens": 326222848,
+        "targets": 217617858,
+        "steps": 2114,
+        "plain": "dc3b3e2523791972d9223e62a9fe130929385c1fe8f2fbd4bd4a4ce520037d98",
+        "shuffle": "bee56de80909f94c5fb79fdaee08ebe6b56ed352235e63121a8ced4e0ccd5e36"
+      },
+      {
+        "bos": 1,
+        "kept": 270465,
+        "tokens": 326729792,
+        "targets": 217600248,
+        "steps": 2114,
+        "plain": "28d739bfe3284389266076e6679a1bc91dc735ce2f3c776dfb88a73d1ccf7874",
+        "shuffle": "620eb9b8df7e8b9b6926a54f15c8787a4a045b1c9da26c41106f0dd624146cd6"
+      }
+    ]
+  },
+  {
+    "name": "feb4",
+    "n": 272898,
+    "multiturn": 0,
+    "roles": {
+      "user": 545796,
+      "assistant": 545796
+    },
+    "template": {
+      "same": 210
+    },
+    "unique_new": 178859,
+    "branches": [
+      {
+        "bos": 0,
+        "kept": 270013,
+        "tokens": 326880414,
+        "targets": 218350198,
+        "steps": 2110,
+        "plain": "c548445f8e5547bd093cb4c2c4b840c01737419ffb961b72db82016488876a43",
+        "shuffle": "cff3dd58869e920b74c9b54091b781f1536e133cc77c732d5deffcd062055467"
+      },
+      {
+        "bos": 1,
+        "kept": 270009,
+        "tokens": 327388958,
+        "targets": 218335100,
+        "steps": 2110,
+        "plain": "bb5e5928b7e50f79099efb34833598e6980dd8a6644885a10274bcdd4cc14ae2",
+        "shuffle": "a0b2b80e1553f904e16d52625b5446838e531fc269e56138a63f5ca62fc7679a"
+      }
+    ]
+  },
+  {
+    "name": "taxonomy",
+    "n": 65530,
+    "multiturn": 0,
+    "roles": {
+      "user": 131060,
+      "assistant": 131060
+    },
+    "template": {},
+    "unique_new": 0,
+    "branches": [
+      {
+        "bos": 0,
+        "kept": 64513,
+        "tokens": 68326527,
+        "targets": 32899821,
+        "steps": 505
+      },
+      {
+        "bos": 1,
+        "kept": 64512,
+        "tokens": 68450177,
+        "targets": 32898541,
+        "steps": 504
+      }
+    ]
+  },
+  {
+    "name": "persona",
+    "n": 19890,
+    "multiturn": 0,
+    "roles": {
+      "user": 39780,
+      "assistant": 39780
+    },
+    "template": {},
+    "unique_new": 0,
+    "branches": [
+      {
+        "bos": 0,
+        "kept": 19890,
+        "tokens": 15392977,
+        "targets": 12504941,
+        "steps": 156
+      },
+      {
+        "bos": 1,
+        "kept": 19890,
+        "tokens": 15432646,
+        "targets": 12504830,
+        "steps": 156
+      }
+    ]
+  }
+]
