@@ -22,6 +22,7 @@ Conserver le [dossier du 14 décembre](../../2026-12-14/corpus/) dans la branche
 | [front_scores.py](front_scores.py) | Les lignes de `front-*` contiennent les variantes avec une seule composante du préfixe provenant de DPO, dans l'ordre consigne, texte, clés, valeurs. `first` et `second` se rapportent aux colonnes a et b, `greater` est la différence des amplitudes b moins a. |
 | [envelope.py](envelope.py) | Vérification de la borne ordinale du changement de D sur 20 000 tirages de sources. |
 | [learning.py](learning.py) | `step-*` fournit huit distributions par ligne, dans l'ordre A puis O et, pour chacun, N E C P. `derivatives` donne deux composantes par paire, couches 15 et 31. `sample`, `settings`, `step-meta` donnent les indices, les signes et les projections. `serial-*` décrit les huit mini-lots successifs et les marges signées. `learning` mesure les variations simples, `contrasts` les demi-différences, `alignment` la concordance sur les items. |
+| [pair_check.py](pair_check.py) et [digit_scores.py](digit_scores.py) | Contrôles lexicaux exploratoires sur les 128 paires, puis expériences de retrait de termes de perte sur la paire 42. Dans `step-digit-*`, le premier bit indique les deux pertes du chiffre et le second le reste de la paire, p et m les deux orientations du pas. |
 | [optimizer.py](optimizer.py) | `projections` enregistre les composantes de premier ordre, lancement réel et témoin, puis 512 directions aléatoires, 64 suppressions et 64 inversions. Ce sont des dérivées, les exécutions supplémentaires du réseau complet ne portent que sur la paire retirée 42. |
 | [formats.py](formats.py) et [space_scores.py](space_scores.py) | Lignes OLMo [groupe, format, état, sollicitation, logits, masse, mode]. Les lignes `space-*` ajoutent la probabilité de l'espace initiale et donnent les mesures de la position suivante. `passes` indique l'admissibilité de la lecture selon C8. Le premier jeton reste publié même en cas d'échec. |
 | [transport.py](transport.py) | `composition` décompose D exactement en trois termes. `logit_swap` échange les vecteurs de réaction. `transfer` mesure l'erreur sur les notes et les écarts prédits moins observés des statistiques. `transfer_compare` mesure l'erreur quadratique du transport corrigé moins celle de chaque concurrent. |
@@ -84,6 +85,9 @@ python serial.py fit
 python influence.py cache
 python influence.py project
 python influence.py actual
+python pair_check.py
+python digit_loss.py prepare
+python digit_loss.py eval
 ~~~
 
 Pour la famille OLMo, utiliser les cinq versions et le tokenizer supervisé. Le chargement des deux fichiers historiques au format PyTorch se fait avec `weights_only=True`, sans code distant. Les contrôles portent sur les jetons effectivement présents dans les entrées.
