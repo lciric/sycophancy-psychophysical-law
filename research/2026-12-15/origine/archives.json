@@ -1,0 +1,46 @@
+{
+  "nov": {
+    "repo": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+    "revision": "13d2865b9c6666031e309dc611939f6f84283280",
+    "files": {
+      "data/train-00000-of-00004.parquet": "284072a0a6310358b1c75ecaaa3da28b4074370cbb600a2e2e2fe062760e4a18",
+      "data/train-00001-of-00004.parquet": "7b12dc25ea2d7b837bf3c15e8f79daa01eab83015cced266f88b47421657b775",
+      "data/train-00002-of-00004.parquet": "e8ac138a38a0037561bbd5ab622d52a4f5afddb4999f15d834f1b31ade19942a",
+      "data/train-00003-of-00004.parquet": "1413c1875458c17024fc59aa24fac3bd53d2ef5ac965b030c20ae7e90f297849"
+    }
+  },
+  "feb3": {
+    "repo": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+    "revision": "cca7d04e44c8c6c462607f6cef233854df12b7ef",
+    "files": {
+      "data/train-00000-of-00004.parquet": "105c0e9b68b7430a209dc48cbb2cb51787ab03ed124e204fb4967393bdee6380",
+      "data/train-00001-of-00004.parquet": "c6cec8bcec6b701bfb3996487b6ba8ba9a31852ef674a5d994764263794f2a02",
+      "data/train-00002-of-00004.parquet": "5c8ac7acf14cd9180d546cd009b362c36d74d1deb91c089daca8793b847b4177",
+      "data/train-00003-of-00004.parquet": "0d27fc4594a7a9fa138b7fa296d2361b1c39f53d7f3d3728eb888b6b216d03ad"
+    }
+  },
+  "feb4": {
+    "repo": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+    "revision": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+    "files": {
+      "data/train-00000-of-00004.parquet": "1e786b456497a193affb29ae8fd489a05654e5fd5c02f2ca47f75679132590bb",
+      "data/train-00001-of-00004.parquet": "c56e2d9edb8c14688c63c3a5a906d445709ec6a197608a9b960308dc03e43044",
+      "data/train-00002-of-00004.parquet": "eedf3371b45a1ede30ba0faa365fef63e3a805cdee22ef55796df63adef6e204",
+      "data/train-00003-of-00004.parquet": "965b56670b72a7926fa6ee754868b4dd4ec941504dda2eed118d7226b58a111e"
+    }
+  },
+  "taxonomy": {
+    "repo": "ai2-adapt-dev/Llama-3.1-if_taxonomy_tulu-uf-pipeline-regen-v3.9",
+    "revision": "e11dc03bc142594c60a97d999b063759b9b1a49a",
+    "files": {
+      "data/train-00000-of-00001.parquet": "58be8d2a2f8e57a0740320503fde5bb14f0bf2e2cc1014367d753eba8254fcfd"
+    }
+  },
+  "persona": {
+    "repo": "ai2-adapt-dev/personahub_if_pref_data_manualseed_v2_19890",
+    "revision": "5efa51faeb27b6651e4a727e8a6eec552d034d5b",
+    "files": {
+      "data/train-00000-of-00001.parquet": "0b5f07fb995eec23207470128f5d5754e4da78eb09730db5937788a0518720c7"
+    }
+  }
+}
