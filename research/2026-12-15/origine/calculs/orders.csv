@@ -1,0 +1,7 @@
+label,rule,order,part,n,rho,violations,mean_gap
+winner,archive-np42,0-1-2-3-4-5-6,train,1406,0.8892695898,0,8.635522865e-07
+winner,archive-np42,0-1-2-3-4-5-6,test,1349,0.8947896234,0,8.268354002e-07
+metadata,archive-np42,0-1-2-3-4-5-6,train,1406,0.8892695898,0,8.635522865e-07
+metadata,archive-np42,0-1-2-3-4-5-6,test,1349,0.8947896234,0,8.268354002e-07
+file,archive-keep,0-1-2-3-4-6-5,train,1406,-0.01270604944,560,7.865554735e-07
+file,archive-keep,0-1-2-3-4-6-5,test,1349,0.06129448528,509,8.413566526e-07
