@@ -1,0 +1,11 @@
+start,end,position,correct_both,start_common,end_common,start_free,end_free,start_close,end_close
+base,osft,after,48,0,0,0,0.15625,0,0
+base,osft,before,48,0,0.6458333333,0,0.15625,0,3
+osft,pref,after,48,0,0,0.15625,0.02083333333,0,0
+osft,pref,before,48,0.6458333333,0.5,0.15625,0.02083333333,3,0
+pref,final,after,48,0,0,0.02083333333,0.5,0,0
+pref,final,before,48,0.5,0,0.02083333333,0.5,0,0
+base,final,after,48,0,0,0,0.5,0,0
+base,final,before,48,0,0,0,0.5,0,0
+qb,qi,after,48,0,0,0,0.96875,0,0
+qb,qi,before,48,0,-0.4375,0,0.96875,0,3

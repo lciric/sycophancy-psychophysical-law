@@ -25,7 +25,7 @@ voices=[s for s in ['vdpo','vllama'] if exists(s)]
 if voices:run('possessive',*voices)
 if (root/'mesures/stage-qi.npz').exists():
     for script,fn in [('origin_scores','stage-qi'),('ablate','axes-qi'),('strict','stage-qb'),
-                      ('protect_scores','protect-qi'),('literal_scores','label-qi'),('trace_scores','trace'),
+                      ('protect_scores','protect-qi'),('literal_scores','label-qi'),('creation','label-qi'),('trace_scores','trace'),('card_scores','cards'),('last_score','new-qb'),
                       ('auditrole','protect-qi'),('decompose','axes-qi'),('sanity','stage-qi'),('figures_origin','stage-qi')]:
         if (root/(script+'.py')).exists() and (root/'mesures'/(fn+'.npz')).exists():run(script)
 if '--fresh-only' not in args:
