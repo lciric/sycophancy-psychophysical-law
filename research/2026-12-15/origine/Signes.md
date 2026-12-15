@@ -20,3 +20,13 @@ Il y a 27 373 coefficients changés au total. Ce ne sont pas 27 373 observations
 Les moyennes et les échecs ci-dessus ont été vus. La relation individuelle avec les dates de C69 n'a pas encore été calculée pour ces deux gradients. Si le déplacement garde la mémoire de l'état d'apprentissage, la différence de cosinus orienté DPO moins SFT devrait croître avec le numéro de lot candidat. Utiliser les 48 paires, y compris le zéro. Exiger une corrélation supérieure à 0,30, un signe stable après chacun des retraits, et un avantage sur la même pente après rotation. Rapporter séparément les tiers du calendrier complet, les deux polarités, les contrôles par permutation et les proportions de coordonnées correctement orientées parmi celles qui ont bougé. Ce contrôle post hoc n'isole pas le temps de l'évolution des poids.
 
 [Table des taux de succès](calculs/signs.csv) · [Dérivées au début](mesures/rare-sft.json) · [Dérivées à la fin](mesures/rare-dpo.json)
+
+## C82 · Le cosinus ne suffit pas à dater les lots
+
+La corrélation annoncée entre la différence de cosinus et la date candidate vaut **0,1515**, de 0,0432 à 0,2677 après retrait d'une paire. Elle manque la cible de 0,30. La rotation donne même une corrélation de 0,3192. Sur vingt mille mélanges des dates internes à chaque polarité, les proportions de résultats au moins aussi élevés, avec une unité de correction, valent respectivement 0,1763 et 0,0146. L'avantage moyen de cosinus du témoin est quasi nul. Une corrélation de sa variation ne mesure pas un avantage en niveau.
+
+Les moyennes des différences de cosinus progressent de 0,026 à 0,039 puis 0,047 entre les tiers du calendrier. Pourtant la corrélation au sein du dernier tiers est négative. L'arrondi rend beaucoup de coordonnées immobiles en fin de parcours. La ligne entièrement inchangée correspond à la position candidate 2 101 sur 2 104. Les constats de direction et de datation sont donc très différents.
+
+**Diagnostic ajouté après lecture.** Sur les 47 lignes mobiles, la proportion moyenne de coefficients déplacés dans le bon sens est de 84,1 % au départ et 95,5 % à la fin. La différence de proportions est corrélée à la date candidate à hauteur de 0,551, contre −0,022 après rotation. Les coordonnées qui survivent à l'arrondi ne sont pas un échantillon aléatoire. Le nombre retenu varie avec le pas et la force du gradient. La statistique sélectionnée après coup ne répare pas l'échec du test du cosinus.
+
+[Par paire](calculs/gradient_rows.csv) · [Tiers et rotations](calculs/gradient_time.csv) · [Recalcul](gradient_time.py)
