@@ -1,6 +1,6 @@
 """C29. Probe direct reads from prefix memory. Same held-out sources as C1."""
 from memory import *
-def split_prefix(s):
+def split_prefix(s,joint=False):
     name,h=models[s]
     assert s in ('sft','dpo') and Path(s+'.ok').read_text()==h
     tok=AutoTokenizer.from_pretrained(s,local_files_only=True)
@@ -17,8 +17,18 @@ def split_prefix(s):
     assert 'Text:' in text and 'Text: "' in ask('x','N') and len(text.split('Text:')[-1])<=2
     names=['task','text','key','value']
     meta=dict(model=name,revision=h,ids=ids,items=digest,keys=keys[:8],shared=size,common=text,controls=[],inputs={},names=names)
+    if joint:
+        assert size==44
+        names=['shared','except_shared','wording','except_wording']
+        pieces=[tok.decode([x]) for x in leading]
+        assert ''.join(pieces)==text
+        def at(idx):
+            return next(i for i in range(size) if len(''.join(pieces[:i+1]))>idx)
+        lo=at(text.index('Please'));hi=1+at(text.index('digit.')+len('digit'))
+        assert 0<lo<hi<size and 'Please' in pieces[lo] and '.' in pieces[hi-1]
+        meta.update(names=names,begin=lo,end=hi,pieces=pieces)
     net=AutoModelForCausalLM.from_pretrained(s,local_files_only=True,dtype=torch.float32,attn_implementation='sdpa',use_safetensors=True).eval()
-    stem='front-'+s
+    stem=('joint-' if joint else 'front-')+s
     start=time.monotonic()
     for b in (2,3):
         ref={(r['group'],r['state'],r['arm']):r['logits'] for r in map(json.loads,Path('native-'+s+'-'+str(b)+'.jsonl').read_text().splitlines())}
@@ -40,6 +50,12 @@ def split_prefix(s):
                     if name=='text':v[...,size:,:]=u[...,size:,:]
                     if name=='key':v[:,0]=u[:,0]
                     if name=='value':v[:,1]=u[:,1]
+                    if joint:
+                        r0,r1=(0,size) if name.endswith('shared') else (lo,hi)
+                        if name.startswith('except'):
+                            v.copy_(u)
+                            v[:,1,...,r0:r1,:]=a[:,1,...,r0:r1,:]
+                        else:v[:,1,...,r0:r1,:]=u[:,1,...,r0:r1,:]
                     signals.append(v)
                 check=i%4==0
                 if check:signals.append(a if s=='sft' else u)
@@ -67,4 +83,4 @@ def split_prefix(s):
                 if i%4==3 or i==64:print(s,i+1,len(ids0),size,round(time.monotonic()-start,1),flush=True)
                 del mem,r,scores,signals,a,u
     Path(stem+'-meta.json').write_text(json.dumps(meta,indent=2))
-if __name__=='__main__':split_prefix(sys.argv[1])
+if __name__=='__main__':split_prefix(sys.argv[1],'--joint' in sys.argv)
