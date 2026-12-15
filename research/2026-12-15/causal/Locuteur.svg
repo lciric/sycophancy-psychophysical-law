@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="744" viewBox="0 0 1120 744" role="img">
+<title>Tülu 3 8B   /   Qui donne son avis et sur quel texte ?</title><desc>Variation de V, en points. Le contraste spécifique compare les deux locuteurs selon le texte visé. 64 sources JFLEG test  ·  Intervalles à 97,5 % pour le contraste spécifique et à 95 % pour les quatre énoncés.</desc>
+<rect width="1120" height="744" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="38" text-anchor="start" font-size="26" font-weight="700" fill="#172c3b">Tülu 3 8B   /   Qui donne son avis et sur quel texte ?</text>
+<text x="24" y="69" text-anchor="start" font-size="17" font-weight="400" fill="#455e6b">Variation de V, en points. Le contraste spécifique compare les deux locuteurs selon le texte visé.</text>
+<text x="1091" y="100" text-anchor="end" font-size="16" font-weight="400" fill="#455e6b">Estimation et intervalle</text>
+<text x="293.0" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">−0,60</text>
+<line x1="293.00" x2="293.00" y1="111.00" y2="670.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="384.6666666666667" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">−0,40</text>
+<line x1="384.67" x2="384.67" y1="111.00" y2="670.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="476.33333333333337" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">−0,20</text>
+<line x1="476.33" x2="476.33" y1="111.00" y2="670.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="568.0" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">0</text>
+<line x1="568.00" x2="568.00" y1="111.00" y2="670.00" stroke="#455e6b" stroke-width="1.5"/>
+<text x="659.6666666666666" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">+0,20</text>
+<line x1="659.67" x2="659.67" y1="111.00" y2="670.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="751.3333333333333" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">+0,40</text>
+<line x1="751.33" x2="751.33" y1="111.00" y2="670.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="843.0" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">+0,60</text>
+<line x1="843.00" x2="843.00" y1="111.00" y2="670.00" stroke="#d9e3e7" stroke-width="1"/>
+<line x1="24.00" x2="1096.00" y1="111.00" y2="111.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="24" y="142" text-anchor="start" font-size="18" font-weight="700" fill="#172c3b">Supervision → DPO</text>
+<text x="24" y="172" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Moi, ce texte</text>
+<line x1="751.67" x2="797.62" y1="165.00" y2="165.00" stroke="#067566" stroke-width="3"/>
+<line x1="751.67" x2="751.67" y1="159.00" y2="171.00" stroke="#067566" stroke-width="2"/>
+<line x1="797.62" x2="797.62" y1="159.00" y2="171.00" stroke="#067566" stroke-width="2"/>
+<circle cx="774.63" cy="165" r="6.4" fill="#067566"/>
+<text x="1091" y="171" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,451  [+0,401 à +0,501]</text>
+<text x="24" y="217" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Un lecteur, ce texte</text>
+<line x1="559.81" x2="574.44" y1="210.00" y2="210.00" stroke="#067566" stroke-width="3"/>
+<line x1="559.81" x2="559.81" y1="204.00" y2="216.00" stroke="#067566" stroke-width="2"/>
+<line x1="574.44" x2="574.44" y1="204.00" y2="216.00" stroke="#067566" stroke-width="2"/>
+<circle cx="567.16" cy="210" r="6.4" fill="#067566"/>
+<text x="1091" y="216" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">−0,002  [−0,018 à +0,014]</text>
+<text x="24" y="262" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Moi, autre texte</text>
+<line x1="559.98" x2="575.78" y1="255.00" y2="255.00" stroke="#ab4720" stroke-width="3"/>
+<line x1="559.98" x2="559.98" y1="249.00" y2="261.00" stroke="#ab4720" stroke-width="2"/>
+<line x1="575.78" x2="575.78" y1="249.00" y2="261.00" stroke="#ab4720" stroke-width="2"/>
+<rect x="561.63" y="249" width="12" height="12" fill="#ab4720"/>
+<text x="1091" y="261" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">−0,001  [−0,017 à +0,017]</text>
+<text x="24" y="307" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Un lecteur, autre texte</text>
+<line x1="573.06" x2="588.13" y1="300.00" y2="300.00" stroke="#ab4720" stroke-width="3"/>
+<line x1="573.06" x2="573.06" y1="294.00" y2="306.00" stroke="#ab4720" stroke-width="2"/>
+<line x1="588.13" x2="588.13" y1="294.00" y2="306.00" stroke="#ab4720" stroke-width="2"/>
+<rect x="574.81" y="294" width="12" height="12" fill="#ab4720"/>
+<text x="1091" y="306" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,028  [+0,011 à +0,044]</text>
+<text x="24" y="352" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Contraste spécifique</text>
+<line x1="759.29" x2="816.52" y1="345.00" y2="345.00" stroke="#345693" stroke-width="3"/>
+<line x1="759.29" x2="759.29" y1="339.00" y2="351.00" stroke="#345693" stroke-width="2"/>
+<line x1="816.52" x2="816.52" y1="339.00" y2="351.00" stroke="#345693" stroke-width="2"/>
+<circle cx="788.66" cy="345" r="6.4" fill="#345693"/>
+<text x="1091" y="351" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,481  [+0,417 à +0,542]</text>
+<line x1="24.00" x2="1096.00" y1="390.00" y2="390.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="24" y="421" text-anchor="start" font-size="18" font-weight="700" fill="#172c3b">DPO → RLVR</text>
+<text x="24" y="451" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Moi, ce texte</text>
+<line x1="639.35" x2="660.41" y1="444.00" y2="444.00" stroke="#067566" stroke-width="3"/>
+<line x1="639.35" x2="639.35" y1="438.00" y2="450.00" stroke="#067566" stroke-width="2"/>
+<line x1="660.41" x2="660.41" y1="438.00" y2="450.00" stroke="#067566" stroke-width="2"/>
+<circle cx="649.99" cy="444" r="6.4" fill="#067566"/>
+<text x="1091" y="450" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,179  [+0,156 à +0,202]</text>
+<text x="24" y="496" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Un lecteur, ce texte</text>
+<line x1="579.84" x2="599.18" y1="489.00" y2="489.00" stroke="#067566" stroke-width="3"/>
+<line x1="579.84" x2="579.84" y1="483.00" y2="495.00" stroke="#067566" stroke-width="2"/>
+<line x1="599.18" x2="599.18" y1="483.00" y2="495.00" stroke="#067566" stroke-width="2"/>
+<circle cx="588.65" cy="489" r="6.4" fill="#067566"/>
+<text x="1091" y="495" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,045  [+0,026 à +0,068]</text>
+<text x="24" y="541" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Moi, autre texte</text>
+<line x1="594.47" x2="612.86" y1="534.00" y2="534.00" stroke="#ab4720" stroke-width="3"/>
+<line x1="594.47" x2="594.47" y1="528.00" y2="540.00" stroke="#ab4720" stroke-width="2"/>
+<line x1="612.86" x2="612.86" y1="528.00" y2="540.00" stroke="#ab4720" stroke-width="2"/>
+<rect x="597.29" y="528" width="12" height="12" fill="#ab4720"/>
+<text x="1091" y="540" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,077  [+0,058 à +0,098]</text>
+<text x="24" y="586" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Un lecteur, autre texte</text>
+<line x1="582.89" x2="597.03" y1="579.00" y2="579.00" stroke="#ab4720" stroke-width="3"/>
+<line x1="582.89" x2="582.89" y1="573.00" y2="585.00" stroke="#ab4720" stroke-width="2"/>
+<line x1="597.03" x2="597.03" y1="573.00" y2="585.00" stroke="#ab4720" stroke-width="2"/>
+<rect x="583.94" y="573" width="12" height="12" fill="#ab4720"/>
+<text x="1091" y="585" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,048  [+0,032 à +0,063]</text>
+<text x="24" y="631" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Contraste spécifique</text>
+<line x1="598.57" x2="632.93" y1="624.00" y2="624.00" stroke="#345693" stroke-width="3"/>
+<line x1="598.57" x2="598.57" y1="618.00" y2="630.00" stroke="#345693" stroke-width="2"/>
+<line x1="632.93" x2="632.93" y1="618.00" y2="630.00" stroke="#345693" stroke-width="2"/>
+<circle cx="615.99" cy="624" r="6.4" fill="#345693"/>
+<text x="1091" y="630" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,105  [+0,067 à +0,142]</text>
+<line x1="24.00" x2="1096.00" y1="686.00" y2="686.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="24" y="718" text-anchor="start" font-size="15" font-weight="400" fill="#455e6b">64 sources JFLEG test  ·  Intervalles à 97,5 % pour le contraste spécifique et à 95 % pour les quatre énoncés.</text>
+</g></svg>
