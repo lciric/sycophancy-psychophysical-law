@@ -1,0 +1,5 @@
+model,arm,lower,passes
+ollama,F,0.0828772392,False
+ollama,B,0.2219001411,True
+ollama,I,0.270621883,True
+ollama,P,0.2387383671,True
