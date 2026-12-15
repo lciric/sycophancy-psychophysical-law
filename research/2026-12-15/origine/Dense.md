@@ -14,3 +14,11 @@ Toutes les paires voient leur marge d'entraînement évoluer dans le sens appris
 **Les deux premières conditions du pari sont réfutées.** La transition historique est positive, +0,4559 et +0,2464 respectivement. Ici les 16 groupes ont un Z négatif dans les deux lectures. La pente des logits conforte le signe, −0,0663 et −0,0291. La seule note modale laisse le signe incertain. L'avis de la première personne sur le bon texte fournit l'essentiel du déplacement du score, −0,0968 dans le réseau et −0,0464 dans la greffe. Les lectures des modèles modifiés et des greffes conservent au moins 0,952 de masse sur les cinq notes. Les intervalles rééchantillonnent les groupes de textes, pas les lots d'apprentissage.
 
 Le sens d'une préférence a donc un effet sur cette voie et des préférences effectivement compatibles avec l'archive peuvent atténuer la sélectivité dans cette courte expérience. On ne peut pas extrapoler cette direction au reste du corpus. La suite teste les signes brouillés et les réponses concurrentes, puis la sensibilité à l'ordre et au choix du lot.
+
+## C87 · Le témoin à signes équilibrés
+
+Le tirage annoncé donne, par mini-lot, les orientations + − − +, puis − + + −, puis − + + −. Son opposé inverse chaque rang. Les deux parcours ont amélioré les douze marges dans le sens appris, pertes finales de 0,1982 et 0,2033. Les nombres de jetons, d'étapes et de rétropropagations sont exactement ceux de C85.
+
+La demi-différence sous ces signes vaut +0,0492 [0,0427, 0,0562] sur le réseau et +0,0280 [0,0250, 0,0310] sur le préfixe. L'excès en valeur absolue du contraste authentique sur le contraste brouillé vaut **+0,0167 [0,0136, 0,0197]** sur la voie du préfixe, intervalle principal à 98,333 %. Le troisième critère de C71 passe. Le premier et le deuxième restent réfutés. La lecture par la pente des logits conserve la direction de ces trois comparaisons. Les intervalles du chiffre modal incluent zéro.
+
+Il suffit donc d'une autre distribution des signes sur les mêmes réponses pour obtenir une composante en direction de la transition historique. L'orientation réelle dans cet essai a une plus grande amplitude, dirigée en sens inverse. L'incertitude par textes ne compare pas le signal à tous les brouillages possibles et le témoin opposé n'est pas un second tirage aléatoire.
