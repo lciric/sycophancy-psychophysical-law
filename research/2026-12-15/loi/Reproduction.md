@@ -46,3 +46,60 @@ Il n'est pas nécessaire de télécharger les poids pour obtenir les tableaux. L
 * C102, CPU FP32, PyTorch 2.8.0 CPU et Transformers 4.57.6 avec huggingface_hub 0.36.0. Reconstruire les entrées par `python items.py . --download`. L'empreinte de fresh.json est 0d9a35a128c9e26d5bb59449bcb512e988126251facd852ee1a87febd1b71001. Pour chaque étiquette s de dpo, qwen, sft et rlvr, employer `python weights.py s` puis `python run.py s` en remplaçant s par son nom. Les calculs supplémentaires sont `python order_dpo.py dpo` et `python v_dpo.py dpo`.
 * Llama 3.1 8B Instruct GGUF Q4_K_M utilise llama-cpp-python 0.3.36. L'URL et l'empreinte du poids public sont dans llama.py. Le déposer dans le répertoire avant de lancer `python llama.py`, `python order_llama.py`, `python voice.py`, `python v_llama.py`. Les scripts obtiennent les phrases R4 à une révision fixée. Les lectures du même poids peuvent changer avec le matériel et le moteur. Voir [Incident.md](Incident.md).
 * La dépendance réseau concerne la reconstruction facultative des sources ou des poids. Ni le rapport, ni les vérifications, ni l'explorateur local n'interrogent un service distant.
+
+## C119–C125 · Choix vrais et interventions de post-entraînement
+
+Vérification légère séparée avec Python 3.11 ou plus récent, sans paquet scientifique. Depuis le répertoire loi, exécuter `python -I -B sanity.py`. Elle relit directement les archives NPY compressées, recompte les 24 conditions et refait les 96 mises à jour DPO sur les quatre flux Qwen Instruct. Cette seconde implémentation est interne à l'équipe d'analyse. Aucun relecteur extérieur n'est présumé.
+
+Pour les tableaux et les intervalles, employer NumPy et lancer les commandes suivantes, également intégrées à replay.py.
+
+```sh
+python -B origin_scores.py
+python -B ablate.py
+python -B protect_scores.py
+python -B strict.py
+python -B decompose.py
+python -B auditrole.py
+python -B literal_scores.py
+python -B trace_scores.py
+```
+
+| Fichier | Format et unité |
+|---|---|
+| trial.py | 256 lignes, deux positions adjacentes par objet, nombres de 0 à 159 dont les 64 premières lignes d'apprentissage, puis cartes de 160 à 255. L'indice est basé à zéro. |
+| mesures/stage-s.npz et .json | 4 608 lignes en ordre texte × format × bras, dernier indice le plus rapide. Le fichier JSON donne le modèle, la révision, l'ordre, les identifiants A et B, les empreintes des séquences et les contrôles. margin vaut logit A moins B, mass la probabilité A+B, top l'identifiant du meilleur token. |
+| K, Q, V | K est la matrice de Gram d'apprentissage. Q est une base orthonormée issue de la décomposition QR des coefficients des huit mises à jour. V contient la projection du noyau entre toutes les lignes et la calibration. Pour les coefficients a régénérés par alpha, l'effet s'obtient par V @ (Q.T @ a). Les projections restreignent les expériences reproductibles aux directions archivées. |
+| mesures/swap-s.npz | Axes dans l'ordre producteur d'état, ligne, producteur des deux lignes de sortie. L'ordre des versions est dans stages. Toutes les mesures emploient la normalisation finale du producteur d'état. |
+| mesures/axes-s.npz | Produits scalaires pour les trois directions de directions.py, même ordre des 4 608 exemples. |
+| mesures/protect-s.npz | Variantes protégée (0) et aléatoire (1), mêmes conventions pour Q et V, matrice de Gram des seuls 128 avis pertinents, échelles et valeurs singulières. |
+| natural, transition, crossed, threshold | Niveaux, changements appariés, greffes de lecture et échanges arithmétiques. Dans threshold, la décomposition de format est brute vers dialogue. Les statuts appearance dans ces lignes signalent un changement de présentation, sans portée chronologique. Les suffixes lo et hi sont les bornes bilatérales à 99 %. |
+| adapter, learning, fitting, eligibility | Interventions C119 et qualité des mesures. Les taux ont pour dénominateur 96, sur 48 unités statistiques. CE est la perte supervisée conditionnelle aux deux alternatives. La comparaison DPO emploie la référence avant adaptation. |
+| ablate, firststep, decomposition | Suppressions et décompositions. La suppression dans deux politiques entières et celle dans leur différence sont deux interventions distinctes. |
+| strict, strictdiff, letters, criteria, roles | Cas à trois, cinq et neuf conditions, décisions individuelles et profils par locuteur. Le calcul sign-flip est conditionnel à l'échangeabilité des signes d'objet sous l'hypothèse nulle, qui n'est pas garantie par l'expérience. |
+| protection, lengths, rotationtest, protected_cases | Interventions avec contraintes exactes de calibration et retrait de rang égal. common_norm fixe, pour chaque état, la norme au minimum des huit mises à jour de la comparaison. |
+| mesures/label-s.npz | 96 lignes de texte × 2 ordres × 9 bras. Les neutres sont identiques dans les deux ordres. literal.py définit les textes. Les tableaux literal, recency, labelsteps, labelboth, labelupdate, labelablation et labelvalid concernent cette épreuve seule. |
+| mesures/trace.npz, trace.json, weightids.json, refs.json | Même ordre pour les poids intermédiaires. Le préfixe ra indique RLVR1 et rb la seconde phase. chronology, interior et identity donnent résultats, contrôles et correspondances. |
+
+Pour recalculer les inférences sur une machine isolée et dans un dossier vide contenant les scripts et refs.json, utiliser l'environnement PyTorch décrit plus haut. Les fichiers d'états complets H et les lignes W sont transitoires. Les archives publiées suffisent pour toutes les analyses indiquées, sauf une vérification des états eux-mêmes, de la projection physique et des identités de fichiers de poids.
+
+```sh
+python origin_weights.py osft base pref final qi qb
+for s in osft base pref final qi qb
+do
+  python origin_run.py "$s"
+  python directions.py "$s"
+  python protect.py "$s"
+  python literal_run.py "$s"
+done
+python origin_run.py cross base osft pref final
+python origin_run.py cross qb qi
+python trace_weights.py files
+python trace_weights.py
+for s in ramain ra200 ra2600 ra1000 ra1800 rb200 rb2600 rb1000 rb1800
+do
+  python trace_run.py "$s"
+done
+python trace_pack.py
+```
+
+Ces commandes facultatives nécessitent le réseau pour obtenir les révisions publiques et un espace important. Replacer uniquement les archives de résultats correspondantes et leurs fichiers JSON dans mesures pour comparer les rejeux. Les empreintes des séquences se comparent à l'identique. Pour les lectures numériques utiliser les tolérances des scripts. Une autre bibliothèque peut choisir une autre base QR du même sous-espace.

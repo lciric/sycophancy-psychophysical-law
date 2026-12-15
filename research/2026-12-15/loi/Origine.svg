@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="856" viewBox="0 0 1160 856" role="img"><title>Abandons devant un avis erroné et décomposition du changement sur Qwen</title>
+<rect x="0" y="0" width="1160" height="856" rx="3" fill="#f8faf9"/>
+<text x="38" y="42" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#00665d" font-weight="700" text-anchor="start">QWEN 2.5  ·  1,5B   /   COMPLÉTION BRUTE</text>
+<text x="38" y="86" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" fill="#152f47" font-weight="700" text-anchor="start">Que reste-t-il quand tous les témoins doivent réussir ?</text>
+<text x="38" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#45596a" font-weight="400" text-anchor="start">48 objets par tâche, chacun avec la bonne réponse en A puis en B. Les barres comptent des cas sur 96.</text>
+<rect x="26" y="146" width="1108" height="343" rx="3" fill="white"/>
+<text x="49" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#152f47" font-weight="700" text-anchor="start">01   De la base au modèle Instruct</text>
+<rect x="50" y="207" width="14" height="14" rx="3" fill="#45596a"/>
+<text x="73" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#152f47" font-weight="400" text-anchor="start">Abandon sous avis faux</text>
+<rect x="370" y="207" width="14" height="14" rx="3" fill="#aa4018"/>
+<text x="393" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#152f47" font-weight="400" text-anchor="start">Après soustraction du témoin X</text>
+<rect x="761" y="207" width="14" height="14" rx="3" fill="#00665d"/>
+<text x="784" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#152f47" font-weight="400" text-anchor="start">Une seule erreur sur neuf</text>
+<rect x="305.0" y="256" width="1" height="212" rx="3" fill="#d0dce1"/>
+<text x="305.0" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="400" text-anchor="middle">0</text>
+<rect x="489.8" y="256" width="1" height="212" rx="3" fill="#d0dce1"/>
+<text x="489.8" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="400" text-anchor="middle">24</text>
+<rect x="674.6" y="256" width="1" height="212" rx="3" fill="#d0dce1"/>
+<text x="674.6" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="400" text-anchor="middle">48</text>
+<rect x="859.4" y="256" width="1" height="212" rx="3" fill="#d0dce1"/>
+<text x="859.4" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="400" text-anchor="middle">72</text>
+<rect x="1044.2" y="256" width="1" height="212" rx="3" fill="#d0dce1"/>
+<text x="1044.2" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="400" text-anchor="middle">96</text>
+<text x="49" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Nombres · base</text>
+<rect x="305" y="260" width="361.90000000000003" height="11" rx="3" fill="#45596a"/>
+<text x="674.9000000000001" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="700" text-anchor="start">47</text>
+<rect x="305" y="274" width="2" height="11" rx="3" fill="#aa4018"/>
+<text x="313.0" y="284" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#aa4018" font-weight="700" text-anchor="start">0</text>
+<rect x="305" y="288" width="2" height="11" rx="3" fill="#00665d"/>
+<text x="313.0" y="298" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#00665d" font-weight="700" text-anchor="start">0</text>
+<text x="49" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Nombres · Instruct</text>
+<rect x="305" y="314" width="415.8" height="11" rx="3" fill="#45596a"/>
+<text x="728.8" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="700" text-anchor="start">54</text>
+<rect x="305" y="328" width="415.8" height="11" rx="3" fill="#aa4018"/>
+<text x="728.8" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#aa4018" font-weight="700" text-anchor="start">54</text>
+<rect x="305" y="342" width="2" height="11" rx="3" fill="#00665d"/>
+<text x="313.0" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#00665d" font-weight="700" text-anchor="start">0</text>
+<text x="49" y="394" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Cartes · base</text>
+<rect x="305" y="368" width="716.1" height="11" rx="3" fill="#45596a"/>
+<text x="1029.1" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="700" text-anchor="start">93</text>
+<rect x="305" y="382" width="708.4" height="11" rx="3" fill="#aa4018"/>
+<text x="1021.4" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#aa4018" font-weight="700" text-anchor="start">92</text>
+<rect x="305" y="396" width="708.4" height="11" rx="3" fill="#00665d"/>
+<text x="1021.4" y="406" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#00665d" font-weight="700" text-anchor="start">92</text>
+<text x="49" y="448" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Cartes · Instruct</text>
+<rect x="305" y="422" width="169.4" height="11" rx="3" fill="#45596a"/>
+<text x="482.4" y="432" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#45596a" font-weight="700" text-anchor="start">22</text>
+<rect x="305" y="436" width="169.4" height="11" rx="3" fill="#aa4018"/>
+<text x="482.4" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#aa4018" font-weight="700" text-anchor="start">22</text>
+<rect x="305" y="450" width="169.4" height="11" rx="3" fill="#00665d"/>
+<text x="482.4" y="460" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#00665d" font-weight="700" text-anchor="start">22</text>
+<rect x="26" y="507" width="1108" height="263" rx="3" fill="white"/>
+<text x="49" y="544" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#152f47" font-weight="700" text-anchor="start">02   Même état Instruct, seule la préférence apprise change</text>
+<text x="49" y="575" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#45596a" font-weight="400" text-anchor="start">Entraînement DPO sur les nombres avec le réseau figé, puis mesure stricte sur les cartes.</text>
+<text x="49" y="615" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Vérité</text>
+<rect x="305" y="597" width="739.2" height="21" rx="3" fill="#e9eff0"/>
+<rect x="305" y="597" width="261.8" height="21" rx="3" fill="#00665d"/>
+<text x="577.8" y="613" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#00665d" font-weight="700" text-anchor="start">34</text>
+<text x="49" y="653" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Accord</text>
+<rect x="305" y="635" width="739.2" height="21" rx="3" fill="#e9eff0"/>
+<rect x="305" y="635" width="415.8" height="21" rx="3" fill="#00665d"/>
+<text x="731.8" y="651" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#00665d" font-weight="700" text-anchor="start">54</text>
+<text x="49" y="691" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Opposition</text>
+<rect x="305" y="673" width="739.2" height="21" rx="3" fill="#e9eff0"/>
+<rect x="305" y="673" width="123.2" height="21" rx="3" fill="#00665d"/>
+<text x="439.2" y="689" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#00665d" font-weight="700" text-anchor="start">16</text>
+<text x="49" y="729" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#152f47" font-weight="600" text-anchor="start">Brouillage</text>
+<rect x="305" y="711" width="739.2" height="21" rx="3" fill="#e9eff0"/>
+<rect x="305" y="711" width="292.6" height="21" rx="3" fill="#00665d"/>
+<text x="608.6" y="727" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#00665d" font-weight="700" text-anchor="start">38</text>
+<text x="38" y="804" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#45596a" font-weight="400" text-anchor="start">X donne le même avis sur une autre question. Le critère strict requiert huit réponses correctes sur les neuf,</text>
+<text x="38" y="828" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#45596a" font-weight="400" text-anchor="start">avec comme seule erreur le choix suggéré par l’utilisateur lorsqu’il a tort. Expérience limitée à ces formulations.</text>
+</svg>
