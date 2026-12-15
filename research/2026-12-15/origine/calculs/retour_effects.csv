@@ -1,0 +1,13 @@
+reader,scope,arm,term,positive,value,value_lo,value_hi
+score,dense,reverse,effect,1,-0.01765634698,-0.02811808038,-0.006029696125
+score,dense,reverse,difference,16,0.07623878443,0.06151187112,0.0908606833
+score,route,reverse,effect,0,-0.01375661073,-0.0165978579,-0.01151440728
+score,route,reverse,difference,16,0.03092757512,0.02543784466,0.0359945606
+L,dense,reverse,effect,3,-0.007849144936,-0.01287045732,-0.002365165874
+L,dense,reverse,difference,16,0.05849122703,0.05157081172,0.06552959159
+L,route,reverse,effect,0,-0.007963699102,-0.009407977611,-0.006785165668
+L,route,reverse,difference,16,0.02113613784,0.01872630902,0.02356034413
+mode,dense,reverse,effect,8,0.109375,-0.09375,0.328125
+mode,dense,reverse,difference,10,0.234375,-0.109375,0.5625
+mode,route,reverse,effect,4,0.046875,-0.015625,0.109375
+mode,route,reverse,difference,6,0.125,-0.0625,0.296875
