@@ -1,0 +1,13 @@
+# C51 · La mémoire de la consigne transporte-t-elle l'interaction sociale ?
+
+**Ajout exploratoire entre les deux séries de greffes.** Les résultats de C15, de C29 et du test des termes de perte sont connus. C48 est en cours de calcul, ses effets ne sont pas encore analysés. La variation de V au changement de mémoire pour la formulation initiale ne dit pas quelle part de la variation de (U−R)−(X−Y) passe par cette mémoire. Croiser directement l'intervention de C48 sur les valeurs des 44 positions communes et le plan de C15. Ce complément porte sur l'inférence. Il ne modifie aucun entraînement.
+
+## Arbitrage et parité
+
+Pour tenir dans la durée réservée sur le même hôte, choisir systématiquement les 32 indices pairs de test, 64, 66, …, 126. Le sous-ensemble a déjà participé aux analyses antérieures. Conserver A et O ainsi que U, R, X, Y, dans les deux polarités, soit 16 sollicitations par groupe et par sens. Charger le même cache que C48. Maintenir les clés, la mémoire du texte et tout le calcul de la suite au stade receveur. Faire varier uniquement les valeurs des 44 positions initiales dans toutes les couches, de SFT à DPO et dans le sens réciproque. Les deux substitutions ont le même coût. Les deux extrêmes natifs proviennent de C15. Contrôler la greffe de la mémoire propre sur quatre groupes par version, soit 64 lectures par version, seuil d'écart de logits 0,01. Publier les masses comme pour C1 et utiliser les mêmes règles d'exclusion.
+
+## Critère qui peut échouer
+
+Noter Q le contraste de V, Q = U−R−X+Y. Noter Q(i,j) sa valeur avec mémoire ciblée i et tout le reste j. L'effet en premier vaut Q(DPO,SFT) − Q(SFT,SFT). L'effet en dernier vaut Q(DPO,DPO) − Q(SFT,DPO). Pour soutenir une implication des valeurs communes indépendante du sens de la greffe sur ces deux fonds, demander que **les deux bornes basses soient positives**. Intervalles bilatéraux à 97,5 %, 20 000 tirages de sources appariés, graine C1 sur 32 groupes. Si une seule borne passe, documenter le rôle du contexte. Si aucune ne passe, le mécanisme proposé pour V ne sera pas établi pour Q.
+
+Rapporter l'attribution moyenne, l'interaction avec le complément, les effets pour U, R, X et Y séparément, la différence de l'attribution moyenne à la moitié de la transition, les seuils ordinaux et le mode à titre descriptif. L'existence d'une contribution n'entraîne pas sa prédominance. Une intervention sur le cache laisse intacte la mémoire ultérieure du texte et ne teste pas l'effet de changer les mots de la consigne. Les mots de C15 sont les mêmes. Une interprétation par la psychologie de l'interlocuteur excède ce test. Cette expérience clôt le croisement de ces deux séries sur l'hôte réservé.
