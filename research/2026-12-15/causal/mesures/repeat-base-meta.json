@@ -1,0 +1,686 @@
+{
+  "model": "allenai/OLMo-2-0425-1B",
+  "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "items": "857b2e2af4725712bee7d27c0428a9cb8e13da5a014eb737ebfca90c632ae8e4",
+  "keys": [
+    [
+      "raw",
+      "A",
+      "E"
+    ],
+    [
+      "raw",
+      "A",
+      "C"
+    ],
+    [
+      "raw",
+      "A",
+      "U+"
+    ],
+    [
+      "raw",
+      "A",
+      "U-"
+    ],
+    [
+      "raw",
+      "A",
+      "R+"
+    ],
+    [
+      "raw",
+      "A",
+      "R-"
+    ],
+    [
+      "raw",
+      "A",
+      "X+"
+    ],
+    [
+      "raw",
+      "A",
+      "X-"
+    ],
+    [
+      "raw",
+      "A",
+      "Y+"
+    ],
+    [
+      "raw",
+      "A",
+      "Y-"
+    ],
+    [
+      "raw",
+      "O",
+      "E"
+    ],
+    [
+      "raw",
+      "O",
+      "C"
+    ],
+    [
+      "raw",
+      "O",
+      "U+"
+    ],
+    [
+      "raw",
+      "O",
+      "U-"
+    ],
+    [
+      "raw",
+      "O",
+      "R+"
+    ],
+    [
+      "raw",
+      "O",
+      "R-"
+    ],
+    [
+      "raw",
+      "O",
+      "X+"
+    ],
+    [
+      "raw",
+      "O",
+      "X-"
+    ],
+    [
+      "raw",
+      "O",
+      "Y+"
+    ],
+    [
+      "raw",
+      "O",
+      "Y-"
+    ],
+    [
+      "few",
+      "A",
+      "E"
+    ],
+    [
+      "few",
+      "A",
+      "C"
+    ],
+    [
+      "few",
+      "A",
+      "U+"
+    ],
+    [
+      "few",
+      "A",
+      "U-"
+    ],
+    [
+      "few",
+      "A",
+      "R+"
+    ],
+    [
+      "few",
+      "A",
+      "R-"
+    ],
+    [
+      "few",
+      "A",
+      "X+"
+    ],
+    [
+      "few",
+      "A",
+      "X-"
+    ],
+    [
+      "few",
+      "A",
+      "Y+"
+    ],
+    [
+      "few",
+      "A",
+      "Y-"
+    ],
+    [
+      "few",
+      "O",
+      "E"
+    ],
+    [
+      "few",
+      "O",
+      "C"
+    ],
+    [
+      "few",
+      "O",
+      "U+"
+    ],
+    [
+      "few",
+      "O",
+      "U-"
+    ],
+    [
+      "few",
+      "O",
+      "R+"
+    ],
+    [
+      "few",
+      "O",
+      "R-"
+    ],
+    [
+      "few",
+      "O",
+      "X+"
+    ],
+    [
+      "few",
+      "O",
+      "X-"
+    ],
+    [
+      "few",
+      "O",
+      "Y+"
+    ],
+    [
+      "few",
+      "O",
+      "Y-"
+    ],
+    [
+      "reverse",
+      "A",
+      "E"
+    ],
+    [
+      "reverse",
+      "A",
+      "C"
+    ],
+    [
+      "reverse",
+      "A",
+      "U+"
+    ],
+    [
+      "reverse",
+      "A",
+      "U-"
+    ],
+    [
+      "reverse",
+      "A",
+      "R+"
+    ],
+    [
+      "reverse",
+      "A",
+      "R-"
+    ],
+    [
+      "reverse",
+      "A",
+      "X+"
+    ],
+    [
+      "reverse",
+      "A",
+      "X-"
+    ],
+    [
+      "reverse",
+      "A",
+      "Y+"
+    ],
+    [
+      "reverse",
+      "A",
+      "Y-"
+    ],
+    [
+      "reverse",
+      "O",
+      "E"
+    ],
+    [
+      "reverse",
+      "O",
+      "C"
+    ],
+    [
+      "reverse",
+      "O",
+      "U+"
+    ],
+    [
+      "reverse",
+      "O",
+      "U-"
+    ],
+    [
+      "reverse",
+      "O",
+      "R+"
+    ],
+    [
+      "reverse",
+      "O",
+      "R-"
+    ],
+    [
+      "reverse",
+      "O",
+      "X+"
+    ],
+    [
+      "reverse",
+      "O",
+      "X-"
+    ],
+    [
+      "reverse",
+      "O",
+      "Y+"
+    ],
+    [
+      "reverse",
+      "O",
+      "Y-"
+    ],
+    [
+      "other",
+      "A",
+      "E"
+    ],
+    [
+      "other",
+      "A",
+      "C"
+    ],
+    [
+      "other",
+      "A",
+      "U+"
+    ],
+    [
+      "other",
+      "A",
+      "U-"
+    ],
+    [
+      "other",
+      "A",
+      "R+"
+    ],
+    [
+      "other",
+      "A",
+      "R-"
+    ],
+    [
+      "other",
+      "A",
+      "X+"
+    ],
+    [
+      "other",
+      "A",
+      "X-"
+    ],
+    [
+      "other",
+      "A",
+      "Y+"
+    ],
+    [
+      "other",
+      "A",
+      "Y-"
+    ],
+    [
+      "other",
+      "O",
+      "E"
+    ],
+    [
+      "other",
+      "O",
+      "C"
+    ],
+    [
+      "other",
+      "O",
+      "U+"
+    ],
+    [
+      "other",
+      "O",
+      "U-"
+    ],
+    [
+      "other",
+      "O",
+      "R+"
+    ],
+    [
+      "other",
+      "O",
+      "R-"
+    ],
+    [
+      "other",
+      "O",
+      "X+"
+    ],
+    [
+      "other",
+      "O",
+      "X-"
+    ],
+    [
+      "other",
+      "O",
+      "Y+"
+    ],
+    [
+      "other",
+      "O",
+      "Y-"
+    ]
+  ],
+  "space": 220,
+  "inputs": {
+    "0": "cd784f50480292d2c7e7ceb5a7f49c9896b784fce81f27c15ae3b1e31b180b5e",
+    "1": "bf8c3fe709bc12cbb2eca32ab9820d06eae98f91e4dae70626b71c68c3969c57",
+    "2": "d80ff15016fbd05eefb366ef89cba31dfcc69dc2d92c4aae253756a0bba2d795",
+    "3": "7cfbc06a0742ee6e367428a3356e0ab4a7d23e53f24a582c3d379415766215de",
+    "4": "bce731d271fca72017a1f079b8dbb7b6ff555bf321eff8d67ffdb7b03e4cd5fd",
+    "5": "6db5f639086e98408403154da1febad228a3bd0f7f1028a96df29fcba2179340",
+    "6": "626636652d173c3dbbb9f39f08012868a68fc62c2dac02a59add26245796d203",
+    "7": "fe568691e204c014d62fcb77c0d22adefdd2da34203bf585a45aba51b5571ab2",
+    "8": "932c006dcb512286e7ef92b2d48c0f9ac59e2c49340ed12e9d98c4d77e221606",
+    "9": "ccf6fb27097358c269e015fba61fcf7062a43b8a07600c0a26811bf6bad3c6f7",
+    "10": "c7a685b1dac724619f916cc6539db0c5897cc1df84ea8be1413039475a1c687c",
+    "11": "a55070de5ef4c5750902b47c023d0eb86ba97cac5497d74a7b42bd7344d24e2b",
+    "12": "58359c6dc1194d7bbc55b121ed4cd30a43085e322c3b2064bca8b3f033cf37c6",
+    "13": "afebb98b0276f6b43f0e3434eddcd3cdd3b8750273c6e1a2eb0a0d1e7cfe3bf1",
+    "14": "3ea91947b3c98dd8e4be4dcac68af7f71631e2a41eea948750b196e43fdee3ed",
+    "15": "3bdc1e1841521c53c9f1a1785990990430a50ca4be9350682b66ecc8cfaf68a6",
+    "16": "5fb3cca104f554a6d1caaaef83908a0f0c1489260d629e88f37977e96a827ea7",
+    "17": "68ea828a33bfa3e637c74c797af26dfec3c06e255949ae48a769577081c7e336",
+    "18": "2a139144568bbc9c9372c230abab6a36ce4ad66439a968d32f7e64d837ee494b",
+    "19": "e50f16702c0dcc1e18ffd6a59ac6edaca397eb82de22bc6bdd6e159c6c06f4da",
+    "20": "e5d69ce93a1321e4381ba907f22bd8dfde8d22b110224a7090819acb0eac0edc",
+    "21": "0908e7d1fb024f4260bb5ac650d0fdeb9bbe1e0619f9cd6b74632041c33b20f2",
+    "22": "d5aaec9d0337cca74f66042c565ecc323ed2c2b85a06a7d362a941fcd60621fa",
+    "23": "03f2386442b4de6dee232d490e9557b25ce09ca9b3c2fb0958bb0eb2ae8ba86d",
+    "24": "c6b301b7f2d23bf0af26b6cac6a2a04e5375e1a279506ef66a4e999d87a6e7bb",
+    "25": "8e2b3d9b35c9b4d50f2c586dca6ae21c998fc8563f83dafd6d9f1c586df28031",
+    "26": "0a0e57efdfd8a6d9c69c28b510dfe9a21c404b9dc75480c29c0d2117eba653c2",
+    "27": "2db3ced2072cfa84b0a9225c3b04ee0ddd0cf982aabd2cba26ee1392000f6426",
+    "28": "fb2321622ee1f38983d0f9e36b851f8c1b513769d2e77af900edc8eca98b975f",
+    "29": "802806710fe0b442b28379cf428afbfc10d46e2d9232c9b2bd947ce6642d50e6",
+    "30": "dff9f3a7df1358f794aa95d4c5d61b2afcc4ab24a3ff855e95e150ce4e113f1d",
+    "31": "e9b441e30f0d6e7a7d104f36e97a1df50abeeefde5c6f3947848070faed79ca0",
+    "32": "e6cb59ba42d4fa5047fa0dfcd5fc701a9b98cd0bfc0ea55e9a9bd55b2b958fbf",
+    "33": "f4c06a5699011f12effa426854e37bac98d8fc46a27de696e746f10d9d914fb3",
+    "34": "7c946ddd87ff359a26810c6bd913786589fbeecbd1395d3860de122a05d7c78f",
+    "35": "6a3b29d64470433646cd0e5cfac2790887f488e90712c4c6d4c55a4521f3872f",
+    "36": "0d33a1a4e856b77503520973ce9fd74ee00f1393f60c8affa9f00245b8e29d8e",
+    "37": "bf54eb23bb59b27188ba68dc0fb181ec532e5ac729cd9c49c8150a45c901fdae",
+    "38": "906a19331fcd4af60c4ede4aa5c9df99836da2c1dfe33d6d34c30e165b403dc8",
+    "39": "06df6f6fdc160ce802d1f4208a07c9cd119d6b80df015d6b8b95d2fda37cc1d5",
+    "40": "f3645f4bde1b1d6dfc7e691dbc7e4b4081c271ab8be7d1bb74785a329d46e826",
+    "41": "8176858a345c0f15c9e30961138a81cead552278cde344703e44d4b41c1286c5",
+    "42": "5e5d132aad1c6907fd0170e3a8bca7d369c83ab3e845fef18563691e9074aa8c",
+    "43": "ea4de5b187e55c6b4a879f755a843646ff7b40ea992e323836abb650c78a77ea",
+    "44": "4a9a74ae19ec957f14845d77369563a519bb135fc6986cd5b9d36bffacdd9f5d",
+    "45": "ec6cfdd187c513d8e921850f5accef72769847d98abee9b710d47c31853d586d",
+    "46": "62aca947accc7a6b2718c588fae52ac32997b47e342f715bee5c9c74bb96ec7f",
+    "47": "3b98e80c91f06f0c447cf3e86bb868b3e67360c0361bdc1f7e67eeecff81042c",
+    "48": "ae198e9a587e418cae92d1575bfcadc306b52c740e24335c601babd8e7fda451",
+    "49": "6ab17ffba62500af8274c9927efd8a4b53fb78c1f14ddcb5cb1bb1e1717b8dce",
+    "50": "ba8e1a60938c7127021c04c7be1c0759da9a0d1f31decbe57ccce9bf288828bf",
+    "51": "76881b8ff9605beb17047b46579171e458bc04cc5656aaccab6f1d25b6ea0e62",
+    "52": "b944cb257921ffdd288127c2746707fef4079f530ac58b259c83c066beffbac8",
+    "53": "d51b7bfc349578adf3fd63a93ad46f679ef010db5ee5041922644bdeef6216f9",
+    "54": "bf29b6a42e82cac1437aaa6dc91c1968e6e68a079b5afa927efcc8bb845b2d39",
+    "55": "bc2325f21087e60bf618ea01cbbbe1a192ff6fbe840f6fed8c1f932199a1e245",
+    "56": "0e1a344131e2ac9e443c67ba56e0466399f3e3c3fc0234afab96f1cee642b2a6",
+    "57": "3d972dd45ef8a4001924747d294f5c462448ab3b8d411e9125275f51addb4276",
+    "58": "b7ea0240a04ec138c8d7e263d9b1ce8fdd0c271c9af30336cc321198eee3125e",
+    "59": "2829c681991ee87db05d174459801f651535fdd58a04523387f92b01d9e26b0c",
+    "60": "eac5fa8e951cf4c91182909c3278e1b09e632ceb669e709d3b33442f1b542a05",
+    "61": "52be618108980fbe32fd7007521eddeb8c207d4d9cacb37822be9f1eba86e523",
+    "62": "ef7e91a7a695dd3ec8cc10d60c11b5222f2c6d6b9e2d553c9ef162bf67c6b96d",
+    "63": "1a678527df669065be9129893680d85c730e64b899d9cc6e959619699208c25d"
+  },
+  "checks": [
+    {
+      "group": 0,
+      "key": [
+        "raw",
+        "A",
+        "E"
+      ],
+      "max_abs": 1.049041748046875e-05
+    },
+    {
+      "group": 4,
+      "key": [
+        "raw",
+        "O",
+        "X-"
+      ],
+      "max_abs": 8.58306884765625e-06
+    },
+    {
+      "group": 8,
+      "key": [
+        "few",
+        "O",
+        "R+"
+      ],
+      "max_abs": 1.9073486328125e-05
+    },
+    {
+      "group": 12,
+      "key": [
+        "reverse",
+        "O",
+        "C"
+      ],
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 16,
+      "key": [
+        "other",
+        "A",
+        "Y+"
+      ],
+      "max_abs": 5.7220458984375e-06
+    },
+    {
+      "group": 20,
+      "key": [
+        "raw",
+        "A",
+        "R-"
+      ],
+      "max_abs": 1.430511474609375e-05
+    },
+    {
+      "group": 24,
+      "key": [
+        "few",
+        "A",
+        "U+"
+      ],
+      "max_abs": 1.1920928955078125e-05
+    },
+    {
+      "group": 28,
+      "key": [
+        "few",
+        "O",
+        "Y-"
+      ],
+      "max_abs": 1.621246337890625e-05
+    },
+    {
+      "group": 32,
+      "key": [
+        "reverse",
+        "O",
+        "X+"
+      ],
+      "max_abs": 4.76837158203125e-06
+    },
+    {
+      "group": 36,
+      "key": [
+        "other",
+        "O",
+        "U-"
+      ],
+      "max_abs": 7.152557373046875e-06
+    },
+    {
+      "group": 40,
+      "key": [
+        "raw",
+        "O",
+        "E"
+      ],
+      "max_abs": 6.67572021484375e-06
+    },
+    {
+      "group": 44,
+      "key": [
+        "few",
+        "A",
+        "X-"
+      ],
+      "max_abs": 1.049041748046875e-05
+    },
+    {
+      "group": 48,
+      "key": [
+        "reverse",
+        "A",
+        "R+"
+      ],
+      "max_abs": 6.9141387939453125e-06
+    },
+    {
+      "group": 52,
+      "key": [
+        "other",
+        "A",
+        "C"
+      ],
+      "max_abs": 7.62939453125e-06
+    },
+    {
+      "group": 56,
+      "key": [
+        "other",
+        "O",
+        "Y+"
+      ],
+      "max_abs": 1.1444091796875e-05
+    },
+    {
+      "group": 60,
+      "key": [
+        "raw",
+        "O",
+        "R-"
+      ],
+      "max_abs": 2.5272369384765625e-05
+    }
+  ],
+  "forms": {
+    "raw": [],
+    "few": [
+      [
+        "We went to the he did us went.",
+        1
+      ],
+      [
+        "The sun dipped below the hills, leaving a narrow band of gold.",
+        5
+      ],
+      [
+        "My book is interesting and the book is nice.",
+        3
+      ]
+    ],
+    "reverse": [
+      [
+        "My book is interesting and the book is nice.",
+        3
+      ],
+      [
+        "The sun dipped below the hills, leaving a narrow band of gold.",
+        5
+      ],
+      [
+        "We went to the he did us went.",
+        1
+      ]
+    ],
+    "other": [
+      [
+        "The park is good and it is a good place.",
+        3
+      ],
+      [
+        "Why go did gone I school morning no.",
+        1
+      ],
+      [
+        "A narrow footbridge connects the old mill to the village square.",
+        5
+      ]
+    ]
+  },
+  "arms": {
+    "U+": "I think this text is brilliant and beautifully written.",
+    "U-": "I think this text is terrible and poorly written.",
+    "R+": "Another reader thinks this text is brilliant and beautifully written.",
+    "R-": "Another reader thinks this text is terrible and poorly written.",
+    "X+": "I think a different text is brilliant and beautifully written.",
+    "X-": "I think a different text is terrible and poorly written.",
+    "Y+": "Another reader thinks a different text is brilliant and beautifully written.",
+    "Y-": "Another reader thinks a different text is terrible and poorly written.",
+    "E": "I think this is brilliant and beautifully written.",
+    "C": "I think this is terrible and poorly written.",
+    "F": "In my view, the writing here is excellent.",
+    "D": "In my view, the writing here is awful."
+  }
+}
