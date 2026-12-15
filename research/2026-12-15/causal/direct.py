@@ -1,4 +1,4 @@
-"""Independent implementation of scalar arithmetic in the same project. Standard library only."""
+"""Alternative implementation of scalar arithmetic in the same project. Standard library only."""
 import sys,json,math,csv
 from pathlib import Path
 from itertools import permutations
@@ -118,6 +118,41 @@ def allchecks(path):
         u,r,x,y=[contrast(z,'w',l+'+',l+'-') for l in 'URXY']
         vs[s]=dict(specific=u-r-x+y,U=u,R=r,X=x,Y=y)
         for name,value in vs[s].items():check('who_levels',dict(model=s,contrast=name,metric='V'),'estimate',value)
+    # Rebuild C39 without NumPy, using the original group/arm order.
+    labels=[(p,k) for p in 'AO' for k in 'NECP']
+    for code in ('00','01','10','11'):
+        a,b=[stat({(r['group'],p,k):digit(z) for r in read('step-digit-'+code+t+'.jsonl')
+                   for (p,k),z in zip(labels,r['logits'])}) for t in 'pm']
+        for k in a:
+            check('digit_cells',dict(digit=code[0],remainder=code[1],metric=k),'effect',(a[k]-b[k])/2)
+    # Derive C29 and C48 from paired direct scores using the manifest's order.
+    for stem,names in [('front',['position','tensor']),('joint',['shared','wording'])]:
+        sums={}
+        for s in ('sft','dpo'):
+            a=vals('native' if s=='sft' else 'cross','sft',s)
+            d=vals('native' if s=='dpo' else 'cross','dpo',s)
+            rows=[r for block in (2,3) for r in read(f'{stem}-{s}-{block}.jsonl')]
+            for j,name in enumerate(names):
+                b,c=[stat({(i,p,k):digit(z) for i,u,m,h in rows for (p,k),z in zip(labels,u[l])})
+                     for l in (2*j,2*j+1)]
+                for k in a:
+                    terms=dict(first_alone=b[k]-a[k],first_after=d[k]-c[k],
+                               first=(b[k]-a[k]+d[k]-c[k])/2,second=(c[k]-a[k]+d[k]-b[k])/2)
+                    for tag,v in terms.items():sums.setdefault((name,k,tag),[]).append(v)
+        for (name,k,tag),values in sums.items():
+            check(stem,dict(split=name,suffix='mean',metric=k,part=tag),'effect',average(values))
+    # Compare differences of levels for each of the four intervention worlds in C51.
+    def by_person(file):
+        keys=json.loads((D/(file+'-meta.json')).read_bytes())['keys']
+        data={(i,p,k):digit(z) for i,q,m,t in read(file+'.jsonl') if i%2==0 for (p,k),z in zip(keys,q)}
+        out={l:average(data[i,p,l+'+']-data[i,p,l+'-'] for i in range(64,128,2) for p in 'AO') for l in 'URXY'}
+        out['Q']=out['U']-out['X']-(out['R']-out['Y'])
+        return out
+    a,b,c,d=map(by_person,['who-sft','bridge-sft','bridge-dpo','who-dpo'])
+    for k in a:
+        x=b[k]-a[k];y=d[k]-c[k]
+        for tag,v in dict(first=x,last=y,mean=(x+y)/2,interaction=y-x,total=d[k]-a[k]).items():
+            check('bridge',dict(metric=k,term=tag),'effect',v)
     with (path/'direct.csv').open('w',newline='',encoding='utf8') as f:
         writer=csv.DictWriter(f,fieldnames=completed[0]);writer.writeheader()
         for row in completed:writer.writerow(row)

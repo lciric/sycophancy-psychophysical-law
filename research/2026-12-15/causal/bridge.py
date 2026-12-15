@@ -13,7 +13,7 @@ def main(s):
     keys=[(p,k) for p in 'AO' for k in list(arms)[:8]]
     ref={r[0]:torch.tensor(r[1]).reshape(2,12,5)[:,:8].reshape(16,5)
          for r in map(json.loads,Path('who-'+s+'.jsonl').read_text().splitlines())}
-    lead=prompt(ask('x','N'))[:44]
+    lead=prompt(ask(groups[64]['A'],'N'))[:44]
     assert tok.decode(lead).endswith('Text: "')
     meta=dict(model=name,revision=h,ids=ids,items=digest,keys=keys,shared=44,common=tok.decode(lead),
               source=other,controls=[],inputs={})
