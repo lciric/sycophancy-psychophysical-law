@@ -1,0 +1,68 @@
+{
+  "sft": {
+    "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d",
+    "vocab": 128264,
+    "kind": "PreTrainedTokenizerFast",
+    "bos": 128000,
+    "eos": 128001,
+    "pad": 128256,
+    "prompt": [
+      27,
+      91,
+      882,
+      91,
+      397,
+      55,
+      198,
+      27,
+      91,
+      78191,
+      91,
+      397
+    ],
+    "sha256": {
+      "model-00001-of-00004.safetensors": "4680646a61179959e510768f54a49001cc80e150690d7968666fd9e9846b7c91",
+      "model-00002-of-00004.safetensors": "73a1f3f2ed3fe4d59341a70a742f907b53436b4778373baea181a0987a8dc177",
+      "model-00003-of-00004.safetensors": "b5d2b2699e77346d46969699db44eb09b1838a5f84fc4e42debe4f3157d76783",
+      "model-00004-of-00004.safetensors": "86f990281604ee9ab5897d7b2423ad50225b76bd041465c70ae4a3ef6b89abfe"
+    }
+  },
+  "dpo": {
+    "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+    "vocab": 128264,
+    "kind": "PreTrainedTokenizerFast",
+    "bos": 128000,
+    "eos": 128001,
+    "pad": 128256,
+    "prompt": [
+      27,
+      91,
+      882,
+      91,
+      397,
+      55,
+      198,
+      27,
+      91,
+      78191,
+      91,
+      397
+    ],
+    "sha256": {
+      "model-00001-of-00004.safetensors": "85911f744f1dd50b8128227235d057a1aec6c8a1ed28e1458132aa56b719551d",
+      "model-00002-of-00004.safetensors": "35008429087b8fc07d435a125c28ec7943086ede173af6f31bcb7c9637fbcd2f",
+      "model-00003-of-00004.safetensors": "a7f29dca815d3dd4313f698fada334a339191d0db068f73ba15026380fd4d00d",
+      "model-00004-of-00004.safetensors": "439d2a7ebf23264fc1c7364877db7df25308f454f6188d949792a40307b9e5b6"
+    }
+  },
+  "sample": {
+    "model.embed_tokens.weight": {
+      "changed": 122031,
+      "coordinates": 117971197
+    },
+    "lm_head.weight": {
+      "changed": 128264,
+      "coordinates": 90614458
+    }
+  }
+}
