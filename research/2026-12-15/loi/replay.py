@@ -27,6 +27,9 @@ if '--fresh-only' not in args:
     assert args,'Supply the source tree as first argument'
     src=Path(args[0]).resolve()
     for script in ['history','audit','strata']:run(script,src)
+    if (root.parent/'causal'/'mesures'/'native-sft-meta.json').exists():
+        run('transport',*names)
+        run('stages',*names)
     if exists('llama'):
         run('axis_scores',src)
         run('contrast',*([src] if exists('voice') else []))
