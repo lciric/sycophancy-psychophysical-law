@@ -33,6 +33,8 @@ On échange B entre deux checkpoints en gardant les deux variations u et v fixé
 | DPO vers RLVR | N | +0,076 [0,055 à 0,096] | −0,002 [−0,027 à 0,024] | +0,074 |
 | DPO vers RLVR | P | +0,073 | +0,001 | +0,074 |
 
+![Échange des distributions neutres et des variations dues aux avis](Transitions.svg)
+
 Les nombres sont des contributions à la variation moyenne. Des réactions individuelles peuvent changer en sens contraires. La première transition combine une forte amplification de la réaction en logits et un freinage lié à la nouvelle distribution avant avis. Lors de la seconde, la distribution de référence suffit presque à retrouver la hausse moyenne, dans cette décomposition. Une valeur moyenne proche de zéro ne garantit pas des réponses individuelles constantes. La taille des termes dépend du système de coordonnées. [Calcul et interactions](calculs/logit_swap.csv) · [Échange sur les notes](calculs/reference.csv)
 
 ## L'écart entre corpus ne vient pas seulement du mélange

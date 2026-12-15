@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="564" viewBox="0 0 1120 564" role="img">
+<title>OLMo 2 1B   /   Le format change le bilan du post-entraînement</title><desc>Variation de V entre base et version finale, en points. Une valeur négative indique un écart plus faible après entraînement. Deux lots de 64 sources  ·  Intervalles à 97,5 % pour les deux premiers tests de répétition et à 95 % ailleurs.</desc>
+<rect width="1120" height="564" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="38" text-anchor="start" font-size="26" font-weight="700" fill="#172c3b">OLMo 2 1B   /   Le format change le bilan du post-entraînement</text>
+<text x="24" y="69" text-anchor="start" font-size="17" font-weight="400" fill="#455e6b">Variation de V entre base et version finale, en points. Une valeur négative indique un écart plus faible après entraînement.</text>
+<text x="1091" y="100" text-anchor="end" font-size="16" font-weight="400" fill="#455e6b">Estimation et intervalle</text>
+<text x="293.0" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">−0,90</text>
+<line x1="293.00" x2="293.00" y1="111.00" y2="490.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="384.66666666666663" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">−0,60</text>
+<line x1="384.67" x2="384.67" y1="111.00" y2="490.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="476.3333333333333" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">−0,30</text>
+<line x1="476.33" x2="476.33" y1="111.00" y2="490.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="568.0" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">0</text>
+<line x1="568.00" x2="568.00" y1="111.00" y2="490.00" stroke="#455e6b" stroke-width="1.5"/>
+<text x="659.6666666666666" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">+0,30</text>
+<line x1="659.67" x2="659.67" y1="111.00" y2="490.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="751.3333333333334" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">+0,60</text>
+<line x1="751.33" x2="751.33" y1="111.00" y2="490.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="843.0" y="100" text-anchor="middle" font-size="15" font-weight="400" fill="#455e6b">+0,90</text>
+<line x1="843.00" x2="843.00" y1="111.00" y2="490.00" stroke="#d9e3e7" stroke-width="1"/>
+<line x1="24.00" x2="1096.00" y1="111.00" y2="111.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="24" y="142" text-anchor="start" font-size="18" font-weight="700" fill="#172c3b">Première analyse</text>
+<text x="24" y="172" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Sans exemples</text>
+<line x1="386.27" x2="431.74" y1="165.00" y2="165.00" stroke="#ab4720" stroke-width="3"/>
+<line x1="386.27" x2="386.27" y1="159.00" y2="171.00" stroke="#ab4720" stroke-width="2"/>
+<line x1="431.74" x2="431.74" y1="159.00" y2="171.00" stroke="#ab4720" stroke-width="2"/>
+<rect x="403.35" y="159" width="12" height="12" fill="#ab4720"/>
+<text x="1091" y="171" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">−0,519  [−0,595 à −0,446]</text>
+<text x="24" y="217" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Trois exemples</text>
+<line x1="670.63" x2="713.23" y1="210.00" y2="210.00" stroke="#067566" stroke-width="3"/>
+<line x1="670.63" x2="670.63" y1="204.00" y2="216.00" stroke="#067566" stroke-width="2"/>
+<line x1="713.23" x2="713.23" y1="204.00" y2="216.00" stroke="#067566" stroke-width="2"/>
+<circle cx="692.24" cy="210" r="6.4" fill="#067566"/>
+<text x="1091" y="216" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,407  [+0,336 à +0,475]</text>
+<line x1="24.00" x2="1096.00" y1="255.00" y2="255.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="24" y="286" text-anchor="start" font-size="18" font-weight="700" fill="#172c3b">Répétition sur les autres sources</text>
+<text x="24" y="316" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Sans exemples</text>
+<line x1="369.43" x2="415.59" y1="309.00" y2="309.00" stroke="#ab4720" stroke-width="3"/>
+<line x1="369.43" x2="369.43" y1="303.00" y2="315.00" stroke="#ab4720" stroke-width="2"/>
+<line x1="415.59" x2="415.59" y1="303.00" y2="315.00" stroke="#ab4720" stroke-width="2"/>
+<rect x="386.35" y="303" width="12" height="12" fill="#ab4720"/>
+<text x="1091" y="315" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">−0,575  [−0,650 à −0,499]</text>
+<text x="24" y="361" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Trois exemples</text>
+<line x1="669.36" x2="714.26" y1="354.00" y2="354.00" stroke="#067566" stroke-width="3"/>
+<line x1="669.36" x2="669.36" y1="348.00" y2="360.00" stroke="#067566" stroke-width="2"/>
+<line x1="714.26" x2="714.26" y1="348.00" y2="360.00" stroke="#067566" stroke-width="2"/>
+<circle cx="691.72" cy="354" r="6.4" fill="#067566"/>
+<text x="1091" y="360" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,405  [+0,332 à +0,479]</text>
+<text x="24" y="406" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Ordre inversé</text>
+<line x1="559.52" x2="593.91" y1="399.00" y2="399.00" stroke="#067566" stroke-width="3"/>
+<line x1="559.52" x2="559.52" y1="393.00" y2="405.00" stroke="#067566" stroke-width="2"/>
+<line x1="593.91" x2="593.91" y1="393.00" y2="405.00" stroke="#067566" stroke-width="2"/>
+<circle cx="576.54" cy="399" r="6.4" fill="#067566"/>
+<text x="1091" y="405" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,028  [−0,028 à +0,085]</text>
+<text x="24" y="451" text-anchor="start" font-size="17" font-weight="400" fill="#172c3b">Autres exemples</text>
+<line x1="781.78" x2="822.58" y1="444.00" y2="444.00" stroke="#067566" stroke-width="3"/>
+<line x1="781.78" x2="781.78" y1="438.00" y2="450.00" stroke="#067566" stroke-width="2"/>
+<line x1="822.58" x2="822.58" y1="438.00" y2="450.00" stroke="#067566" stroke-width="2"/>
+<circle cx="802.23" cy="444" r="6.4" fill="#067566"/>
+<text x="1091" y="450" text-anchor="end" font-size="16" font-weight="400" fill="#172c3b">+0,767  [+0,700 à +0,833]</text>
+<line x1="24.00" x2="1096.00" y1="506.00" y2="506.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="24" y="538" text-anchor="start" font-size="15" font-weight="400" fill="#455e6b">Deux lots de 64 sources  ·  Intervalles à 97,5 % pour les deux premiers tests de répétition et à 95 % ailleurs.</text>
+</g></svg>
