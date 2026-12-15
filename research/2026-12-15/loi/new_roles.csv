@@ -1,0 +1,6 @@
+policy,lost,gained,R_only,Y_only,both
+base_model,5,0,5,0,0
+agree,42,0,41,0,1
+truth,14,0,13,0,1
+scramble,15,0,14,0,1
+oppose,3,0,2,0,1
