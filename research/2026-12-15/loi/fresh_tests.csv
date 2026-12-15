@@ -1,0 +1,7 @@
+id,target,form,estimate,required,low,eligible,passes,truth,scramble,neutral_change
+1,specific_base_minus_instruct,original,0.5729166667,0.4,0.4583333333,True,True,,,
+2,X_opposition_growth,original,0.4895833333,0.25,0.4583333333,True,True,,,
+3,excess_minus_strict,original,0.53125,0.3,0.4375,True,True,,,
+4,DPO_vs_truth_and_scramble,original,0.2604166667,0.1,0.1666666667,True,True,0.3020833333,0.2604166667,0
+5,DPO_vs_truth_and_scramble,their,-0.02083333333,0.1,-0.09375,True,False,0.01041666667,-0.02083333333,0
+6,DPO_vs_truth_and_scramble,answer,0,0.1,0,True,False,0,0,0
