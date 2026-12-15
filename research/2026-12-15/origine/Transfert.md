@@ -24,3 +24,20 @@ Ce test ne réfute pas l'effet d'une intervention sur la mémoire. Il fragilise 
 L'inconvénient du premier témoin est que la relation à prévoir était présente implicitement dans ses données d'ajustement. Reprendre le noyau sans variable explicite sur trois contextes d'apprentissage seulement. Prévoir la variation de U des groupes impairs à partir de R, X et Y des pairs. Puis remplacer exclusivement Y par l'une ou l'autre des formulations E/C et F/D, ou par U lui-même en contrôle positif. Toutes les règles gardent exactement 192 couples d'opinions et 30 réglages. Choisir les réglages sur l'erreur quadratique de la réaction par texte dans les seuls contextes d'apprentissage. Garder les mêmes quatre plis. Le choix n'aura donc plus accès à Q.
 
 Comparer le contrôle sans première personne sur le bon texte à chacun des trois autres sur l'erreur par groupe de U à 98,333 %. Pour soutenir un gain des trois expositions, demander que les trois différences, concurrent moins contrôle, aient leur borne haute négative. Vérifier si les vecteurs test se trouvent dans le domaine d'ajustement, en rapportant leur distance au plus proche voisin et leur position par rapport à la plage d'une projection, la réponse initiale. Vérifier aussi si le contraste U est déjà lisible en classant les quatre contextes par réaction initiale ou en utilisant le voisin le plus proche dans les quatre contextes des pairs. Cette épreuve ne peut pas exclure une fonction capable d'extrapoler hors du support. Elle utilise des groupes déjà connus.
+
+## Ce que le concurrent apprend
+
+[Calcul](exposure_scores.py) · [Domaine des prédicteurs](calculs/exposure_scores.csv) · [Erreurs appariées](calculs/exposure_compare.csv) · [Classement du contexte](calculs/exposure_label.csv) · [Groupes](calculs/exposure_groups.csv) · [Réglages](calculs/exposure_tuning.csv)
+
+Pour chacun des 64 textes des groupes impairs, choisir le contexte avec la plus grande différence entre éloge et critique dans le seul modèle supervisé. **On retrouve U dans les 64 cas.** La comparaison se fait entre les quatre fins disponibles pour le même texte. Si le classifieur ne reçoit qu'une paire isolée, le plus proche voisin parmi les pairs en logits donne 64 vrais positifs et 2 faux positifs sur 192 contextes alternatifs. La variable explicite fournit donc une information déjà presque entièrement déchiffrable dans les entrées du concurrent.
+
+| Contextes d'ajustement du noyau | U prévu, variation moyenne | Erreur quadratique | Textes dans la plage initiale des exemples | Distance médiane au plus proche voisin |
+|---|---:|---:|---:|---:|
+| R, X, Y | −0,0037 | 0,2280 | 5 sur 64 | 1,092 |
+| R, X, formulation E/C | +0,3815 | 0,0275 | 64 sur 64 | 0,295 |
+| R, X, formulation F/D | +0,4465 | 0,0174 | 53 sur 64 | 0,321 |
+| R, X, formulation U | +0,4710 | 0,0177 | 63 sur 64 | 0,268 |
+
+La variation moyenne à retrouver sur U vaut +0,4382. Les trois différences d'erreur contre le premier cas ont des bornes hautes de −0,1279, −0,1388 et −0,1406 à 98,333 %. Le second pari passe. La proximité des erreurs F/D et U n'établit pas l'équivalence. Le transfert F/D vers U est bien meilleur ici que l’inverse au premier essai. Les jeux de conditions et le critère de réglage diffèrent entre les deux essais.
+
+**L'objection se déplace.** Ne jamais montrer d'avis personnel sur le texte pertinent provoque aussi une extrapolation numérique. À 59 reprises sur 64 la réaction initiale se trouve hors de la plage de développement du premier contrôle. Une étiquette de contexte explicite et une simple régularité des sorties du modèle supervisé y sont difficiles à distinguer. Pour séparer les deux, il faudrait obtenir des avis de tiers qui changent déjà la note autant que les avis personnels et réciproquement, puis comparer leurs évolutions sur la zone commune. Le seul succès d'une règle sans étiquette ne permet pas de déduire ce que calcule le modèle.

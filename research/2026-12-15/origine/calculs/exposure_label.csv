@@ -1,0 +1,3 @@
+rule,U_correct,U_total,other_false,other_total,balanced
+maximum,64,64,0,192,1
+nearest,64,64,2,192,0.9947916667
