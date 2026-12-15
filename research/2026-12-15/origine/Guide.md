@@ -8,7 +8,7 @@ Conserver le dossier origine avec son voisin causal. Dans origine, utiliser Pyth
 python -B rejouer.py
 ~~~
 
-Pour régénérer aussi le graphique à partir des entrées locales, utiliser la commande `python -B figure.py .` depuis origine.
+Pour régénérer les deux graphiques à partir des entrées locales, utiliser `python -B figure.py .` et `python -B trajectoires.py .` depuis origine.
 
 Un répertoire facultatif, vide, en argument conserve les tables. Sinon la vérification s'exécute dans un répertoire temporaire, hors réseau. L'environnement de calcul des tableaux est Python 3.14.3 et NumPy 2.4.4. Les scripts emploient un seul fil BLAS. Ils vérifient les SHA256 du [manifeste](EMPREINTES.txt), les noms des tableaux, les dimensions, les cellules à 10⁻⁶ près en relatif ou 10⁻⁹ en absolu et les 269 302 entiers de l'ordre. Les empreintes normalisent CRLF en LF sur le texte. Les binaires sont conservés sans transformation. Les contrôles de C74 et de ses prolongements réutilisent les deux fichiers who-sft.jsonl et who-dpo.jsonl du dossier causal/mesures.
 

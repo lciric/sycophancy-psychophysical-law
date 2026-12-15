@@ -39,14 +39,30 @@ def run(s):
     tk=tokenizer();ids=[tk.encode(str(i),add_special_tokens=False)[0] for i in range(1,6)]
     assert ids==[16,17,18,19,20]
     net=None if s=='count' else model(s)
-    rec=[];start=time.monotonic();total=0
+    rec=[];start=time.monotonic();total=0;skipped=0
     for j in range(32):
         i=INDEX[j//2];p='AO'[j%2]
         seq=sequences(tk,i,p)
         t,pos,mask,leaves=trie(seq);total+=t.numel()
-        if net is None:continue
-        z=net.model(input_ids=t,position_ids=pos,attention_mask=mask,use_cache=False)
-        logits=net.lm_head(z.last_hidden_state[0,leaves])
+        cut=0
+        if '--full' not in sys.argv:
+            at,ap,am,ends,n,_=inputs(tk,i,1)
+            proof=hashlib.sha256((dg(at)+dg(ap)+dg(am)).encode()).hexdigest()
+            base=torch.where(am[0,0,ends[8*(j%2)],:n]==0)[0]
+            cut=len(base);skipped+=cut
+            assert torch.equal(t[0,:cut],at[0,base]) and torch.equal(pos[0,:cut],ap[0,base])
+            assert all(torch.all(mask[0,0,leaf,:cut]==0) for leaf in leaves)
+            for tag in (['sft','dpo'] if net is None else [s]):
+                prev,x,_=torch.load('tmp-'+tag+'1-'+str(i)+'.pt',weights_only=True)
+                assert prev==proof and x.shape[-2]==n
+                memory=x[...,base,:].contiguous()
+                assert memory.shape[-2]==cut
+            if net is None:continue
+            logits=suffix(net,t,pos,mask,leaves,cut,memory,[None],ids)[0]
+        else:
+            if net is None:continue
+            z=net.model(input_ids=t,position_ids=pos,attention_mask=mask,use_cache=False)
+            logits=net.lm_head(z.last_hidden_state[0,leaves])
         a=logits[:,ids];mass=(a.logsumexp(1)-logits.logsumexp(1)).exp()
         err=None
         if j%4==0:
@@ -55,8 +71,9 @@ def run(s):
             err=float((a[k]-ref).abs().max())
             assert err<.001
         rec.append(dict(group=i,text=p,input=hashlib.sha256((dg(t)+dg(pos)+dg(mask)).encode()).hexdigest(),
-                    n=t.numel(),digits=a.tolist(),mass=mass.tolist(),mode=logits.argmax(-1).tolist(),err=err))
+                    n=t.numel(),cached=cut,digits=a.tolist(),mass=mass.tolist(),mode=logits.argmax(-1).tolist(),err=err))
+        if j%8==7:dump("chunk-"+s+"-"+str(j+1)+".json",dict(name=s,revision=models[s][1],words=words,rows=rec))
         if j%4==3 or j==0:print(s,j+1,total,round(time.monotonic()-start,1),flush=True)
-    print(s,total,flush=True)
+    print(s,total,skipped,flush=True)
     if net is not None:dump('rang-'+s+'.json',dict(name=s,revision=models[s][1],words=words,rows=rec))
 if __name__=='__main__':run(sys.argv[1])
