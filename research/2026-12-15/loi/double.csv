@@ -1,0 +1,5 @@
+arm,type,lo,hi,share_positive
+critical,observed,-0.241148579,0.0949515241,0.40815
+critical,new_response,-0.2475564299,0.0921540851,0.38815
+praise,observed,0.0992643212,0.5158380001,0.99975
+praise,new_response,0.0883547353,0.504440231,0.9995
