@@ -34,6 +34,8 @@ La combinaison la mieux classée sur 1 406 paires est aussi celle suggérée par
 | Partie réservée au contrôle de cet ordre | 1 349 | **0,8948** | **0** |
 | Ordre du fichier avec seul tirage Torch, même partie réservée | 1 349 | 0,0613 | 509 |
 
+![Vérification temporelle des paires non utilisées pour choisir l’ordre](Calendrier.svg)
+
 Sur les sept sources, les corrélations de contrôle vont de 0,878 à 0,913. La source persona ne fournit que 29 observations de contrôle. Les 5 040 ordres de blocs ont été comparés par règle et 1 984 configurations locales ont été évaluées. Les variantes réutilisant l'ordre des deux sources individuelles sont redondantes. Leur accord n'est pas une réplication. Une variante supplémentaire choisit une transformation locale par source selon sa corrélation sur la partie de sélection. Cette recherche n'épuise pas l'ensemble des permutations de lignes.
 
 **Ce que l'on peut établir.** Il existe une chronologie compatible avec la dynamique des poids à l'échelle de ces paires. C'est un résultat sur une reconstruction contrainte, après deux essais infructueux. Les mêmes lignes ont été examinées globalement avant le partage. Le contrôle des impairs sépare le choix de l'ordre de son évaluation dans C67. Il ne constitue pas un jeu entièrement vierge. La chronologie interne à un lot, les échanges de lignes sans jeton rare et l'état exact des autres poids ne sont pas identifiés.

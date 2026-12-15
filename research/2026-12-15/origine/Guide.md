@@ -8,6 +8,8 @@ Conserver le dossier origine avec son voisin causal. Dans origine, utiliser Pyth
 python -B rejouer.py
 ~~~
 
+Pour régénérer aussi le graphique à partir des entrées locales, utiliser la commande `python -B figure.py .` depuis origine.
+
 Un répertoire facultatif, vide, en argument conserve les tables. Sinon la vérification s'exécute dans un répertoire temporaire, hors réseau. L'environnement de calcul des tableaux est Python 3.14.3 et NumPy 2.4.4. Les scripts emploient un seul fil BLAS. Ils vérifient les SHA256 du [manifeste](EMPREINTES.txt), les noms des tableaux, les dimensions, les cellules à 10⁻⁶ près en relatif ou 10⁻⁹ en absolu et les 269 302 entiers de l'ordre. Les empreintes normalisent CRLF en LF sur le texte. Les binaires sont conservés sans transformation. Le contrôle de C74 réutilise les deux fichiers who-sft.jsonl et who-dpo.jsonl du dossier causal/mesures.
 
 Le fichier [order.i32.gz](calculs/order.i32.gz) contient, après décompression, un vecteur d'indices de lignes globales, signés 32 bits petit-boutistes, à partir de zéro, dans le mélange du 20 novembre 2024. Le numéro de pas supposé pour la position j est 1 + partie entière de j/128. La dernière tranche ne fait que 118 paires distinctes de cet ordre. Le comportement précis de remplissage d'un dernier lot distribué reste ouvert. Les cellules de calcul ne fournissent aucune valeur inventée pour ces paires supplémentaires.
@@ -56,6 +58,8 @@ python contact.py dpo
 python factors.py prepare
 python factors.py 3
 python factors.py 4
+python span.py prepare
+python span.py measure
 ~~~
 
 Les mesures d'inférence peuvent différer par arrondi si la bibliothèque, le jeu d'instructions CPU ou les chemins de multiplication matricielle changent. La sortie en JSON conserve les logits pour les chiffres et les vérifications faites face à une passe ordinaire. Le calcul du gradient de la log-probabilité moyenne normalise sur tout le vocabulaire. Les tableaux comprimés de C75 et C76 contiennent quatre plans FP32 petit-boutistes de taille nombre de lignes × 4 096. Les deux premiers sont les valeurs BF16 converties en FP32 au départ et à l'arrivée. Les deux suivants sont les dérivées avec la présentation ordinaire et avec BOS pour C75, les dérivées des deux réponses pour C76. Une dérivée structurellement nulle est inscrite comme telle.
