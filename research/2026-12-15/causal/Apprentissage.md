@@ -45,7 +45,24 @@ L'indice 42 est compté à partir de zéro dans le premier lot. Il correspond à
 
 [Gradient et suppression](calculs/gradient_signs.csv) · [Nuage de directions](calculs/direction_cloud.csv) · [Influence individuelle](calculs/leverage.csv) · [Retrait réexécuté](calculs/omit_effect.csv) · [Calcul](influence.py)
 
-Le [test de retrait des termes de perte](Plan-chiffres.md) doit à présent départager les chiffres et les autres termes.
+## Deux termes sur douze peuvent-ils à eux seuls changer la direction ?
+
+Le [plan C39](Plan-chiffres.md) garde la paire dans le contexte et annule certains termes de sa perte. Les deux jetons « 1 » sont aux positions 0 et 6 de la réponse préférée. A désigne leurs deux contributions au gradient, B tout le reste de la paire, y compris la réponse concurrente. Le calcul conserve les 63 autres paires, les longueurs et un diviseur de 64 dans les quatre conditions. Pour chacune, on recalcule le pas d'Adam, on l'applique dans les deux orientations et on mesure la demi-différence de V. Les intervalles à 97,5 % concernent les deux tests annoncés, les deux autres sont à 95 %.
+
+| Termes actifs de la paire 42 | Demi-différence de V | Intervalle sur les 64 groupes |
+|---|---:|---:|
+| Aucun | −0,000392 | −0,000427 à −0,000357 |
+| B seulement | −0,000178 | −0,000234 à −0,000119 |
+| A seulement | −0,000032 | −0,000084 à +0,000022 |
+| A et B | +0,000175 | +0,000099 à +0,000256 |
+
+**Le premier pari réussit, le second échoue.** Supprimer la perte des deux chiffres en gardant le reste inverse le signe. Conserver cette seule perte ne rétablit pas un effet positif établi. L'estimation reste légèrement négative et son intervalle inclut zéro. Il serait abusif d'en conclure que les chiffres ne font rien.
+
+En moyenne sur les deux ordres d'ajout, les deux chiffres apportent +0,000356 et le reste +0,000210. Ensemble ils ajoutent +0,000566 au fond négatif des 63 autres paires. L'interaction de −0,000007 est faible. Le basculement observé est donc compatible avec un franchissement de zéro par des contributions presque additives. Les chiffres continuent de conditionner les jetons suivants même lorsque leur perte est neutralisée. Ce test n'identifie aucun effet général de la présence du symbole « 1 » dans un texte.
+
+Au retour au cas complet sur un autre hôte, l'écart maximal aux logits initiaux de C3 reste sous 0,000025 pour les deux orientations, avec une restauration exacte sur les groupes de contrôle. Les huit normes des pas, identiques par symétrie à l'intérieur de chaque paire d'orientations, valent toutes 0,0054175 à sept décimales. L'écart de direction est mesuré pour un seul lot sélectionné après coup.
+
+[Masques de perte](digit_loss.py) · [Détail du calcul](digit_scores.py) · [Métadonnées](mesures/digit-info.json) · [Quatre cellules](calculs/digit_cells.csv) · [Effets et interaction](calculs/digit_parts.csv) · [Reconstruction](calculs/digit_checks.csv)
 
 ## Ce que l'on peut attribuer au signal
 
