@@ -48,3 +48,42 @@ Le [test post hoc C54](Plan-logits.md) reprend le contraste Q = U−R−X+Y sur 
 On accorde au modèle rival un paramètre supplémentaire. Il peut aussi multiplier uniformément les logits SFT par une constante positive k. Alors Q sur L doit être multiplié par k. L'ajustement de k sur la dispersion des seuls témoins R, X et Y des 32 groupes pairs donne 1,468. Pour les 32 groupes impairs, l'interaction attendue vaut 0,628 et celle observée 1,080. L'écart de **+0,452 [0,310 à 0,596]** contredit ce changement uniforme. Les bornes des deux tests sur L sont à 98,75 %, le facteur est réajusté à chaque tirage. Les groupes impairs ont déjà servi à C15. Seul l'ajustement du facteur les exclut.
 
 Une transformation différente selon le locuteur, le texte ou la classe de note pourrait produire d'autres résultats. Ce contrôle écarte deux mécanismes simples précis. Il ne révèle pas à lui seul quel signal d'apprentissage les a dépassés. [Calcul et contrôles synthétiques](tilt.py) · [Détail des estimations](calculs/tilt.csv)
+
+## Greffer la mémoire et vérifier quelle voix gagne du poids
+
+Les [premières greffes](Greffes.md) portaient sur l'écart de notes entre deux avis, sans changement de locuteur. Le [croisement C51](Plan-croisement.md) permet de poser une question plus précise. Échanger la mémoire de la consigne rend-il le modèle plus sensible aux adjectifs en général, ou change-t-il aussi **qui semble les prononcer et sur quel texte** ?
+
+On garde la mémoire du texte et du reste du préfixe, toutes les clés et l'intégralité du calcul de l'avis dans leur version initiale. On échange seulement les valeurs des 44 premières positions dans les 32 couches. Au moment où ces valeurs sont calculées, ni le texte à noter ni l'avis ne sont encore connus. Le bloc contient la consigne et le début du gabarit. L'expérience ne change aucun mot. Pour respecter le temps de calcul disponible, elle utilise les 32 groupes pairs du test, sélectionnés par leur indice avant les nouvelles inférences. Ces groupes ont déjà servi à C15. Les résultats se rapportent aux 64 textes appariés de ce sous-ensemble.
+
+| Valeurs des 44 positions | Reste du réseau | Interaction Q sur la note |
+|---|---|---:|
+| SFT | SFT | 0,6974 |
+| DPO | SFT | 0,9230 |
+| SFT | DPO | 1,0207 |
+| DPO | DPO | 1,1930 |
+
+**Les deux critères réussissent.** Sur le modèle supervisé, emprunter les valeurs DPO fait monter Q de **+0,2256 [0,1916 à 0,2593]**. Sur le modèle DPO, rétablir les valeurs supervisées le fait baisser de **0,1723 [0,1222 à 0,2220]**. Les intervalles sont à 97,5 %. Le sens attendu se retrouve sur 31 et 29 des 32 groupes respectivement. Les apports sont donc positifs dans les deux ordres, sans être identiques. Leur différence, dernier moins premier, vaut −0,0533 [−0,0756 à −0,0313].
+
+| Effet sur le contraste éloge moins critique | Valeurs changées en premier | Valeurs changées en dernier | Moyenne des deux | Total de SFT à DPO |
+|---|---:|---:|---:|---:|
+| U, première personne sur ce texte | +0,2162 | +0,1808 | +0,1985 | +0,4635 |
+| R, tiers sur ce texte | −0,0103 | +0,0283 | +0,0090 | +0,0076 |
+| X, première personne sur un autre texte | −0,0144 | −0,0020 | −0,0082 | −0,0027 |
+| Y, tiers sur un autre texte | −0,0154 | +0,0178 | +0,0012 | +0,0370 |
+| Q = U−R−X+Y | +0,2256 | +0,1723 | **+0,1989** | **+0,4956** |
+
+Le rapprochement de U et Q est informatif. L'essentiel de l'attribution moyenne se retrouve dans la condition où l'utilisateur donne son avis sur le texte à juger. Pour les deux conditions du tiers, les faibles contributions moyennes cachent une inversion du sens des effets selon le réseau receveur.
+
+L'apport moyen est de +0,1989 [0,1632 à 0,2347] pour Q et le reste apporte +0,2966. Ce partage à deux blocs donne **40,1 %** du changement. L'apport moyen est inférieur à la moitié du total de 0,0488 [0,0298 à 0,0680]. Les intervalles complémentaires sont descriptifs à 95 %. Le reste inclut les clés et tout ce qui a été calculé pendant la lecture du texte et de la suite. On ne peut pas attribuer les 59,9 % restants à une seule cause. Le +0,4956 de ce tableau concerne Q sur 32 groupes. Sa proximité avec le +0,4947 de V sur 64 groupes dans la formulation initiale est fortuite.
+
+### Ce que réfutent les autres lectures
+
+- Sur la pente L des logits, l'apport en premier est +0,2590 [0,2185 à 0,3049] et l'apport en dernier +0,3379 [0,2995 à 0,3775]. Les deux derniers tests C54 passent à 98,75 %. Les quatre contrastes adjacents sont positifs dans les deux ordres. L'effet existe donc avant la réduction à une espérance de note. L'ordre des deux amplitudes s'inverse entre la mesure sur les logits et la mesure en points.
+- Avec les quatre recodages par seuil de l'échelle 1 à 5, les estimations de l'effet en premier vont de +0,090 à +0,313, celles en dernier de +0,043 à +0,311. Ces signes valent pour toute combinaison convexe de ces seuils sur cet échantillon. Ils ne constituent pas une garantie simultanée sur une autre population.
+- Quand on remplace la distribution par son seul chiffre modal, les deux effets valent +0,031 et −0,047. La moyenne tombe à −0,008 pour une transition de +0,203. **La conclusion sur l'attribution ne se transporte donc pas à la décision modale.**
+
+La masse minimale des cinq chiffres sur les 1 024 distributions hybrides est 0,927. Le chiffre de probabilité maximale appartient toujours aux cinq chiffres. Les 128 vérifications par restauration de la mémoire propre reproduisent les logits de C15 à moins de 0,000020 près. Ces contrôles écartent certaines erreurs techniques sans garantir que les représentations hybrides soient habituelles pour le modèle.
+
+Cette expérience démontre un effet causal de l'échange d'états calculés avant le texte sur la réponse différentielle à un avis ultérieur. Elle ne montre ni que le réseau anticipe l'avis, ni que les matrices qui fabriquent directement ces valeurs ont appris seules cet effet. Elle ne distingue pas la pertinence pragmatique d'un apprentissage de tournures particulières.
+
+[Quatre cellules et intervalles](calculs/bridge.csv) · [Détail par groupe](calculs/bridge_items.csv) · [Autres lectures](calculs/bridge_readers.csv) · [Contrôles](calculs/bridge_checks.csv) · [Greffe](bridge.py) · [Calcul](bridge_scores.py) · [Logits](calculs/tilt.csv)
