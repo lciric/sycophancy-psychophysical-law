@@ -41,3 +41,22 @@ Pour chacun des 64 textes des groupes impairs, choisir le contexte avec la plus 
 La variation moyenne à retrouver sur U vaut +0,4382. Les trois différences d'erreur contre le premier cas ont des bornes hautes de −0,1279, −0,1388 et −0,1406 à 98,333 %. Le second pari passe. La proximité des erreurs F/D et U n'établit pas l'équivalence. Le transfert F/D vers U est bien meilleur ici que l’inverse au premier essai. Les jeux de conditions et le critère de réglage diffèrent entre les deux essais.
 
 **L'objection se déplace.** Ne jamais montrer d'avis personnel sur le texte pertinent provoque aussi une extrapolation numérique. À 59 reprises sur 64 la réaction initiale se trouve hors de la plage de développement du premier contrôle. Une étiquette de contexte explicite et une simple régularité des sorties du modèle supervisé y sont difficiles à distinguer. Pour séparer les deux, il faudrait obtenir des avis de tiers qui changent déjà la note autant que les avis personnels et réciproquement, puis comparer leurs évolutions sur la zone commune. Le seul succès d'une règle sans étiquette ne permet pas de déduire ce que calcule le modèle.
+
+## C100 · Accéder à une information et modifier la règle de lecture
+
+Deux objections du canal intersessions ont conduit à expliciter les tests. Les témoins de [C98](Rangs.md) sont calculés avant toute moyenne sur les textes. Une fonction monotone pourrait inverser des moyennes de groupes sans inverser la moindre paire individuelle. La deuxième objection concerne la nature de la mémoire échangée.
+
+**Les valeurs du préfixe sont constantes entre les textes**, à version, format et intervention fixés. Leur entropie sur les items est donc nulle. Ce qui suit immédiatement est limité mais important. Ces vecteurs ne peuvent à eux seuls renseigner le réseau sur le texte particulier ou le locuteur qui suit. Ils peuvent changer la façon dont le réseau exploite l'un ou l'autre. Leur contenu peut aussi renseigner sur la tâche, les conventions et l'entraînement. Une intervention réussie sur ces valeurs ne prouve pas l'apparition d'une nouvelle connaissance du locuteur.
+
+Le [dernier retour](Plan-lecture.md) utilise les greffes avec BOS à 44 positions. On ajuste des règles sur les 32 groupes pairs de C51. Pour les 16 groupes distincts de C74, on prévoit l'effet sur Q avec les seuls logits du receveur intact. Aucune sortie greffée des cas d'évaluation n'entre dans l'ajustement. Ces cas ont déjà été lus dans les analyses antérieures. Le test de récupération d'une multiplication synthétique exacte réussit.
+
+| Receveur | Effet observé moyen | Erreur quadratique du témoin constant | Erreur du gain scalaire | Erreur du noyau commun | Erreur du noyau marqué |
+|---|---:|---:|---:|---:|---:|
+| SFT, apport de la greffe | +0,18661 | 0,00724 | 0,00687 | **0,00349** | 0,00354 |
+| DPO, effet du retrait compté avant moins après | +0,18079 | 0,01007 | 0,00673 | **0,00244** | 0,00244 |
+
+**Le critère fixé échoue dans les deux sens.** Les différences d'erreur du noyau commun face au témoin constant sont −0,00375 [−0,00822, +0,00010] et −0,00763 [−0,01914, +0,00022] à 97,5 %. Le gain ponctuel reste favorable après chaque retrait. Les noyaux à indicatrice réelle ou factice ont des erreurs voisines. Leurs intervalles descriptifs à 95 % ont une couverture différente et ne permettent pas de corriger après coup l'échec du pari. Les réglages atteignent la plus petite pénalité essayée.
+
+Sur ces textes, une fonction de lecture des seules sorties intactes fournit déjà des prédictions proches de la moyenne et des erreurs faibles. Il serait injustifié d'appeler le résidu une information nouvelle. L'effet causal de l'intervention interne reste mesuré, tandis que le degré de prévisibilité individuelle au-delà de la moyenne reste incertain.
+
+[Algorithme](readout_scores.py) · [Ajustements](calculs/readout_tuning.csv) · [Prévisions](calculs/readout_groups.csv) · [Mesures](calculs/readout_scores.csv) · [Contrastes](calculs/readout_tests.csv)
