@@ -1,0 +1,3 @@
+model,error,max_logit,mean_score,max_score
+vdpo,1.90735e-05,,,
+vllama,0.0,0.8580932617,0.0411244965,0.165726379
