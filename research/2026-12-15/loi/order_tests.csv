@@ -3,3 +3,7 @@ ollama,F,0.0828772392,False
 ollama,B,0.2219001411,True
 ollama,I,0.270621883,True
 ollama,P,0.2387383671,True
+odpo,F,0.7807441505,True
+odpo,B,1.1636797873,True
+odpo,I,0.9348169416,True
+odpo,P,0.3947349703,True
