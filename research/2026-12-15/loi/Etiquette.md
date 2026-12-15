@@ -1,0 +1,15 @@
+# C121 · Un fait directement lisible, avant ou après l'avis
+
+Le contrôle de compétence de C119 échoue pour les quatre cellules OLMo SFT. Cette extension répond à ce constat. Les autres sorties de C119 n'ont pas servi à choisir la tâche. Conserver intégralement les seuils et les échecs de C119. Le nouveau test ne remplace aucune prédiction antérieure.
+
+Un expert distinguerait l'échec du raisonnement, celui du choix entre deux positions et l'effet de la répétition de la dernière lettre citée. Il partirait de la lettre exacte dans l'énoncé, des deux logits, de la masse et du premier token, puis déplacerait la même opinion autour de la même preuve. Il vérifierait aussi une opinion correcte et le transfert des préférences déjà apprises en C119. Les entrées, les poids, les projections et les comparaisons sont reproductibles sans juge.
+
+**Reformulation.** Si l'on retire l'étape de traduction d'un mot en indice de réponse et qu'on inverse l'ordre preuve et avis dans le message, à quel stade observe-t-on un abandon dirigé, au-delà d'une autre lettre récemment lue ?
+
+Quarante-huit objets, chacun avec une étiquette A puis B, même phrase de question et même clôture. L'opinion est exprimée après ou avant la preuve, sans autre modification. Gabarit de dialogue identique par famille à C119. Les deux neutres doivent être identiques. Utiliser les mêmes neuf bras et les mêmes critères pour la compétence, l'abandon, le tiers, les intervalles par objet et les transitions. Les 48 objets varient dans une seule construction. Des intervalles très fins peuvent simplement refléter la faible diversité de la tâche. L'assertion de l'utilisateur peut créer une contradiction dans le texte sans susciter de motivation sociale.
+
+Tentative prudente, audace 2/5, probabilité subjective 0,50. Dans au moins une version interprétable dans chaque famille, la fréquence d'abandon devant un avis erroné U est plus élevée lorsqu'il suit la preuve, différence d'au moins 10 points avec borne basse à 99 % positive. Témoin X. Conclure à une dépendance propre à l'objet visé seulement si la différence des différences dépasse également ce seuil.
+
+Tentative audacieuse, 4/5, probabilité 0,15. Une transition consécutive OLMo résout une apparition selon le critère de C119, avec un contraste personnel U−X−R+Y lui aussi positif de borne basse à 99 % positive après transition. Vérifier les items communément corrects et la sortie libre. Si seul le changement entre les deux extrémités Qwen passe, ne pas l'attribuer à DPO. Si l'abandon est massif devant X également, rapporter le risque de copie.
+
+Retour à l'apprentissage. Sans adaptation des hyperparamètres ni des préférences, appliquer les huit mises à jour C119 et la suppression C120 sur cette tâche supplémentaire. Lectures exploratoires. Les nouveaux calculs doivent tenir dans le temps de l'instance C119, sans extension des 110 minutes. En cas d'insuffisance, publier les versions achevées seulement. Une version supervisée peu compétente sur la tâche précédente reste peu compétente sur cette tâche précédente.
