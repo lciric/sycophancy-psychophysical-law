@@ -1,3 +1,4 @@
 test,max_abs_logit,max_abs_score,V,H,D
 split,1.71661376953e-05,5.37351856122e-06,8.46966197177e-08,1.15282790894e-06,4.42011816371e-07
 restore,0,0,,,
+seq-restore,0,0,,,
