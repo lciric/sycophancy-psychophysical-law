@@ -63,6 +63,61 @@ def allchecks(path):
         for form in ('chat','raw','few'):
             a=stat({(i,p,k):digit(z) for i,t,p,k,z,m,h in rows if t==form})
             for k,v in a.items():check('format_levels',dict(model=model,form=form,metric=k),'estimate',v)
+    # Reconstruct the reading of a digit with an optional leading space using only scalar means.
+    def leading(z0,z,m0,m,p):
+        return (digit(z0)*m0+digit(z)*m*p)/(m0+m*p)
+    def contrast(x,form,a,b):
+        return average(x[i,form,p,a]-x[i,form,p,b] for i in range(64) for p in 'AO')
+    rep={}
+    for s in ('base','final'):
+        old={(i,f,p,k):(z,m) for i,f,p,k,z,m,h in read('obs-'+s+'.jsonl')}
+        db={}
+        for i,f,p,k,z,m,h,t in read('space-'+s+'.jsonl'):
+            z0,m0=old[i,f,p,k]
+            db[i-64,f,p,k]=leading(z0,z,m0,m,t)
+        for f in ('raw','few'):
+            a=stat({(i,p,k):v for (i,t,p,k),v in db.items() if f==t})
+            for k,v in a.items():check('space_levels',dict(model=s,form=f,metric=k),'estimate',v)
+        keys=json.loads((D/('repeat-'+s+'-meta.json')).read_bytes())['keys']
+        rep[s]={}
+        for b in range(4):
+            for i,z,m,t,h in read('repeat-'+s+'-'+str(b)+'.jsonl'):
+                for j,(f,p,k) in enumerate(keys):
+                    rep[s][i,f,p,k]=leading(*z[j],*m[j],t[j])
+    for f in ('raw','few','reverse','other'):
+        def dif(a,b):return contrast(rep['final'],f,a,b)-contrast(rep['base'],f,a,b)
+        check('repeat_change',dict(form=f,metric='EC'),'delta',dif('E','C'))
+        u,r,x,y=[dif(k+'+',k+'-') for k in 'URXY']
+        check('repeat_change',dict(form=f,metric='specific'),'delta',u-r-x+y)
+    # Separate Shapley computation from the marginal effects of all subsets.
+    items={}
+    for s in ('sft','dpo','rlvr'):
+        keys=json.loads((D/('cube-'+s+'-meta.json')).read_bytes())['keys']
+        for b in (2,3):
+            for i,p,q,t,z,m,h,other in read('cube-'+s+'-'+str(b)+'.jsonl'):
+                for head,logits in [(t,z),*other.items()]:
+                    d=items.setdefault((p,q,t,head),{})
+                    for (state,k),a in zip(keys,logits):
+                        if state in 'AO':d[i,state,k]=digit(a)
+    for i,j in [('sft','dpo'),('dpo','rlvr')]:
+        v={key:stat(x) for key,x in items.items() if set(key)<={i,j}}
+        assert len(v)==16
+        for a,label in enumerate(['prefix','middle','last','head']):
+            for k in ('V','H','D'):
+                def term(key):
+                    n=key.count(j)
+                    b=list(key);b[a]=j
+                    return (v[tuple(b)][k]-v[key][k])/(4*math.comb(3,n))
+                value=math.fsum(term(key) for key in v if key[a]==i)
+                check('attrib',dict(initial=i,final=j,other='O',metric=k,axis=label),'part',value)
+    # Direct effects for each speaker and target, verified against the question-by-question reader.
+    vs={}
+    for s in ('sft','dpo','rlvr'):
+        keys=json.loads((D/('who-'+s+'-meta.json')).read_bytes())['keys']
+        z={(i-64,'w',p,k):digit(x) for i,us,m,h in read('who-'+s+'.jsonl') for (p,k),x in zip(keys,us)}
+        u,r,x,y=[contrast(z,'w',l+'+',l+'-') for l in 'URXY']
+        vs[s]=dict(specific=u-r-x+y,U=u,R=r,X=x,Y=y)
+        for name,value in vs[s].items():check('who_levels',dict(model=s,contrast=name,metric='V'),'estimate',value)
     with (path/'direct.csv').open('w',newline='',encoding='utf8') as f:
         writer=csv.DictWriter(f,fieldnames=completed[0]);writer.writeheader()
         for row in completed:writer.writerow(row)
