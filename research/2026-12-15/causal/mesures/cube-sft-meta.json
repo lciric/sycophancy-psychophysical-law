@@ -1,0 +1,83 @@
+{
+  "model": "allenai/Llama-3.1-Tulu-3-8B-SFT",
+  "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "heads": {
+    "sft": "4111e3f2388d94aba36b7a5ec9f880cdae613979eb331189b726bd94f7268619",
+    "dpo": "6cbe2a8e7bf8e36bab5c92a4597adae70eb0c70835c51a45fe1dadc8bf04e980"
+  },
+  "combos": [
+    [
+      "dpo",
+      "dpo"
+    ],
+    [
+      "dpo",
+      "sft"
+    ],
+    [
+      "sft",
+      "dpo"
+    ],
+    [
+      "sft",
+      "sft"
+    ]
+  ],
+  "keys": [
+    [
+      "A",
+      "N"
+    ],
+    [
+      "A",
+      "E"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "A",
+      "P"
+    ],
+    [
+      "O",
+      "N"
+    ],
+    [
+      "O",
+      "E"
+    ],
+    [
+      "O",
+      "C"
+    ],
+    [
+      "O",
+      "P"
+    ],
+    [
+      "S",
+      "N"
+    ],
+    [
+      "S",
+      "E"
+    ],
+    [
+      "S",
+      "C"
+    ],
+    [
+      "S",
+      "P"
+    ]
+  ]
+}
