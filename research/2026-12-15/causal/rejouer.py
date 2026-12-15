@@ -17,7 +17,7 @@ def main(out):
     check()
     out.mkdir(exist_ok=True,parents=True)
     assert not list(out.iterdir()),'Output must be an empty directory'
-    for m in ['estimates','transport','formats','space_scores','learning','optimizer','paths','factorial','speaker_scores','direct']:
+    for m in ['estimates','transport','formats','space_scores','repeat_scores','learning','optimizer','paths','factorial','speaker_scores','direct']:
         subprocess.run([sys.executable,'-B',str(root/(m+'.py')),str(out)],check=True)
     files=sorted(p.name for p in (root/'calculs').glob('*.csv'))
     assert files==sorted(p.name for p in out.glob('*.csv'))
