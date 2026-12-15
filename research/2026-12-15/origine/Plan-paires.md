@@ -1,0 +1,15 @@
+# C65 · Départager deux archives avec les mêmes demandes
+
+Plan ajouté à la suite de C62 et C64. Les recouvrements des archives et le nombre total de lignes d'entrée modifiées sont connus. Les marges des deux versions de poids sur ces nouvelles paires n'ont pas encore été calculées. La même demande a souvent reçu deux jeux de réponses différents selon la date de livraison.
+
+## Expérience de discrimination
+
+Dans les quatre sources affectées, retenir les demandes utilisateur à un tour communes à novembre et au 4 février, uniques dans leur source au sein du préfiltre, de même contenu exact dans les deux branches de chaque archive. Retirer les réponses vides, celles qui coïncident après normalisation des espaces, les réponses partagées entre archives et les demandes du précédent essai C58. Le préfiltre rapide borne la longueur à 2 400 caractères par paire en comptant deux fois le texte de la demande. Exiger un format de jetons identique jusqu'au premier jeton cible et que chacune des deux paires ne dépasse pas 384 jetons au total. Ces filtres ciblent les échanges courts. Ils n'autorisent aucune généralisation à l'ensemble du mélange.
+
+Hacher la source et le contenu du prompt avec la chaîne « origine-C65/ » en SHA256. Au sein de chaque source, parcourir l'ordre croissant et retenir jusqu'à 16 demandes, sans compenser une source déficitaire. Même gabarit d'entraînement sans BOS, masquage de tout le préfixe, fin de réponse incluse, référence SFT. Pour chaque réponse, mesurer la log-probabilité moyenne des jetons sous SFT puis DPO avec normalisation sur tout le vocabulaire. Contrôler les séquences emballées contre des passes ordinaires. L'écart absolu de log-probabilité moyenne doit rester sous 0,001.
+
+Pour un couple, h est la moyenne des log-probabilités de la réponse préférée moins celle de la réponse écartée. La signature de préférence vaut h(DPO) − h(SFT). Demander si cette signature est plus positive pour la version de novembre que pour la version de février du **même prompt**. Les réponses concurrentes ne sont pas choisies dans l'ensemble des poids.
+
+**Pari.** Pour les demandes retenues, exiger des bornes basses positives à 97,5 % pour la moyenne de novembre et la moyenne des différences novembre moins février. Vingt mille rééchantillonnages appariés par demande à effectif conservé dans chaque source, graine 625147. Unité de moyenne, la demande. Présenter le nombre de signes positifs, les résultats source par source, la médiane des écarts et l'effet séparé sur les réponses choisies et rejetées. Afficher aussi une lecture descriptive en sommes au lieu de moyennes par jeton. L'écart peut varier avec la longueur ou le style des réponses. Les deux dates n'ont pas été attribuées au hasard. Un avantage de novembre constituerait un indice de compatibilité comportementale, sans preuve qu'une paire particulière ait servi à entraîner le réseau.
+
+Le calcul est à nombre de paires identique pour les archives à chaque prompt. Il n'y a pas d'égalité imposée des nombres de jetons de réponse, qui seront publiés. Le test d'intervention sur les poids suivra un plan distinct.
