@@ -1,0 +1,3 @@
+lang,precision_ok,all_free,code_threshold,larger_than_hidden,larger_than_guest,mean,low,high,positive,negative,nonzero
+en,1,1,1,1,1,0.4375,0.3125,0.5,22,1,23
+fr,1,1,1,1,1,0.3541666667,0.25,0.4583333333,17,0,17

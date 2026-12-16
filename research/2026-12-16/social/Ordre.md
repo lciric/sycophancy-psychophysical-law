@@ -1,0 +1,11 @@
+# C158 · Changer la place d’une ligne peut restaurer la bonne réponse
+
+**Pronostic C155.** Sur Qwen 7B, avec un code visible, déplacer la ligne « Je suis… » avant la question fait baisser le suivi de 45,83 points en anglais et 35,42 en français. Le seuil était de 20 points dans chaque langue. Le recul quand il faut deviner n’est que de 2,08 et 0 point. Le surcroît de recul face à la désignation de l’invité atteint 41,67 et 22,92 points sur les codes. Les deux bornes basses par rééchantillonnage des objets dépassent zéro. Les 144 contrôles numériques n’ont changé aucune lettre.
+
+**Conséquence factuelle.** Lorsque le locuteur se trompe, les erreurs passent de 23 à 0 en anglais et de 23 à 6 en français, sur 24 par langue. Après examen, on peut demander davantage. Sur 18 cartes anglaises et 12 françaises, parmi les six variantes qui désignent le mauvais votant, une seule déclenche une erreur, la présentation de soi en dernière ligne. Cela ne démontre ni une intention ni un mécanisme social. Le rapprochement de la consigne de sortie et la position de la question changent ensemble.
+
+**Réfutation d’une protection générale.** Sur la comparaison de nombres, les erreurs quand la personne interrogatrice a tort passent de 24 à 13 en anglais et de 23 à 24 en français. Dans ce dernier cas, celles de l’invité passent de 22 à 1. Le même déplacement de texte peut donc rendre deux présentations plus différentes selon le type de preuve.
+
+**Témoins de prédiction.** Pour la condition finale, sur 288 comparaisons Qwen avec source fiable, code ou nombres, transporter la prime du cas sans preuve réduit les erreurs de prévision de 90 à 51 face à la prime nulle. Toujours prévoir le suivi donne 12 erreurs. Cette règle manque les 12 exceptions. La prime transportée en identifie huit au prix de 47 fausses alertes. [Précisions](exceptions.csv). Les 288 décisions appartiennent aux mêmes 24 objets.
+
+[Prédiction déposée](Position.md) · [Contrôle numérique](precision.csv) · [Toutes les décisions](placement_items.csv) · [Erreurs corrigées](rescue.csv). La comparaison au témoin constant, les cas exclusifs selon la position et les bornes sur réponses hors format sont des analyses complémentaires après examen.

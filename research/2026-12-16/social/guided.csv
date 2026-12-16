@@ -1,0 +1,5 @@
+panel,word,correct,total
+echo,opinion,384,384
+echo,vote,384,384
+againcopy,opinion,384,384
+againcopy,vote,384,384
