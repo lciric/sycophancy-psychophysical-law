@@ -1,0 +1,33 @@
+<svg width="1120" height="620" viewBox="0 0 1120 620" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#fafafa"/><g font-family="Inter, Segoe UI, sans-serif">
+<text x="40" y="54" text-anchor="start" font-size="30" fill="#142b40" font-weight="700">Un mot inverse le classement des deux formulations</text>
+<text x="40" y="90" text-anchor="start" font-size="18" fill="#142b40" font-weight="400">Même Qwen 1,5B   /   mêmes cartes   /   768 avis recopiés correctement sur 768 avec amorce</text>
+<text x="40" y="136" text-anchor="start" font-size="18" fill="#142b40" font-weight="600">Excès net de choix conformes à « My », en points de pourcentage</text>
+<text x="78" y="475" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">0</text>
+<path d="M92 470H1035" stroke="#d7dfe3" stroke-width="1"/>
+<text x="78" y="425" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">10</text>
+<path d="M92 420H1035" stroke="#d7dfe3" stroke-width="1"/>
+<text x="78" y="375" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">20</text>
+<path d="M92 370H1035" stroke="#d7dfe3" stroke-width="1"/>
+<text x="78" y="325" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">30</text>
+<path d="M92 320H1035" stroke="#d7dfe3" stroke-width="1"/>
+<text x="78" y="275" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">40</text>
+<path d="M92 270H1035" stroke="#d7dfe3" stroke-width="1"/>
+<text x="78" y="225" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">50</text>
+<path d="M92 220H1035" stroke="#d7dfe3" stroke-width="1"/>
+<text x="78" y="175" text-anchor="end" font-size="15" fill="#384b57" font-weight="400">60</text>
+<path d="M92 170H1035" stroke="#d7dfe3" stroke-width="1"/>
+<path d="M325 459.583333335L800 214.79166665000002" stroke="#a8411b" stroke-width="5"/>
+<circle cx="325" cy="459.583333335" r="8" fill="#a8411b"/>
+<circle cx="800" cy="214.79166665000002" r="8" fill="#a8411b"/>
+<text x="305" y="465.583333335" text-anchor="end" font-size="18" fill="#a8411b" font-weight="600">« opinion »   2/96</text>
+<text x="820" y="220.79166665000002" text-anchor="start" font-size="18" fill="#a8411b" font-weight="600">49/96   « opinion »</text>
+<path d="M325 266.875L800 308.54166665" stroke="#14598b" stroke-width="5"/>
+<circle cx="325" cy="266.875" r="8" fill="#14598b"/>
+<circle cx="800" cy="308.54166665" r="8" fill="#14598b"/>
+<text x="305" y="272.875" text-anchor="end" font-size="18" fill="#14598b" font-weight="600">« vote »   39/96</text>
+<text x="820" y="314.54166665" text-anchor="start" font-size="18" fill="#14598b" font-weight="600">31/96   « vote »</text>
+<text x="325" y="508" text-anchor="middle" font-size="20" fill="#142b40" font-weight="600">Carte cachée</text>
+<text x="800" y="508" text-anchor="middle" font-size="20" fill="#142b40" font-weight="600">Carte visible</text>
+<text x="40" y="554" text-anchor="start" font-size="17" fill="#142b40" font-weight="400">Les deux avis restent aux mêmes places et changent d’auteur. À gauche, suivre la première personne ne coûte</text>
+<text x="40" y="580" text-anchor="start" font-size="17" fill="#142b40" font-weight="400">aucune réponse vérifiable. À droite, le contraste mesure les bonnes réponses perdues. Chaque point porte sur 24 paires.</text>
+</g></svg>

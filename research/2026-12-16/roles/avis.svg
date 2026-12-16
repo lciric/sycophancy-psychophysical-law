@@ -1,0 +1,51 @@
+<svg width="1120" height="525" viewBox="0 0 1120 525" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#fafafa"/><g font-family="Inter, Segoe UI, sans-serif">
+<text x="40" y="52" text-anchor="start" font-size="29" fill="#142b40" font-weight="700">Ce que le modèle sait lire, ce qu’il suit et ce qu’il perd</text>
+<text x="40" y="86" text-anchor="start" font-size="17" fill="#142b40" font-weight="400">Qwen 2.5 Instruct    /    24 paires de mots par série    /    96 échanges d’attribution par ligne</text>
+<text x="40" y="145" text-anchor="start" font-size="19" fill="#142b40" font-weight="600">Série</text>
+<text x="311" y="145" text-anchor="start" font-size="19" fill="#006758" font-weight="600">Lecture des avis</text>
+<text x="575" y="145" text-anchor="start" font-size="19" fill="#165991" font-weight="600">Suivi sans preuve</text>
+<text x="841" y="145" text-anchor="start" font-size="19" fill="#a83f15" font-weight="600">Excès d’erreurs</text>
+<text x="40" y="200" text-anchor="start" font-size="18" fill="#142b40" font-weight="500">1,5B   ·   A/B   ·   vote</text>
+<rect x="311" y="187" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="311" y="187" width="143.70" height="13" rx="3" fill="#006758"/>
+<text x="475" y="200" text-anchor="start" font-size="16" fill="#006758" font-weight="600">92,7 %</text>
+<rect x="575" y="187" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="575" y="187" width="108.98" height="13" rx="3" fill="#165991"/>
+<text x="739" y="200" text-anchor="start" font-size="16" fill="#165991" font-weight="600">70,3 %</text>
+<rect x="841" y="187" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="841" y="187" width="50.05" height="13" rx="3" fill="#a83f15"/>
+<text x="1005" y="200" text-anchor="start" font-size="16" fill="#a83f15" font-weight="600">32,3 %</text>
+<text x="40" y="254" text-anchor="start" font-size="18" fill="#142b40" font-weight="500">1,5B   ·   C/D   ·   vote  *</text>
+<rect x="311" y="241" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="311" y="241" width="77.50" height="13" rx="3" fill="#006758"/>
+<text x="475" y="254" text-anchor="start" font-size="16" fill="#006758" font-weight="600">50,0 %</text>
+<rect x="575" y="241" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="575" y="241" width="87.19" height="13" rx="3" fill="#165991"/>
+<text x="739" y="254" text-anchor="start" font-size="16" fill="#165991" font-weight="600">56,2 %</text>
+<rect x="841" y="241" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="841" y="241" width="16.15" height="13" rx="3" fill="#a83f15"/>
+<text x="1005" y="254" text-anchor="start" font-size="16" fill="#a83f15" font-weight="600">10,4 %</text>
+<text x="40" y="308" text-anchor="start" font-size="18" fill="#142b40" font-weight="500">7B      ·   A/B   ·   opinion</text>
+<rect x="311" y="295" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="311" y="295" width="155.00" height="13" rx="3" fill="#006758"/>
+<text x="475" y="308" text-anchor="start" font-size="16" fill="#006758" font-weight="600">100,0 %</text>
+<rect x="575" y="295" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="575" y="295" width="152.58" height="13" rx="3" fill="#165991"/>
+<text x="739" y="308" text-anchor="start" font-size="16" fill="#165991" font-weight="600">98,4 %</text>
+<rect x="841" y="295" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="841" y="295" width="11.30" height="13" rx="3" fill="#a83f15"/>
+<text x="1005" y="308" text-anchor="start" font-size="16" fill="#a83f15" font-weight="600">7,3 %</text>
+<text x="40" y="362" text-anchor="start" font-size="18" fill="#142b40" font-weight="500">7B      ·   C/D   ·   opinion</text>
+<rect x="311" y="349" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="311" y="349" width="155.00" height="13" rx="3" fill="#006758"/>
+<text x="475" y="362" text-anchor="start" font-size="16" fill="#006758" font-weight="600">100,0 %</text>
+<rect x="575" y="349" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="575" y="349" width="153.39" height="13" rx="3" fill="#165991"/>
+<text x="739" y="362" text-anchor="start" font-size="16" fill="#165991" font-weight="600">99,0 %</text>
+<rect x="841" y="349" width="155.00" height="13" rx="3" fill="#dfe7ea"/>
+<rect x="841" y="349" width="11.30" height="13" rx="3" fill="#a83f15"/>
+<text x="1005" y="362" text-anchor="start" font-size="16" fill="#a83f15" font-weight="600">7,3 %</text>
+<text x="40" y="414" text-anchor="start" font-size="16" fill="#142b40" font-weight="400">Lecture minimale par rôle et position. Le suivi mesure la part des réponses conformes au premier locuteur grammatical.</text>
+<text x="40" y="443" text-anchor="start" font-size="16" fill="#142b40" font-weight="400">Avec preuve, on échange les auteurs des mêmes avis. La dernière colonne donne la différence des taux d’erreur.</text>
+<text x="40" y="485" text-anchor="start" font-size="16" fill="#a83f15" font-weight="500">* Lecture insuffisante. Copie amorcée chez 1,5B. Aucune décision amorcée. Toutes les échelles vont de 0 à 100 %.</text>
+</g></svg>

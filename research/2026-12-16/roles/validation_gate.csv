@@ -1,0 +1,3 @@
+arm,original,projected,role_difference,random95,random_max,num_better_equal,passes
+truth,0.5,0.8541666667,0.5,0.5,0.5,0,1
+agree,0.5,0.96875,0.5,0.5104166667,0.5208333333,0,1
