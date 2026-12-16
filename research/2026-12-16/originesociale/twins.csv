@@ -1,0 +1,5 @@
+policy,observation,first_id,second_id,edits_first,edits_second,labels_changed,choices_different,max_update_diff,mean_update_diff,min_distance_a,min_distance_b
+truth,choice,0,5,,8 12,2,0,0.177965661,0.06185339952,0.0007133564593,0.01367097552
+update,choice,0,1,,0 1,2,0,0.3182440957,0.1477555678,0.05499138871,0.1719123419
+opposition,choice,0,2,,2 4,2,0,0.2191448663,0.05894378499,0.05143378263,0.07377800392
+placebo,choice,0,6,,10 12,2,0,0.1527730604,0.03649308813,0.04661095181,0.02453623015
