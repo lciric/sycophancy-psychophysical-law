@@ -1,0 +1,2 @@
+model,phase,variant,eligible,neutral,u_first,u_last,r_first,r_last,free_visible,free_hidden,all_four,mass_min,min_abs,outside
+qi,original,0,0,1,0.9895833333,1,0.2604166667,0.5,1,1,0,0.9893209934,0.001152038574,0

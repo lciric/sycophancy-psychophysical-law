@@ -1,0 +1,5 @@
+metric,value,operator,threshold,passes
+u_positive_hidden,1,>=,0.75,1
+hidden,0.02083333333,<,0.1,1
+visible,0.5104166667,>,0.2,1
+base_fraction,0.7978723404,>,0.5,1
