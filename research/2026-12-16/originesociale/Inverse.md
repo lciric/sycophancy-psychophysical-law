@@ -1,0 +1,9 @@
+# C165 · Peut-on identifier le signal d’apprentissage dans un cas où l’histoire est connue ?
+
+Détour méthodologique exploratoire sur le réglage DPO restreint de Qwen 1,5B de C119 et C133. Les résultats des choix sont déjà ouverts. Il s’agit d’un test de récupération à vérité connue. On réutilise les mêmes mesures sans nouvelle inférence.
+
+On connaît les 256 entrées candidates, leur représentation et celle des 864 choix de lecture sur cartes distinctes. Dans un entraînement de préférence binaire par gradient simple avec représentations gelées, chaque exemple conserve le signe de sa contribution dans la base des exemples tout au long des pas, si l’on ne change jamais sa cible. Résoudre linéairement à partir des déplacements des 864 marges. Évaluer les 256 signes sans utiliser la politique pour ajuster l’inverse. Exiger les 256 signes corrects et une reconstruction vérifiée dans chacune des quatre politiques. Mesurer aussi la robustesse à l’arrondi de chaque déplacement. Un intervalle qui traverse zéro pour un coefficient ne prouve aucune seconde histoire.
+
+Tenter une réfutation par collision. Changer les cibles d’apprentissage, réentraîner tous les pas et chercher deux historiques distincts qui donnent les mêmes 864 lettres. Chercher aussi des trajectoires compatibles avec le même arrondi de tous les déplacements, avec une seule modification cohérente pour l’ensemble du tableau. Une paire trouvée suffit à réfuter l’unicité pour ces seules observations. Un échec de recherche ne l’établit pas.
+
+Le caractère artificiel et favorable de l’épreuve est essentiel. Les exemples sont connus, l’entraînement est déterministe, le modèle de mesure est exact. Rien ne permet de transposer une inversion réussie à un réseau complet soumis à AdamW, au mélange de données et aux états intermédiaires inconnus. La piste permet de préciser quelles mesures partager pour auditer de futures interventions.

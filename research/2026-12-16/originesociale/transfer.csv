@@ -1,0 +1,7 @@
+start,end,rule,shared,first_hits,last_hits,first_only,second_only,same_switch_direction
+original,their,single,42,39,39,0,30,42
+original,their,three,42,38,38,0,30,42
+their,answer,single,42,39,9,30,17,42
+their,answer,three,42,39,9,30,17,42
+original,answer,single,20,20,6,22,39,20
+original,answer,three,20,20,6,22,39,20

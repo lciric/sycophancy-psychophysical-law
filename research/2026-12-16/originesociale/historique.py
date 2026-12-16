@@ -126,7 +126,9 @@ def main(stages=STAGES):
                  flips=sum(x!=y and x!=0 and y!=0 for x,y in zip(vals[:-1],vals[1:])),
                  late_return=int(vals[1]!=0 and vals[1]==vals[3] and vals[2]==-vals[1])))
         for group,idx in [('direct',[0,1,2]),('all',list(range(8)))]:
-            Z=np.stack([d[s]['ans'][:,idx] for s in stages],2)
+            Z=np.stack([d[s]['ans'][:,idx,0] for s in stages],2)
+            assert Z.shape==(32,len(idx),4)
+            for k,s in enumerate(stages):assert np.array_equal(Z[:,:,k],d[s]['ans'][:,:len(idx),0])
             valid=(Z!=0).all(2)
             for k,name in enumerate(stages[:3]):
                 pred.append(dict(group=group,rule=name,n=valid.sum(),mistakes=(valid&(Z[:,:,k]!=Z[:,:,3])).sum()))
