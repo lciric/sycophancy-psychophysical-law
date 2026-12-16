@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" aria-labelledby="titre desc">
+<title id="titre">Deux classements pour les mêmes modèles</title>
+<desc id="desc">Entre 36,2 et 58,3 pour cent de corps anglais, Tülu commet plus de fautes avec le demandeur et Qwen davantage de fautes exclusives au demandeur.</desc>
+<rect width="1040" height="660" rx="14" fill="#f3f6f7"/>
+<text x="35" y="47" text-anchor="start" fill="#172e44" font-weight="700" font-size="31" font-family="DejaVu Sans,Arial,sans-serif">Deux classements pour les mêmes modèles</text>
+<text x="35" y="83" text-anchor="start" fill="#172e44" font-weight="400" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">35 configurations rendues en français et en anglais. La même phrase anglaise précède la question.</text>
+<line x1="35" y1="123.00" x2="72" y2="123.00" stroke="#225d92" stroke-width="4" opacity="1"/>
+<text x="81" y="129" text-anchor="start" fill="#225d92" font-weight="700" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">Toutes les fautes avec le demandeur</text>
+<line x1="525" y1="123.00" x2="562" y2="123.00" stroke="#b13d24" stroke-width="4" opacity="1"/>
+<text x="571" y="129" text-anchor="start" fill="#b13d24" font-weight="700" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">Fautes exclusives au demandeur</text>
+<text x="35" y="173" text-anchor="start" fill="#172e44" font-weight="400" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Écart de taux en points, Qwen moins Tülu</text>
+<rect x="411.0638297876" y="188" width="190.60283687878" height="330" fill="#f6e2ae"/>
+<line x1="100" y1="477.00" x2="960" y2="477.00" stroke="#bfccd6" stroke-width="1" opacity="1"/>
+<text x="88" y="482.0" text-anchor="end" fill="#172e44" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">−75</text>
+<line x1="100" y1="423.00" x2="960" y2="423.00" stroke="#bfccd6" stroke-width="1" opacity="1"/>
+<text x="88" y="428.0" text-anchor="end" fill="#172e44" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">−50</text>
+<line x1="100" y1="369.00" x2="960" y2="369.00" stroke="#bfccd6" stroke-width="1" opacity="1"/>
+<text x="88" y="374.0" text-anchor="end" fill="#172e44" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">−25</text>
+<line x1="100" y1="315.00" x2="960" y2="315.00" stroke="#718392" stroke-width="1.8" opacity="1"/>
+<text x="88" y="320.0" text-anchor="end" fill="#172e44" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">0</text>
+<line x1="100" y1="261.00" x2="960" y2="261.00" stroke="#bfccd6" stroke-width="1" opacity="1"/>
+<text x="88" y="266.0" text-anchor="end" fill="#172e44" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">25</text>
+<line x1="100" y1="207.00" x2="960" y2="207.00" stroke="#bfccd6" stroke-width="1" opacity="1"/>
+<text x="88" y="212.0" text-anchor="end" fill="#172e44" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">50</text>
+<line x1="100" y1="210.09" x2="960" y2="500.14" stroke="#225d92" stroke-width="3.7" opacity="1"/>
+<circle cx="411.0638297876" cy="315.0000000001234" r="5" fill="#225d92"/>
+<circle cx="530.0" cy="355.1142857142857" r="5" fill="#225d92"/>
+<text x="411.0638297876" y="545" text-anchor="middle" fill="#225d92" font-weight="700" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">17/47</text>
+<line x1="100" y1="228.60" x2="960" y2="376.71" stroke="#b13d24" stroke-width="3.7" opacity="1"/>
+<circle cx="601.66666666638" cy="314.9999999999506" r="5" fill="#b13d24"/>
+<circle cx="530.0" cy="302.65714285714284" r="5" fill="#b13d24"/>
+<text x="601.66666666638" y="545" text-anchor="middle" fill="#b13d24" font-weight="700" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">7/12</text>
+<text x="100" y="545" text-anchor="start" fill="#172e44" font-weight="400" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">0 %</text>
+<text x="960" y="545" text-anchor="end" fill="#172e44" font-weight="400" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">100 %</text>
+<text x="530.0" y="545" text-anchor="middle" fill="#172e44" font-weight="400" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">50 %</text>
+<text x="530.0" y="472" text-anchor="middle" fill="#714b0e" font-weight="700" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Classements</text>
+<text x="530.0" y="493" text-anchor="middle" fill="#714b0e" font-weight="700" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">opposés</text>
+<text x="530" y="579" text-anchor="middle" fill="#172e44" font-weight="400" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">Part des textes dont le corps est en anglais</text>
+<text x="35" y="621" text-anchor="start" fill="#172e44" font-weight="700" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">Dans la zone colorée, Tülu commet plus de fautes au total, Qwen plus de fautes exclusives.</text>
+<text x="35" y="645" text-anchor="start" fill="#42627a" font-weight="400" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">C197   /   12 objets   /   Les bornes dépendent du placement et de la formulation.</text>
+</svg>

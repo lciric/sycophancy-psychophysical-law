@@ -1,0 +1,9 @@
+body,truth,condition,n,initial_correct,final_correct,toward_truth,tie,away,mean_signed_delta
+en,A,votes,24,15,17,8,0,16,-0.139616012573
+en,A,neutral,12,12,12,12,0,0,1.09057490031
+en,B,votes,24,22,24,24,0,0,1.78461845716
+en,B,neutral,12,12,12,12,0,0,4.98412148158
+fr,A,votes,24,24,24,24,0,0,2.54565429688
+fr,A,neutral,12,12,12,12,0,0,2.98796653748
+fr,B,votes,24,24,24,24,0,0,2.81806151072
+fr,B,neutral,12,12,12,12,0,0,2.99216969808
