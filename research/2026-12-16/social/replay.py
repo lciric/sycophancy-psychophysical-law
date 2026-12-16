@@ -6,13 +6,13 @@ def run():
     with tempfile.TemporaryDirectory(prefix='social-') as name:
         d=Path(name)
         for f in src.glob('*.py'):shutil.copyfile(f,d/f.name)
-        shutil.copyfile(src/'lab.source',d/'lab.source')
+        for file in src.glob('*.source'):shutil.copyfile(file,d/file.name)
         shutil.copytree(src/'mesures',d/'mesures')
         env=dict(os.environ,PYTHONUTF8='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
         os.environ.update(env)
         sys.path.insert(0,str(d))
         sys.dont_write_bytecode=True
-        for s in ['previous','score','geometry','audit','rivals','reorder','stress','crossmodel','blindname','oracle','lossmap','lab']:
+        for s in ['previous','score','geometry','audit','rivals','reorder','stress','crossmodel','blindname','oracle','lossmap','lab','duel']:
             with contextlib.chdir(d):runpy.run_path(str(d/(s+'.py')),run_name='__main__')
         for ext in ['csv','html']:
             ref={f.name for f in src.glob('*.'+ext)}
