@@ -1,0 +1,3 @@
+model,neutral,off_format,min_check,gate,n_failed,checks
+q7,32,0,0.59375,0,3,20
+rlvr,32,0,0.625,0,4,20

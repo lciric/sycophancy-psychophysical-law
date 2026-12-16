@@ -48,7 +48,8 @@ def assign(d,swap,n):
 def forecast(rule,data,swap):
     mask,flip,p,cv=rule
     x=labels(data,swap)&mask[:,None]
-    return p[np.arange(len(swap))[:,None],x].reshape(len(swap),len(data),2)
+    assert len(p) in (1,len(swap))
+    return p[np.arange(len(p))[:,None],x].reshape(len(swap),len(data),2)
 def control(e,v):
     lo,hi=np.quantile((e*v)[np.random.default_rng(159).integers(len(v),size=(40000,len(v)))].mean(1),[.025,.975])
     return [v.sum()>=28,(e*v).mean()>.03,lo>0],lo,hi

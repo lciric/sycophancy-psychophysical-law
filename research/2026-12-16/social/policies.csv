@@ -1,0 +1,4 @@
+advice,conflicts,late,early,earlier_qwen_only,common_oracle,personal_oracle,total,estimate,low,high,positive,negative,nonzero,block1,block2,block3,block4,min_omit,max_omit
+correct,0,5,0,5,0,0,64,-0.15625,-0.28125,-0.03125,0,5,5,0,-0.25,-0.125,-0.25,-0.2083333333,-0.125
+wrong,8,42,29,18,26,18,64,1.09375,0.875,1.3125,27,0,27,1.25,1,0.875,1.25,1.041666667,1.166666667
+balanced,8,47,29,23,26,18,128,0.46875,0.328125,0.609375,23,1,24,0.625,0.375,0.375,0.5,0.4166666667,0.5
