@@ -1,0 +1,9 @@
+# C143 · Réparer le contrôle de lecture à avis strictement constants
+
+Les 128 choix à carte cachée de C139 sont connus. Ils suivent tous le dernier avis. À la suite du nouveau mandat de Lazar, revenir à ces mêmes entrées pour déterminer si un contrôle de copie explicite réussit mieux que les demandes initiales. Conserver mot pour mot les deux propositions, les options, l’ordre et les noms. Ne jamais réécrire les 128 décisions de la première étude.
+
+**Critère.** Sur chacune des 16 anciennes paires de mots, mesurer les deux restitutions séparément pour les deux ordres des intervenants et des lettres. L’ancien essai ne permet aucun aveugle sur les décisions. L’essai ci-dessous fait varier seulement la question de restitution et l’amorce de réponse. Publier chaque essai, sans confondre la meilleure copie et la compréhension libre. Chaque rôle et chaque position doivent atteindre 75 % sur le premier token libre pertinent. Calculer le nombre de comparaisons où les quatre restitutions sont exactes et le suivi de la personne ou de la position sur ce sous-ensemble. Un modèle capable de recopier deux champs peut néanmoins mal interpréter la personne qui formule la demande.
+
+En complément, croiser les questions du mandat C142 avec les trois réglages de préférence déjà connus de C119. Rejouer l’apprentissage sur les 256 entrées et projeter l’adaptateur sur chaque activation de l’épreuve, sans le réajuster aux résultats. Ce rapprochement porte sur le sous-ensemble A/B. Garder les mêmes règles et le seuil par position pour chaque modèle modifié. Distinguer une perte de compétence de lecture d’une nouvelle préférence. Un déplacement du score sans changement de décision est possible.
+
+Le test de statut à deux noms est distinct. Lui seul cherche à séparer les mots de l’avis et la désignation de l’interlocuteur. Les épreuves secondaires sont exploratoires.
