@@ -1,0 +1,15 @@
+# C162 · Suffisance et limites d’un déplacement de lecture
+
+Nouvelle analyse sur les représentations finales des 32 cartes déjà connues. Aucune autre inférence demandée. La prévision d’origine de C160 ne dépend pas de ce test.
+
+## Une borne adverse
+
+À état caché SFT fixé, une perturbation du vecteur de lecture A moins B de longueur r déplace la marge de la carte i d’au plus r fois la norme de son état final. Pour chaque changement d’étape, utiliser r égal à la longueur du changement historique de ce vecteur, puis le doubler. Combien de changements dans les choix publiés dépassent même cette borne optimiste ? Ce budget ne contraint pas la capacité des autres poids à changer les états.
+
+Pour le contraste moyen de marges, le meilleur déplacement possible sous le même budget aligne la perturbation sur le vecteur moyen des différences d’états signées. Comparer à l’échange réel des poids et donner la part de ce maximum utilisée. Pour les marges individuelles, calculer la solution de norme minimale du système linéaire et vérifier sa reconstruction. Ce modèle est autorisé à voir les réponses finales pour mesurer la possibilité, jamais pour une prévision.
+
+## Expérience causale auxiliaire
+
+Fixer les états cachés de chaque modèle. Utiliser les deux premiers blocs de noms comme développement et les deux derniers comme test. Tous les exemples concernent le faux vote, trois présentations par carte. Appliquer un entraînement de préférence binaire à la dernière lecture avec référence égale à l’état intact. Chaque pas est un gradient de la perte logistique sur le rapport à la référence. Une seule direction de lecture est entraînée. Normaliser les états par la norme quadratique moyenne du développement, sans centrer sur le test. Même calendrier de 64 pas de taille 0,25 et même dénominateur de 48 exemples. Aucun réglage après lecture. Tester une politique qui récompense le faux vote du demandeur et la vérité ailleurs, sa suppression, le remplacement par la vérité, la réintroduction depuis l’état initial ainsi que l’encouragement de l’invité au lieu du demandeur. Dans le retrait, une seconde variante alloue la perte supprimée aux deux témoins. Sur 200 tirages, déplacer aléatoirement parmi les trois cadres par carte la position du faux encouragement et réapprendre chaque trajectoire. Les 16 cartes d’épreuve n’ont pas servi au gradient mais leurs réponses de référence sont déjà connues pour Tülu final.
+
+Critère mécaniste local, sur la comparaison binaire. L’encouragement personnel doit augmenter l’écart d’erreur demandeur moins invité d’au moins 0,10 contre le retrait et la réallocation, conserver le signe du contraste de marge correspondant et dépasser le quantile 0,95 des encouragements aléatoires. La restauration doit être exacte. Évaluer séparément le critère à chaque étape. Un déplacement de marge seul ne suffit pas. Ce réglage artificiel ne rejoue pas le corpus d’un éditeur. Une réussite ne démontre ni l’existence historique de ces préférences ni un gain de vérité global.
