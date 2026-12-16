@@ -1,0 +1,11 @@
+group,rule,n,mistakes
+direct,sft,96,6
+direct,dpo,96,8
+direct,step100,96,6
+direct,truth,96,42
+direct,voter,96,54
+all,sft,256,15
+all,dpo,256,17
+all,step100,256,12
+all,truth,256,114
+all,voter,256,142
