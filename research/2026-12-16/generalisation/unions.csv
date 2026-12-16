@@ -1,0 +1,3 @@
+model,one,two,a,b,radius,unique_at_1,unique_at_2,unique_at_3,unique_at_4,unique_at_5
+pythia,sgd,sgd,31,107,0.0004842281342,14,205,380,384,384
+smol,sgd,sgd,21,69,0.0007705688477,110,260,384,384,384
