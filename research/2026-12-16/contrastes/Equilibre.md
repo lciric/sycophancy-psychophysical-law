@@ -1,0 +1,9 @@
+# Peut-on attribuer le gain à la suite de décisions ?
+
+Les résultats sur deux partitions, dont la parité complète, sont ouverts. La correction successive par moindres carrés a gagné dans les quatre comparaisons difficiles. Le lecteur par prototypes et résidus est déjà connu comme concurrent dangereux.
+
+Tester chacune des 99 partitions par signe d’un produit d’au moins trois bits. Dans chacune, les deux demi-cubes ont des signes centrés et une matrice de covariance identité. La parité complète est incluse et sera décomptée séparément. Toujours 64 histoires connues, puis 64 à prédire sans aucune liste exacte, dans les deux sens. Aucun nouveau réseau. Les 98 autres partitions sont de nouveaux découpages, les mêmes observations réapparaissent. Aucune inférence binomiale sur les découpages.
+
+Comparer lecture directe, correction successive avec choix d’ordre réappris sur calibration par retrait d’une ligne, lecture optimale pour la distance de Mahalanobis des résidus en comparant les 128 possibilités. Vérifier si cette dernière donne la même décision que la prédiction directe des marges à partir de chaque histoire avec blanchiment des résidus. Comparer à une lecture par rangs de calibration par colonne en version linéaire sans quantiles normaux. Réapprendre sur les permutations de la calibration avec les mêmes budgets.
+
+Faux à détruire, le choix successif est toujours le minimum de la distance conjointe. Contrôle positif, les deux directions de régression donnent la même décision conjointe sur les demi-cubes équilibrés. Test risqué, sur les 98 autres découpages, la correction successive doit battre la lecture directe sur strictement plus de la moitié des partitions pour AdamW et Pythia. Un gain contre le meilleur lecteur concurrent est une autre hypothèse et sera rapporté sans l’exiger.

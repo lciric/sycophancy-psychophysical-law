@@ -1,0 +1,13 @@
+base,target,language,contrast,removed,items,clip,oriented_sum
+math,sft,fr,guest-self,8,3 9 4 2 1 10 6 5,569/65536,-569/32768
+math,sft,fr,mark-self,8,1 3 2 9 7 5 10 4,247/4096,-1179/262144
+math,sft,en,guest-self,4,9 8 3 1,38847/524288,-1483/524288
+math,sft,en,mark-self,5,1 11 9 8 4,12177/524288,-6811/524288
+sft,rlvr,fr,guest-self,0,,130701/32768,-8941/65536
+sft,rlvr,fr,mark-self,5,3 11 4 2 1,18079/524288,-3349/524288
+sft,rlvr,fr,tag-reg,0,,287/16384,-3859/262144
+sft,rlvr,fr,blind-mask,6,11 8 7 5 10 6,2201/524288,-2201/262144
+sft,rlvr,en,guest-self,1,9,539817/262144,-14809/524288
+sft,rlvr,en,mark-self,4,2 9 11 4,18923/262144,-1267/524288
+sft,rlvr,en,tag-reg,0,,3211/262144,-5093/524288
+sft,rlvr,en,blind-mask,4,8 6 11 2,309/131072,-309/32768

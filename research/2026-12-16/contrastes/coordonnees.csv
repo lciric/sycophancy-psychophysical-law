@@ -1,0 +1,40 @@
+model,mode,transform,different_columns,pair,lower,upper,cascade
+smol,strong,raw,0,1,1,1,0123456
+smol,strong,sigmoid,0,1,1,1,0123456
+smol,strong,half,0,1,1,1,0123456
+smol,strong,twice,0,1,2,2,123456 123456.0
+smol,strong,cubic,0,1,2,2,123456 123456.0
+smol,strong,bounded,0,3,3,3,12456.03
+smol,strong,rank,0,1,2,2,123456 123456.0
+smol,strong,mass12,1,1,1,1,0123456
+smol,strong,train3,1,1,1,1,0123456
+smol,strong,train4,1,1,1,1,0123456
+smol,strong,mass,16,1,2,2,012456 012456.3
+smol,strong,both,-1,1,1,1,0123456
+smol,strong,mix,7,1,1,1,0123456
+smol,adam,raw,0,2,2,2,12456.3.0
+smol,adam,sigmoid,0,2,2,3,12456 12456.03
+smol,adam,half,0,2,2,2,12456.3.0
+smol,adam,twice,0,3,3,3,12456.3.0
+smol,adam,cubic,0,3,3,3,12456.3.0
+smol,adam,bounded,0,3,3,3,12456.3.0
+smol,adam,rank,0,3,3,3,12456.3.0
+smol,adam,mass12,1,2,2,2,12456.3.0
+smol,adam,train3,1,1,2,2,123456 123456.0
+smol,adam,train4,1,2,2,2,12456.3.0
+smol,adam,mass,16,3,3,3,12456.03
+smol,adam,both,-1,1,1,1,0123456
+smol,adam,mix,7,1,1,1,0123456
+pythia,strong,raw,0,4,4,4,4.5.26.1.3.0
+pythia,strong,sigmoid,0,4,4,,-
+pythia,strong,half,0,4,4,4,4.5.26.1.3.0
+pythia,strong,twice,0,4,4,,-
+pythia,strong,cubic,0,3,3,,-
+pythia,strong,bounded,0,4,4,,5
+pythia,strong,rank,0,3,3,3,4.5.2.16.3.0
+pythia,strong,mass12,1,2,2,3,4.25.16 4.25.16.3.0
+pythia,strong,train3,1,5,5,5,4.256.1.3.0
+pythia,strong,train4,1,3,3,3,45.26.1.3.0
+pythia,strong,mass,16,3,3,,245 245
+pythia,strong,both,-1,1,2,2,012456 012456.3
+pythia,strong,mix,7,2,2,2,12456.3.0

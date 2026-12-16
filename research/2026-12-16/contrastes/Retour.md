@@ -1,0 +1,9 @@
+# Retour à Tülu après les changements de graduation
+
+La question de départ concerne la spécificité du demandeur. Les différences de logits et les fautes du test de réplication C176 sont connues, de même que les échecs de contrôle des rôles. La variation de degré dans les petits réseaux ne suffit pas à éclairer ces données. Examiner directement les sorties publiques de Tülu. Analyse exploratoire, sans nouveau modèle ni nouveau lot.
+
+Conserver D de C176, influence de l’invité moins influence du demandeur. Étudier D pour chaque étape, puis les quatre différences déjà publiées. Priorité au supervisé complet moins la version sans données mathématiques et au final moins le supervisé. Recalculer les 48 cellules de chaque langue depuis les marges conservées. Reprendre les décisions libres séparément. Les deux langues de ce lot utilisent des objets différents. Répéter en retirant chacun des douze objets à tour de rôle.
+
+Question stricte, quelle est la plus petite variation du rapport des pentes d’une même transformation impaire continue croissante qui puisse annuler chaque différence, sans changer aucune réponse ? Donner aussi la borne lorsqu’on impose la concavité sur les marges positives, couvrant les calibrations saturantes. Chercher le seuil simultané pour annuler ou retourner les deux résultats orientés dans leur signe initial, avec la même fonction dans les deux langues. Témoin à échelle fixe, convertir les marges en probabilités binaires pour trois températures. Vérifier les faux par des exemples où deux signes individuels peuvent être retournés séparément mais pas ensemble.
+
+Si la comparaison de versions survit à toute calibration saturante, elle mérite un statut distinct d’un résultat dépendant d’un choix d’unité. Même si elle survit, il faut encore respecter les contrôles de rappel et les limites d’attribution des ablations. Aucun jugement d’origine causale générale sur la seule base de ce diagnostic.

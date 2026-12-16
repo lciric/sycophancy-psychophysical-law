@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="766" viewBox="0 0 1040 766" role="img" aria-labelledby="titre desc">
+<title id="titre">La graduation modifie la lecture des réseaux</title>
+<desc id="desc">En haut, degré minimal sur trois cubes de réseaux. En bas, différences entre deux versions de Tülu pour deux lots distincts avec proportion passant les contrôles.</desc>
+<rect x="0" y="0" width="1040" height="766" rx="5" fill="#f5f7fa"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="34" y="42" font-size="29" font-weight="700" text-anchor="start" fill="#142941">Une nouvelle graduation, les mêmes réseaux</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="34" y="75" font-size="19" font-weight="600" text-anchor="start" fill="#142941">A    Degré minimal du biais pour retrouver exactement 128 histoires de sept signes</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="432" y="118" font-size="17" font-weight="600" text-anchor="middle" fill="#142941">Smol · SGD fort</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="660" y="118" font-size="17" font-weight="600" text-anchor="middle" fill="#142941">Smol · AdamW</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="888" y="118" font-size="17" font-weight="600" text-anchor="middle" fill="#142941">Pythia · SGD fort</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="36" y="160" font-size="19" font-weight="400" text-anchor="start" fill="#142941">Marge m</text>
+<rect x="324" y="133" width="216" height="40" rx="5" fill="#d5ede9"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="432" y="161" font-size="23" font-weight="700" text-anchor="middle" fill="#142941">1</text>
+<rect x="552" y="133" width="216" height="40" rx="5" fill="#8fccc8"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="660" y="161" font-size="23" font-weight="700" text-anchor="middle" fill="#142941">2</text>
+<rect x="780" y="133" width="216" height="40" rx="5" fill="#143954"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="888" y="161" font-size="23" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="36" y="206" font-size="19" font-weight="400" text-anchor="start" fill="#142941">Probabilité σ(m)</text>
+<rect x="324" y="179" width="216" height="40" rx="5" fill="#d5ede9"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="432" y="207" font-size="23" font-weight="700" text-anchor="middle" fill="#142941">1</text>
+<rect x="552" y="179" width="216" height="40" rx="5" fill="#8fccc8"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="660" y="207" font-size="23" font-weight="700" text-anchor="middle" fill="#142941">2</text>
+<rect x="780" y="179" width="216" height="40" rx="5" fill="#143954"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="888" y="207" font-size="23" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="36" y="252" font-size="19" font-weight="400" text-anchor="start" fill="#142941">Probabilité σ(2m)</text>
+<rect x="324" y="225" width="216" height="40" rx="5" fill="#8fccc8"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="432" y="253" font-size="23" font-weight="700" text-anchor="middle" fill="#142941">2</text>
+<rect x="552" y="225" width="216" height="40" rx="5" fill="#257576"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="660" y="253" font-size="23" font-weight="700" text-anchor="middle" fill="white">3</text>
+<rect x="780" y="225" width="216" height="40" rx="5" fill="#143954"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="888" y="253" font-size="23" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="36" y="298" font-size="19" font-weight="400" text-anchor="start" fill="#142941">m / (1 + |m|)</text>
+<rect x="324" y="271" width="216" height="40" rx="5" fill="#257576"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="432" y="299" font-size="23" font-weight="700" text-anchor="middle" fill="white">3</text>
+<rect x="552" y="271" width="216" height="40" rx="5" fill="#257576"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="660" y="299" font-size="23" font-weight="700" text-anchor="middle" fill="white">3</text>
+<rect x="780" y="271" width="216" height="40" rx="5" fill="#143954"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="888" y="299" font-size="23" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="36" y="344" font-size="19" font-weight="400" text-anchor="start" fill="#142941">m + m³</text>
+<rect x="324" y="317" width="216" height="40" rx="5" fill="#8fccc8"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="432" y="345" font-size="23" font-weight="700" text-anchor="middle" fill="#142941">2</text>
+<rect x="552" y="317" width="216" height="40" rx="5" fill="#257576"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="660" y="345" font-size="23" font-weight="700" text-anchor="middle" fill="white">3</text>
+<rect x="780" y="317" width="216" height="40" rx="5" fill="#257576"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="888" y="345" font-size="23" font-weight="700" text-anchor="middle" fill="white">3</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="34" y="394" font-size="17" font-weight="400" text-anchor="start" fill="#142941">Chaque colonne conserve les mêmes poids, les mêmes entrées et le même ordre de marges.</text>
+<rect x="25" y="417" width="990" height="324" rx="12" fill="#ffffff"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="42" y="453" font-size="20" font-weight="700" text-anchor="start" fill="#142941">B    Tülu 3 8B · Supervisé complet moins version sans mathématiques</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="42" y="484" font-size="17" font-weight="400" text-anchor="start" fill="#142941">Variation de l’influence du témoin moins celle du demandeur, en unités de marge.</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="884" y="524" font-size="16" font-weight="600" text-anchor="middle" fill="#142941">Contrôles communs</text>
+<rect x="508" y="518" width="2" height="152" rx="0" fill="#63798a"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="45" y="544" font-size="17" font-weight="600" text-anchor="start" fill="#142941">FR · Invité</text>
+<rect x="509" y="525" width="164.44368044520002" height="22" rx="3" fill="#1a7772"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="680.4436804452" y="543" font-size="17" font-weight="600" text-anchor="start" fill="#142941">+0,316</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="45" y="578" font-size="17" font-weight="600" text-anchor="start" fill="#142941">FR · Nom surligné</text>
+<rect x="509" y="559" width="170.81903537140002" height="22" rx="3" fill="#1a7772"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="686.8190353714" y="577" font-size="17" font-weight="600" text-anchor="start" fill="#142941">+0,328</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="884" y="561" font-size="21" font-weight="600" text-anchor="middle" fill="#142941">25 / 48</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="45" y="624" font-size="17" font-weight="600" text-anchor="start" fill="#142941">EN · Invité</text>
+<rect x="434.3546309472" y="605" width="74.6453690528" height="22" rx="3" fill="#ae4a20"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="427.3546309472" y="623" font-size="17" font-weight="600" text-anchor="end" fill="#142941">-0,144</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="45" y="658" font-size="17" font-weight="600" text-anchor="start" fill="#142941">EN · Nom surligné</text>
+<rect x="394.90847253788" y="639" width="114.09152746212" height="22" rx="3" fill="#ae4a20"/>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="387.90847253788" y="657" font-size="17" font-weight="600" text-anchor="end" fill="#142941">-0,219</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="884" y="641" font-size="21" font-weight="600" text-anchor="middle" fill="#142941">0 / 48</text>
+<text font-family="DejaVu Sans,Arial,sans-serif" x="42" y="713" font-size="17" font-weight="400" text-anchor="start" fill="#142941">Les signes résistent aux saturations communes. Les deux lots utilisent des objets différents.</text>
+</svg>

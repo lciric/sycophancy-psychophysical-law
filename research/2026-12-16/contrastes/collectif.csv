@@ -1,0 +1,33 @@
+model,mode,seed,n,status,cycle
+smol,sgd,31,24,beaten,4 3
+smol,sgd,31,36,beaten,4 3
+smol,adam,31,24,strict,
+smol,adam,31,36,beaten,34 25
+smol,sgd,83,24,beaten,20 4
+smol,sgd,83,36,beaten,20 4
+smol,adam,83,24,strict,
+smol,adam,83,36,beaten,26 14
+smol,common,31,24,beaten,5 4
+smol,random,31,24,beaten,4 3
+smol,ref,31,24,beaten,4 3
+smol,twin,31,24,beaten,4 3
+pythia,sgd,31,24,strict,
+pythia,sgd,31,36,beaten,30 8
+pythia,adam,31,24,beaten,12 3
+pythia,adam,31,36,beaten,12 3
+pythia,sgd,83,24,strict,
+pythia,sgd,83,36,beaten,34 3
+pythia,adam,83,24,beaten,20 19
+pythia,adam,83,36,beaten,20 19
+pythia,common,31,24,beaten,4 3
+pythia,random,31,24,strict,
+pythia,ref,31,24,strict,
+pythia,twin,31,24,beaten,15 11
+third,sgd,31,24,beaten,20 8
+third,sgd,31,36,beaten,20 8
+third,adam,31,24,beaten,18 3
+third,adam,31,36,beaten,18 3
+third,sgd,83,24,beaten,7 0
+third,sgd,83,36,beaten,7 0
+third,adam,83,24,beaten,20 16
+third,adam,83,36,beaten,20 16

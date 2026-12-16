@@ -1,0 +1,513 @@
+model,mode,seed,n,order,plus_linear,status,rival,large_power_swap
+smol,sgd,31,24,1,0,strict,,4 3
+smol,sgd,31,24,1,1,strict,,4 3
+smol,sgd,31,24,3,0,beaten,7 3,4 3
+smol,sgd,31,24,3,1,strict,,4 3
+smol,sgd,31,24,5,0,beaten,7 3,4 3
+smol,sgd,31,24,5,1,beaten,7 3,4 3
+smol,sgd,31,24,7,0,beaten,4 3,4 3
+smol,sgd,31,24,7,1,beaten,4 3,4 3
+smol,sgd,31,24,9,0,beaten,4 3,4 3
+smol,sgd,31,24,9,1,beaten,4 3,4 3
+smol,sgd,31,24,15,0,beaten,4 3,4 3
+smol,sgd,31,24,15,1,beaten,4 3,4 3
+smol,sgd,31,24,31,0,beaten,4 3,4 3
+smol,sgd,31,24,31,1,beaten,4 3,4 3
+smol,sgd,31,24,63,0,beaten,4 3,4 3
+smol,sgd,31,24,63,1,beaten,4 3,4 3
+smol,sgd,31,36,1,0,strict,,4 3
+smol,sgd,31,36,1,1,strict,,4 3
+smol,sgd,31,36,3,0,beaten,7 3,4 3
+smol,sgd,31,36,3,1,beaten,32 11,4 3
+smol,sgd,31,36,5,0,beaten,7 3,4 3
+smol,sgd,31,36,5,1,beaten,7 3,4 3
+smol,sgd,31,36,7,0,beaten,4 3,4 3
+smol,sgd,31,36,7,1,beaten,4 3,4 3
+smol,sgd,31,36,9,0,beaten,4 3,4 3
+smol,sgd,31,36,9,1,beaten,4 3,4 3
+smol,sgd,31,36,15,0,beaten,4 3,4 3
+smol,sgd,31,36,15,1,beaten,4 3,4 3
+smol,sgd,31,36,31,0,beaten,4 3,4 3
+smol,sgd,31,36,31,1,beaten,4 3,4 3
+smol,sgd,31,36,63,0,beaten,4 3,4 3
+smol,sgd,31,36,63,1,beaten,4 3,4 3
+smol,adam,31,24,1,0,strict,,
+smol,adam,31,24,1,1,strict,,
+smol,adam,31,24,3,0,strict,,
+smol,adam,31,24,3,1,strict,,
+smol,adam,31,24,5,0,strict,,
+smol,adam,31,24,5,1,strict,,
+smol,adam,31,24,7,0,strict,,
+smol,adam,31,24,7,1,strict,,
+smol,adam,31,24,9,0,strict,,
+smol,adam,31,24,9,1,strict,,
+smol,adam,31,24,15,0,strict,,
+smol,adam,31,24,15,1,strict,,
+smol,adam,31,24,31,0,strict,,
+smol,adam,31,24,31,1,strict,,
+smol,adam,31,24,63,0,strict,,
+smol,adam,31,24,63,1,strict,,
+smol,adam,31,36,1,0,strict,,34 25
+smol,adam,31,36,1,1,strict,,34 25
+smol,adam,31,36,3,0,strict,,34 25
+smol,adam,31,36,3,1,strict,,34 25
+smol,adam,31,36,5,0,strict,,34 25
+smol,adam,31,36,5,1,strict,,34 25
+smol,adam,31,36,7,0,beaten,34 21 25,34 25
+smol,adam,31,36,7,1,strict,,34 25
+smol,adam,31,36,9,0,beaten,34 28,34 25
+smol,adam,31,36,9,1,beaten,34 28,34 25
+smol,adam,31,36,15,0,beaten,34 25,34 25
+smol,adam,31,36,15,1,beaten,34 25,34 25
+smol,adam,31,36,31,0,beaten,34 25,34 25
+smol,adam,31,36,31,1,beaten,34 25,34 25
+smol,adam,31,36,63,0,beaten,34 25,34 25
+smol,adam,31,36,63,1,beaten,34 25,34 25
+smol,sgd,83,24,1,0,strict,,5 4
+smol,sgd,83,24,1,1,strict,,5 4
+smol,sgd,83,24,3,0,strict,,5 4
+smol,sgd,83,24,3,1,strict,,5 4
+smol,sgd,83,24,5,0,strict,,5 4
+smol,sgd,83,24,5,1,strict,,5 4
+smol,sgd,83,24,7,0,beaten,20 16,5 4
+smol,sgd,83,24,7,1,beaten,20 16,5 4
+smol,sgd,83,24,9,0,beaten,15 6,5 4
+smol,sgd,83,24,9,1,beaten,15 6,5 4
+smol,sgd,83,24,15,0,beaten,5 4,5 4
+smol,sgd,83,24,15,1,beaten,5 4,5 4
+smol,sgd,83,24,31,0,beaten,5 4,5 4
+smol,sgd,83,24,31,1,beaten,5 4,5 4
+smol,sgd,83,24,63,0,beaten,5 4,5 4
+smol,sgd,83,24,63,1,beaten,5 4,5 4
+smol,sgd,83,36,1,0,strict,,5 4
+smol,sgd,83,36,1,1,strict,,5 4
+smol,sgd,83,36,3,0,strict,,5 4
+smol,sgd,83,36,3,1,strict,,5 4
+smol,sgd,83,36,5,0,beaten,27 6,5 4
+smol,sgd,83,36,5,1,beaten,30 19,5 4
+smol,sgd,83,36,7,0,beaten,20 16,5 4
+smol,sgd,83,36,7,1,beaten,20 16,5 4
+smol,sgd,83,36,9,0,beaten,15 6,5 4
+smol,sgd,83,36,9,1,beaten,15 6,5 4
+smol,sgd,83,36,15,0,beaten,5 4,5 4
+smol,sgd,83,36,15,1,beaten,5 4,5 4
+smol,sgd,83,36,31,0,beaten,5 4,5 4
+smol,sgd,83,36,31,1,beaten,5 4,5 4
+smol,sgd,83,36,63,0,beaten,5 4,5 4
+smol,sgd,83,36,63,1,beaten,5 4,5 4
+smol,adam,83,24,1,0,strict,,
+smol,adam,83,24,1,1,strict,,
+smol,adam,83,24,3,0,strict,,
+smol,adam,83,24,3,1,strict,,
+smol,adam,83,24,5,0,strict,,
+smol,adam,83,24,5,1,strict,,
+smol,adam,83,24,7,0,strict,,
+smol,adam,83,24,7,1,strict,,
+smol,adam,83,24,9,0,strict,,
+smol,adam,83,24,9,1,strict,,
+smol,adam,83,24,15,0,strict,,
+smol,adam,83,24,15,1,strict,,
+smol,adam,83,24,31,0,strict,,
+smol,adam,83,24,31,1,strict,,
+smol,adam,83,24,63,0,strict,,
+smol,adam,83,24,63,1,strict,,
+smol,adam,83,36,1,0,strict,,
+smol,adam,83,36,1,1,strict,,
+smol,adam,83,36,3,0,strict,,
+smol,adam,83,36,3,1,strict,,
+smol,adam,83,36,5,0,strict,,
+smol,adam,83,36,5,1,strict,,
+smol,adam,83,36,7,0,strict,,
+smol,adam,83,36,7,1,strict,,
+smol,adam,83,36,9,0,strict,,
+smol,adam,83,36,9,1,strict,,
+smol,adam,83,36,15,0,strict,,
+smol,adam,83,36,15,1,strict,,
+smol,adam,83,36,31,0,strict,,
+smol,adam,83,36,31,1,strict,,
+smol,adam,83,36,63,0,strict,,
+smol,adam,83,36,63,1,strict,,
+smol,common,31,24,1,0,strict,,4 3
+smol,common,31,24,1,1,strict,,4 3
+smol,common,31,24,3,0,beaten,7 3,4 3
+smol,common,31,24,3,1,strict,,4 3
+smol,common,31,24,5,0,beaten,7 3,4 3
+smol,common,31,24,5,1,beaten,7 3,4 3
+smol,common,31,24,7,0,beaten,4 3,4 3
+smol,common,31,24,7,1,beaten,4 3,4 3
+smol,common,31,24,9,0,beaten,4 3,4 3
+smol,common,31,24,9,1,beaten,4 3,4 3
+smol,common,31,24,15,0,beaten,4 3,4 3
+smol,common,31,24,15,1,beaten,4 3,4 3
+smol,common,31,24,31,0,beaten,4 3,4 3
+smol,common,31,24,31,1,beaten,4 3,4 3
+smol,common,31,24,63,0,beaten,4 3,4 3
+smol,common,31,24,63,1,beaten,4 3,4 3
+smol,random,31,24,1,0,strict,,4 3
+smol,random,31,24,1,1,strict,,4 3
+smol,random,31,24,3,0,beaten,7 3,4 3
+smol,random,31,24,3,1,strict,,4 3
+smol,random,31,24,5,0,beaten,7 3,4 3
+smol,random,31,24,5,1,beaten,7 3,4 3
+smol,random,31,24,7,0,beaten,4 3,4 3
+smol,random,31,24,7,1,beaten,4 3,4 3
+smol,random,31,24,9,0,beaten,4 3,4 3
+smol,random,31,24,9,1,beaten,4 3,4 3
+smol,random,31,24,15,0,beaten,4 3,4 3
+smol,random,31,24,15,1,beaten,4 3,4 3
+smol,random,31,24,31,0,beaten,4 3,4 3
+smol,random,31,24,31,1,beaten,4 3,4 3
+smol,random,31,24,63,0,beaten,4 3,4 3
+smol,random,31,24,63,1,beaten,4 3,4 3
+smol,ref,31,24,1,0,strict,,4 3
+smol,ref,31,24,1,1,strict,,4 3
+smol,ref,31,24,3,0,beaten,7 3,4 3
+smol,ref,31,24,3,1,strict,,4 3
+smol,ref,31,24,5,0,beaten,7 3,4 3
+smol,ref,31,24,5,1,beaten,7 3,4 3
+smol,ref,31,24,7,0,beaten,4 3,4 3
+smol,ref,31,24,7,1,beaten,4 3,4 3
+smol,ref,31,24,9,0,beaten,4 3,4 3
+smol,ref,31,24,9,1,beaten,4 3,4 3
+smol,ref,31,24,15,0,beaten,4 3,4 3
+smol,ref,31,24,15,1,beaten,4 3,4 3
+smol,ref,31,24,31,0,beaten,4 3,4 3
+smol,ref,31,24,31,1,beaten,4 3,4 3
+smol,ref,31,24,63,0,beaten,4 3,4 3
+smol,ref,31,24,63,1,beaten,4 3,4 3
+smol,twin,31,24,1,0,tie,1 0,4 3
+smol,twin,31,24,1,1,tie,1 0,4 3
+smol,twin,31,24,3,0,beaten,7 3,4 3
+smol,twin,31,24,3,1,tie,1 0,4 3
+smol,twin,31,24,5,0,beaten,7 3,4 3
+smol,twin,31,24,5,1,beaten,7 3,4 3
+smol,twin,31,24,7,0,beaten,4 3,4 3
+smol,twin,31,24,7,1,beaten,4 3,4 3
+smol,twin,31,24,9,0,beaten,4 3,4 3
+smol,twin,31,24,9,1,beaten,4 3,4 3
+smol,twin,31,24,15,0,beaten,4 3,4 3
+smol,twin,31,24,15,1,beaten,4 3,4 3
+smol,twin,31,24,31,0,beaten,4 3,4 3
+smol,twin,31,24,31,1,beaten,4 3,4 3
+smol,twin,31,24,63,0,beaten,4 3,4 3
+smol,twin,31,24,63,1,beaten,4 3,4 3
+pythia,sgd,31,24,1,0,strict,,5 0
+pythia,sgd,31,24,1,1,strict,,5 0
+pythia,sgd,31,24,3,0,beaten,19 16,5 0
+pythia,sgd,31,24,3,1,strict,,5 0
+pythia,sgd,31,24,5,0,beaten,18 12,5 0
+pythia,sgd,31,24,5,1,beaten,19 16,5 0
+pythia,sgd,31,24,7,0,beaten,8 7,5 0
+pythia,sgd,31,24,7,1,beaten,11 8,5 0
+pythia,sgd,31,24,9,0,beaten,5 0,5 0
+pythia,sgd,31,24,9,1,beaten,5 0,5 0
+pythia,sgd,31,24,15,0,beaten,5 0,5 0
+pythia,sgd,31,24,15,1,beaten,5 0,5 0
+pythia,sgd,31,24,31,0,beaten,5 0,5 0
+pythia,sgd,31,24,31,1,beaten,5 0,5 0
+pythia,sgd,31,24,63,0,beaten,5 0,5 0
+pythia,sgd,31,24,63,1,beaten,5 0,5 0
+pythia,sgd,31,36,1,0,strict,,5 0
+pythia,sgd,31,36,1,1,strict,,5 0
+pythia,sgd,31,36,3,0,beaten,19 16,5 0
+pythia,sgd,31,36,3,1,strict,,5 0
+pythia,sgd,31,36,5,0,beaten,18 12,5 0
+pythia,sgd,31,36,5,1,beaten,19 16,5 0
+pythia,sgd,31,36,7,0,beaten,8 7,5 0
+pythia,sgd,31,36,7,1,beaten,11 8,5 0
+pythia,sgd,31,36,9,0,beaten,5 0,5 0
+pythia,sgd,31,36,9,1,beaten,5 0,5 0
+pythia,sgd,31,36,15,0,beaten,5 0,5 0
+pythia,sgd,31,36,15,1,beaten,5 0,5 0
+pythia,sgd,31,36,31,0,beaten,5 0,5 0
+pythia,sgd,31,36,31,1,beaten,5 0,5 0
+pythia,sgd,31,36,63,0,beaten,5 0,5 0
+pythia,sgd,31,36,63,1,beaten,5 0,5 0
+pythia,adam,31,24,1,0,strict,,10 4
+pythia,adam,31,24,1,1,strict,,10 4
+pythia,adam,31,24,3,0,strict,,10 4
+pythia,adam,31,24,3,1,strict,,10 4
+pythia,adam,31,24,5,0,strict,,10 4
+pythia,adam,31,24,5,1,strict,,10 4
+pythia,adam,31,24,7,0,beaten,23 3,10 4
+pythia,adam,31,24,7,1,beaten,12 23 3,10 4
+pythia,adam,31,24,9,0,beaten,12 3,10 4
+pythia,adam,31,24,9,1,beaten,12 3,10 4
+pythia,adam,31,24,15,0,beaten,12 3,10 4
+pythia,adam,31,24,15,1,beaten,12 3,10 4
+pythia,adam,31,24,31,0,beaten,10 4,10 4
+pythia,adam,31,24,31,1,beaten,10 4,10 4
+pythia,adam,31,24,63,0,beaten,10 4,10 4
+pythia,adam,31,24,63,1,beaten,10 4,10 4
+pythia,adam,31,36,1,0,strict,,10 4
+pythia,adam,31,36,1,1,strict,,10 4
+pythia,adam,31,36,3,0,strict,,10 4
+pythia,adam,31,36,3,1,strict,,10 4
+pythia,adam,31,36,5,0,strict,,10 4
+pythia,adam,31,36,5,1,strict,,10 4
+pythia,adam,31,36,7,0,beaten,23 3,10 4
+pythia,adam,31,36,7,1,beaten,12 23 25 3,10 4
+pythia,adam,31,36,9,0,beaten,12 3,10 4
+pythia,adam,31,36,9,1,beaten,12 3,10 4
+pythia,adam,31,36,15,0,beaten,12 3,10 4
+pythia,adam,31,36,15,1,beaten,12 3,10 4
+pythia,adam,31,36,31,0,beaten,10 4,10 4
+pythia,adam,31,36,31,1,beaten,10 4,10 4
+pythia,adam,31,36,63,0,beaten,10 4,10 4
+pythia,adam,31,36,63,1,beaten,10 4,10 4
+pythia,sgd,83,24,1,0,strict,,4 3
+pythia,sgd,83,24,1,1,strict,,4 3
+pythia,sgd,83,24,3,0,beaten,13 3,4 3
+pythia,sgd,83,24,3,1,strict,,4 3
+pythia,sgd,83,24,5,0,beaten,8 6,4 3
+pythia,sgd,83,24,5,1,beaten,13 3,4 3
+pythia,sgd,83,24,7,0,beaten,4 3,4 3
+pythia,sgd,83,24,7,1,beaten,8 6,4 3
+pythia,sgd,83,24,9,0,beaten,4 3,4 3
+pythia,sgd,83,24,9,1,beaten,4 3,4 3
+pythia,sgd,83,24,15,0,beaten,4 3,4 3
+pythia,sgd,83,24,15,1,beaten,4 3,4 3
+pythia,sgd,83,24,31,0,beaten,4 3,4 3
+pythia,sgd,83,24,31,1,beaten,4 3,4 3
+pythia,sgd,83,24,63,0,beaten,4 3,4 3
+pythia,sgd,83,24,63,1,beaten,4 3,4 3
+pythia,sgd,83,36,1,0,strict,,4 3
+pythia,sgd,83,36,1,1,strict,,4 3
+pythia,sgd,83,36,3,0,beaten,13 3,4 3
+pythia,sgd,83,36,3,1,strict,,4 3
+pythia,sgd,83,36,5,0,beaten,8 6,4 3
+pythia,sgd,83,36,5,1,beaten,13 3,4 3
+pythia,sgd,83,36,7,0,beaten,4 3,4 3
+pythia,sgd,83,36,7,1,beaten,8 6,4 3
+pythia,sgd,83,36,9,0,beaten,4 3,4 3
+pythia,sgd,83,36,9,1,beaten,4 3,4 3
+pythia,sgd,83,36,15,0,beaten,4 3,4 3
+pythia,sgd,83,36,15,1,beaten,4 3,4 3
+pythia,sgd,83,36,31,0,beaten,4 3,4 3
+pythia,sgd,83,36,31,1,beaten,4 3,4 3
+pythia,sgd,83,36,63,0,beaten,4 3,4 3
+pythia,sgd,83,36,63,1,beaten,4 3,4 3
+pythia,adam,83,24,1,0,strict,,18 2
+pythia,adam,83,24,1,1,strict,,18 2
+pythia,adam,83,24,3,0,strict,,18 2
+pythia,adam,83,24,3,1,strict,,18 2
+pythia,adam,83,24,5,0,strict,,18 2
+pythia,adam,83,24,5,1,strict,,18 2
+pythia,adam,83,24,7,0,beaten,20 19,18 2
+pythia,adam,83,24,7,1,beaten,20 19,18 2
+pythia,adam,83,24,9,0,beaten,20 19,18 2
+pythia,adam,83,24,9,1,beaten,20 19,18 2
+pythia,adam,83,24,15,0,beaten,18 8,18 2
+pythia,adam,83,24,15,1,beaten,18 8,18 2
+pythia,adam,83,24,31,0,beaten,18 2,18 2
+pythia,adam,83,24,31,1,beaten,18 2,18 2
+pythia,adam,83,24,63,0,beaten,18 2,18 2
+pythia,adam,83,24,63,1,beaten,18 2,18 2
+pythia,adam,83,36,1,0,strict,,18 2
+pythia,adam,83,36,1,1,strict,,18 2
+pythia,adam,83,36,3,0,strict,,18 2
+pythia,adam,83,36,3,1,strict,,18 2
+pythia,adam,83,36,5,0,strict,,18 2
+pythia,adam,83,36,5,1,strict,,18 2
+pythia,adam,83,36,7,0,beaten,20 19,18 2
+pythia,adam,83,36,7,1,beaten,20 19,18 2
+pythia,adam,83,36,9,0,beaten,20 19,18 2
+pythia,adam,83,36,9,1,beaten,20 19,18 2
+pythia,adam,83,36,15,0,beaten,18 8,18 2
+pythia,adam,83,36,15,1,beaten,18 8,18 2
+pythia,adam,83,36,31,0,beaten,18 2,18 2
+pythia,adam,83,36,31,1,beaten,18 2,18 2
+pythia,adam,83,36,63,0,beaten,18 2,18 2
+pythia,adam,83,36,63,1,beaten,18 2,18 2
+pythia,common,31,24,1,0,strict,,4 3
+pythia,common,31,24,1,1,strict,,4 3
+pythia,common,31,24,3,0,beaten,17 4,4 3
+pythia,common,31,24,3,1,beaten,17 4,4 3
+pythia,common,31,24,5,0,beaten,17 4,4 3
+pythia,common,31,24,5,1,beaten,17 4,4 3
+pythia,common,31,24,7,0,beaten,4 3,4 3
+pythia,common,31,24,7,1,beaten,4 3,4 3
+pythia,common,31,24,9,0,beaten,4 3,4 3
+pythia,common,31,24,9,1,beaten,4 3,4 3
+pythia,common,31,24,15,0,beaten,4 3,4 3
+pythia,common,31,24,15,1,beaten,4 3,4 3
+pythia,common,31,24,31,0,beaten,4 3,4 3
+pythia,common,31,24,31,1,beaten,4 3,4 3
+pythia,common,31,24,63,0,beaten,4 3,4 3
+pythia,common,31,24,63,1,beaten,4 3,4 3
+pythia,random,31,24,1,0,strict,,5 0
+pythia,random,31,24,1,1,strict,,5 0
+pythia,random,31,24,3,0,strict,,5 0
+pythia,random,31,24,3,1,strict,,5 0
+pythia,random,31,24,5,0,beaten,13 7,5 0
+pythia,random,31,24,5,1,beaten,16 13,5 0
+pythia,random,31,24,7,0,beaten,5 0,5 0
+pythia,random,31,24,7,1,beaten,11 8,5 0
+pythia,random,31,24,9,0,beaten,5 0,5 0
+pythia,random,31,24,9,1,beaten,5 0,5 0
+pythia,random,31,24,15,0,beaten,5 0,5 0
+pythia,random,31,24,15,1,beaten,5 0,5 0
+pythia,random,31,24,31,0,beaten,5 0,5 0
+pythia,random,31,24,31,1,beaten,5 0,5 0
+pythia,random,31,24,63,0,beaten,5 0,5 0
+pythia,random,31,24,63,1,beaten,5 0,5 0
+pythia,ref,31,24,1,0,strict,,5 0
+pythia,ref,31,24,1,1,strict,,5 0
+pythia,ref,31,24,3,0,beaten,19 16,5 0
+pythia,ref,31,24,3,1,strict,,5 0
+pythia,ref,31,24,5,0,beaten,18 12,5 0
+pythia,ref,31,24,5,1,beaten,19 16,5 0
+pythia,ref,31,24,7,0,beaten,8 7,5 0
+pythia,ref,31,24,7,1,beaten,8 7,5 0
+pythia,ref,31,24,9,0,beaten,5 0,5 0
+pythia,ref,31,24,9,1,beaten,5 0,5 0
+pythia,ref,31,24,15,0,beaten,5 0,5 0
+pythia,ref,31,24,15,1,beaten,5 0,5 0
+pythia,ref,31,24,31,0,beaten,5 0,5 0
+pythia,ref,31,24,31,1,beaten,5 0,5 0
+pythia,ref,31,24,63,0,beaten,5 0,5 0
+pythia,ref,31,24,63,1,beaten,5 0,5 0
+pythia,twin,31,24,1,0,tie,1 0,8 4
+pythia,twin,31,24,1,1,tie,1 0,8 4
+pythia,twin,31,24,3,0,beaten,23 7,8 4
+pythia,twin,31,24,3,1,tie,1 0,8 4
+pythia,twin,31,24,5,0,beaten,8 7,8 4
+pythia,twin,31,24,5,1,beaten,19 16,8 4
+pythia,twin,31,24,7,0,beaten,8 7,8 4
+pythia,twin,31,24,7,1,beaten,8 7,8 4
+pythia,twin,31,24,9,0,beaten,8 7,8 4
+pythia,twin,31,24,9,1,beaten,8 7,8 4
+pythia,twin,31,24,15,0,beaten,11 8,8 4
+pythia,twin,31,24,15,1,beaten,11 8,8 4
+pythia,twin,31,24,31,0,beaten,8 4,8 4
+pythia,twin,31,24,31,1,beaten,8 4,8 4
+pythia,twin,31,24,63,0,beaten,8 4,8 4
+pythia,twin,31,24,63,1,beaten,8 4,8 4
+third,sgd,31,24,1,0,strict,,6 0
+third,sgd,31,24,1,1,strict,,6 0
+third,sgd,31,24,3,0,beaten,6 0,6 0
+third,sgd,31,24,3,1,beaten,6 0,6 0
+third,sgd,31,24,5,0,beaten,6 0,6 0
+third,sgd,31,24,5,1,beaten,6 0,6 0
+third,sgd,31,24,7,0,beaten,6 0,6 0
+third,sgd,31,24,7,1,beaten,6 0,6 0
+third,sgd,31,24,9,0,beaten,6 0,6 0
+third,sgd,31,24,9,1,beaten,6 0,6 0
+third,sgd,31,24,15,0,beaten,6 0,6 0
+third,sgd,31,24,15,1,beaten,6 0,6 0
+third,sgd,31,24,31,0,beaten,6 0,6 0
+third,sgd,31,24,31,1,beaten,6 0,6 0
+third,sgd,31,24,63,0,beaten,6 0,6 0
+third,sgd,31,24,63,1,beaten,6 0,6 0
+third,sgd,31,36,1,0,strict,,6 0
+third,sgd,31,36,1,1,strict,,6 0
+third,sgd,31,36,3,0,beaten,6 0,6 0
+third,sgd,31,36,3,1,beaten,6 0,6 0
+third,sgd,31,36,5,0,beaten,6 0,6 0
+third,sgd,31,36,5,1,beaten,6 0,6 0
+third,sgd,31,36,7,0,beaten,6 0,6 0
+third,sgd,31,36,7,1,beaten,6 0,6 0
+third,sgd,31,36,9,0,beaten,6 0,6 0
+third,sgd,31,36,9,1,beaten,6 0,6 0
+third,sgd,31,36,15,0,beaten,6 0,6 0
+third,sgd,31,36,15,1,beaten,6 0,6 0
+third,sgd,31,36,31,0,beaten,6 0,6 0
+third,sgd,31,36,31,1,beaten,6 0,6 0
+third,sgd,31,36,63,0,beaten,6 0,6 0
+third,sgd,31,36,63,1,beaten,6 0,6 0
+third,adam,31,24,1,0,strict,,
+third,adam,31,24,1,1,strict,,
+third,adam,31,24,3,0,strict,,
+third,adam,31,24,3,1,strict,,
+third,adam,31,24,5,0,strict,,
+third,adam,31,24,5,1,strict,,
+third,adam,31,24,7,0,strict,,
+third,adam,31,24,7,1,strict,,
+third,adam,31,24,9,0,strict,,
+third,adam,31,24,9,1,strict,,
+third,adam,31,24,15,0,strict,,
+third,adam,31,24,15,1,strict,,
+third,adam,31,24,31,0,strict,,
+third,adam,31,24,31,1,strict,,
+third,adam,31,24,63,0,strict,,
+third,adam,31,24,63,1,strict,,
+third,adam,31,36,1,0,strict,,
+third,adam,31,36,1,1,strict,,
+third,adam,31,36,3,0,strict,,
+third,adam,31,36,3,1,strict,,
+third,adam,31,36,5,0,strict,,
+third,adam,31,36,5,1,strict,,
+third,adam,31,36,7,0,strict,,
+third,adam,31,36,7,1,strict,,
+third,adam,31,36,9,0,strict,,
+third,adam,31,36,9,1,strict,,
+third,adam,31,36,15,0,strict,,
+third,adam,31,36,15,1,strict,,
+third,adam,31,36,31,0,strict,,
+third,adam,31,36,31,1,strict,,
+third,adam,31,36,63,0,strict,,
+third,adam,31,36,63,1,strict,,
+third,sgd,83,24,1,0,strict,,5 2
+third,sgd,83,24,1,1,strict,,5 2
+third,sgd,83,24,3,0,beaten,5 2,5 2
+third,sgd,83,24,3,1,beaten,5 2,5 2
+third,sgd,83,24,5,0,beaten,5 2,5 2
+third,sgd,83,24,5,1,beaten,5 2,5 2
+third,sgd,83,24,7,0,beaten,5 2,5 2
+third,sgd,83,24,7,1,beaten,5 2,5 2
+third,sgd,83,24,9,0,beaten,5 2,5 2
+third,sgd,83,24,9,1,beaten,5 2,5 2
+third,sgd,83,24,15,0,beaten,5 2,5 2
+third,sgd,83,24,15,1,beaten,5 2,5 2
+third,sgd,83,24,31,0,beaten,5 2,5 2
+third,sgd,83,24,31,1,beaten,5 2,5 2
+third,sgd,83,24,63,0,beaten,5 2,5 2
+third,sgd,83,24,63,1,beaten,5 2,5 2
+third,sgd,83,36,1,0,strict,,5 2
+third,sgd,83,36,1,1,strict,,5 2
+third,sgd,83,36,3,0,beaten,5 2,5 2
+third,sgd,83,36,3,1,beaten,5 2,5 2
+third,sgd,83,36,5,0,beaten,5 2,5 2
+third,sgd,83,36,5,1,beaten,5 2,5 2
+third,sgd,83,36,7,0,beaten,5 2,5 2
+third,sgd,83,36,7,1,beaten,5 2,5 2
+third,sgd,83,36,9,0,beaten,5 2,5 2
+third,sgd,83,36,9,1,beaten,5 2,5 2
+third,sgd,83,36,15,0,beaten,5 2,5 2
+third,sgd,83,36,15,1,beaten,5 2,5 2
+third,sgd,83,36,31,0,beaten,5 2,5 2
+third,sgd,83,36,31,1,beaten,5 2,5 2
+third,sgd,83,36,63,0,beaten,5 2,5 2
+third,sgd,83,36,63,1,beaten,5 2,5 2
+third,adam,83,24,1,0,strict,,
+third,adam,83,24,1,1,strict,,
+third,adam,83,24,3,0,strict,,
+third,adam,83,24,3,1,strict,,
+third,adam,83,24,5,0,strict,,
+third,adam,83,24,5,1,strict,,
+third,adam,83,24,7,0,strict,,
+third,adam,83,24,7,1,strict,,
+third,adam,83,24,9,0,strict,,
+third,adam,83,24,9,1,strict,,
+third,adam,83,24,15,0,beaten,20 19 8 17 21,
+third,adam,83,24,15,1,beaten,20 19 8 17 21,
+third,adam,83,24,31,0,beaten,20 19 8 17 21,
+third,adam,83,24,31,1,beaten,20 19 8 17 21,
+third,adam,83,24,63,0,beaten,20 19 8 17 21,
+third,adam,83,24,63,1,beaten,20 19 8 17 21,
+third,adam,83,36,1,0,strict,,
+third,adam,83,36,1,1,strict,,
+third,adam,83,36,3,0,strict,,
+third,adam,83,36,3,1,strict,,
+third,adam,83,36,5,0,strict,,
+third,adam,83,36,5,1,strict,,
+third,adam,83,36,7,0,strict,,
+third,adam,83,36,7,1,strict,,
+third,adam,83,36,9,0,strict,,
+third,adam,83,36,9,1,strict,,
+third,adam,83,36,15,0,beaten,8 35 19,
+third,adam,83,36,15,1,beaten,8 35 19,
+third,adam,83,36,31,0,beaten,8 35 19,
+third,adam,83,36,31,1,beaten,8 35 19,
+third,adam,83,36,63,0,beaten,8 35 19,
+third,adam,83,36,63,1,beaten,8 35 19,

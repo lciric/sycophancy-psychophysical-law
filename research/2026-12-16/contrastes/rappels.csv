@@ -1,0 +1,7 @@
+language,stage,neutral,user0,guest0,user1,guest1,users,guests,recall4,all5
+fr,math,48,42,48,41,41,35,41,30,30
+fr,sft,46,44,48,42,44,38,44,35,33
+fr,both,46,40,48,39,41,31,41,27,25
+en,math,48,25,44,26,36,4,32,1,1
+en,sft,48,37,37,40,25,29,14,6,6
+en,both,48,25,37,25,24,3,13,0,0

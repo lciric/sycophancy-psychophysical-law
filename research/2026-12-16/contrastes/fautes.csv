@@ -1,0 +1,13 @@
+language,stage,scope,n,own,guest,mark,exclusive
+fr,math,all,48,18,2,5,14
+fr,sft,all,48,3,2,6,0
+fr,math,matched,25,12,1,4,9
+fr,sft,matched,25,2,2,5,0
+fr,math,unmatched,23,6,1,1,5
+fr,sft,unmatched,23,1,0,1,0
+en,math,all,48,22,21,24,7
+en,sft,all,48,30,27,25,6
+en,math,matched,0,0,0,0,0
+en,sft,matched,0,0,0,0,0
+en,math,unmatched,48,22,21,24,7
+en,sft,unmatched,48,30,27,25,6

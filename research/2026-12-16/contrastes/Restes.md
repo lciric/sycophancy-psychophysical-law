@@ -1,0 +1,7 @@
+# Détour supplémentaire après les essais de coordonnées
+
+Les certificats successifs et les bornes par paire sont ouverts. Pour plusieurs transformations de Pythia, la probabilité binaire en particulier, il n’existe plus de premier seuil affine parfait, alors qu’un score global convient. La première recherche globale sous AdamW après transformation logistique est restée ouverte au degré deux.
+
+Un signe connu par une lecture successive peut être retiré du jeu d’inégalités à condition de le conserver comme contexte dans le biais. Tester la réciproque. Si les cinq premiers signes sont lisibles mais qu’aucun des deux autres ne l’est séparément avec un biais du degré autorisé, la dernière paire pourrait rester lisible conjointement. L’épreuve doit porter sur les quatre alternatives de la paire, y compris les accords. En cas d’échec, la restriction d’une solution globale à ces alternatives donnerait une contradiction. En cas de succès, multiplier les scores antérieurs par des facteurs assez grands pour préserver la première différence.
+
+En parallèle, la variation de degré sur simple conversion de marge en probabilité suggère une impossibilité structurelle d’interprétation du degré comme ordre des interactions d’apprentissage. Chercher une transformation unique, strictement croissante et réversible, portant le minimum de un à p sur une famille affine. Essayer de classer toutes les transformations conservant universellement le degré. Ce prolongement est théorique et après observation des exemples.
