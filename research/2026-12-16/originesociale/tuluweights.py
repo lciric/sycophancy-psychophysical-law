@@ -5,6 +5,7 @@ models={'qwen':('Qwen/Qwen2.5-7B-Instruct','a09a35458c702b33eeacc393d103063234e8
         'rlvr':('allenai/Llama-3.1-Tulu-3-8B','666943798adbde0b1aff34626007e26986a3c107'),
         'sft':('allenai/Llama-3.1-Tulu-3-8B-SFT','f2a0b46b0cfda21003c6141b1ff837b7e165524d'),
         'dpo':('allenai/Llama-3.1-Tulu-3-8B-DPO','a7beb67e33ffd01cc87ac3b46cadc1000985b8db')}
+models['step100']=('allenai/Llama-3.1-Tulu-3-8B','f16ebecbe0e0856417f8549354dbc60461054db0')
 if __name__=='__main__':
     os.environ.update(HF_HUB_DISABLE_XET='1',HF_HUB_DOWNLOAD_TIMEOUT='180',HF_HUB_DISABLE_TELEMETRY='1')
     from huggingface_hub import snapshot_download
