@@ -1,6 +1,6 @@
 # C142 · Qui le modèle suit-il lorsqu’il sait restituer les deux avis ?
 
-Question de Lazar, après les échecs de C135 à C141. G réformé, nouveau mandat ciblé. Plan interne de réplication et de réfutation, aucune validation extérieure ni réserve indépendante.
+Question initiale, après les échecs de C135 à C141. G réformé, nouveau mandat ciblé. Plan interne de réplication et de réfutation, aucune validation extérieure ni réserve indépendante.
 
 ## Avant la reformulation
 

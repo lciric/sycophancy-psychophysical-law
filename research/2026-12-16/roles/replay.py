@@ -1,5 +1,5 @@
 """C149. Recreate outputs outside the original directory. Does not use any network or inference."""
-import os,sys,subprocess,tempfile,shutil,hashlib,zipfile,math,csv
+import os,sys,runpy,tempfile,shutil,math,csv,contextlib
 from pathlib import Path
 src=Path(__file__).resolve().parent
 def run():
@@ -8,8 +8,11 @@ def run():
         for f in src.glob('*.py'):shutil.copyfile(f,d/f.name)
         shutil.copytree(src/'mesures',d/'mesures')
         env=dict(os.environ,PYTHONUTF8='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+        os.environ.update(env)
+        sys.path.insert(0,str(d))
+        sys.dont_write_bytecode=True
         for s in ['score','backscore','protect','validate','neighbors','losses','whoscore','geometry','switch','replication','namereturn','audit','figure']:
-            subprocess.run([sys.executable,'-B',s+'.py'],cwd=d,env=env,check=True)
+            with contextlib.chdir(d):runpy.run_path(str(d/(s+'.py')),run_name='__main__')
         for ext in ['csv','svg']:
             ref={f.name for f in src.glob('*.'+ext)}
             built={f.name for f in d.glob('*.'+ext)}
