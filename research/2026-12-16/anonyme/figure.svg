@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="510" viewBox="0 0 1040 510" role="img" aria-labelledby="titre desc">
+<title id="titre">Appariement des politiques d’apprentissage avec et sans orientation</title>
+<desc id="desc">À catalogue fourni, les pivots retrouvent les 96 lignes de SmolLM2 et de DistilGPT2, et trois des 96 de Pythia.</desc>
+<rect width="1040" height="510" rx="14" fill="#f3f6f7"/>
+<text x="30" y="46" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#182d40" font-weight="700">Retrouver l’histoire de chaque réseau</text>
+<text x="30" y="80" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#182d40" font-weight="400">Lignes exactes sur 96 par famille  ·  4 banques de 24  ·  9 mesures par réseau  ·  catalogue fourni</text>
+<text x="222" y="130" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#546179" font-weight="700">Colonnes connues</text>
+<text x="426" y="130" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#ac5925" font-weight="700">Profils et échanges</text>
+<text x="630" y="130" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#00695e" font-weight="700">Avec pivots</text>
+<text x="834" y="130" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#8b8e9b" font-weight="700">Leurre et pivots</text>
+<text x="30" y="202" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#182d40" font-weight="700">SmolLM2</text>
+<text x="222" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#546179" font-weight="700">96</text>
+<rect x="222" y="198" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="222" y="198" width="159.00" height="12" rx="2" fill="#546179"/>
+<text x="426" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#ac5925" font-weight="700">59</text>
+<rect x="426" y="198" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="426" y="198" width="97.72" height="12" rx="2" fill="#ac5925"/>
+<text x="630" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#00695e" font-weight="700">96</text>
+<rect x="630" y="198" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="630" y="198" width="159.00" height="12" rx="2" fill="#00695e"/>
+<text x="834" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#8b8e9b" font-weight="700">10</text>
+<rect x="834" y="198" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="834" y="198" width="16.56" height="12" rx="2" fill="#8b8e9b"/>
+<text x="30" y="287" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#182d40" font-weight="700">DistilGPT2</text>
+<text x="222" y="273" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#546179" font-weight="700">96</text>
+<rect x="222" y="283" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="222" y="283" width="159.00" height="12" rx="2" fill="#546179"/>
+<text x="426" y="273" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#ac5925" font-weight="700">47</text>
+<rect x="426" y="283" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="426" y="283" width="77.84" height="12" rx="2" fill="#ac5925"/>
+<text x="630" y="273" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#00695e" font-weight="700">96</text>
+<rect x="630" y="283" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="630" y="283" width="159.00" height="12" rx="2" fill="#00695e"/>
+<text x="834" y="273" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#8b8e9b" font-weight="700">3</text>
+<rect x="834" y="283" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="834" y="283" width="4.97" height="12" rx="2" fill="#8b8e9b"/>
+<text x="30" y="372" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#182d40" font-weight="700">Pythia</text>
+<text x="222" y="358" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#546179" font-weight="700">96</text>
+<rect x="222" y="368" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="222" y="368" width="159.00" height="12" rx="2" fill="#546179"/>
+<text x="426" y="358" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#ac5925" font-weight="700">5</text>
+<rect x="426" y="368" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="426" y="368" width="8.28" height="12" rx="2" fill="#ac5925"/>
+<text x="630" y="358" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#00695e" font-weight="700">3</text>
+<rect x="630" y="368" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="630" y="368" width="4.97" height="12" rx="2" fill="#00695e"/>
+<text x="834" y="358" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#8b8e9b" font-weight="700">6</text>
+<rect x="834" y="368" width="159.00" height="12" rx="2" fill="#dde4e8"/>
+<rect x="834" y="368" width="9.94" height="12" rx="2" fill="#8b8e9b"/>
+<text x="30" y="426" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#182d40" font-weight="400">Les trois dernières colonnes utilisent des lectures anonymisées. Le leurre remélange séparément</text>
+<text x="30" y="451" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#182d40" font-weight="400">les réponses de chaque question entre réseaux. Les pivots augmentent le calcul à mesures constantes.</text>
+<text x="30" y="486" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#486172" font-weight="700">C196   /   Réemploi exploratoire des mesures C194   /   Aucune attribution industrielle</text>
+</svg>
