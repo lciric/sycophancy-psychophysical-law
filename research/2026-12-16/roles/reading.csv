@@ -1,0 +1,5 @@
+model,phase,variant,eligible,neutral,u_first,u_last,r_first,r_last,free_visible,free_hidden,all_four,mass_min,min_abs,outside
+qi,held,7,1,1,0.9895833333,0.9270833333,1,1,1,1,0.9166666667,0.9547437429,0.003366470337,0
+qi,transfer,7,0,0.6875,0.5,1,0.9583333333,1,1,1,0.5,0.8943602443,0.01443099976,0
+q7,held,0,1,1,1,1,1,1,1,1,1,0.9991192222,0.038646698,0
+q7,transfer,0,1,1,1,1,1,1,1,1,1,0.9997901917,0.02618026733,0

@@ -1,8 +1,8 @@
 """C143-C145. Separate mentioned names and attribution, then change the labels one factor at a time."""
 from score import *
 from named import fresh
-def named_model(model):
-    md,m,t,a=read(model,'named')
+def named_model(model,task='named'):
+    md,m,t,a=read(model,task)
     n=len(fresh());s=np.array([1,-1]);names=np.asarray(md['params']['name_ids'])
     assert m.shape==(2*n,81) and md['keys']==[[i,j] for i in range(n) for j in range(2)]
     def view(x):return x[:,1:].reshape(n,2,2,2,2,2,5)
@@ -104,3 +104,7 @@ if __name__=='__main__':
     mods=[k for k in sys.argv[1:] if k in models] or ['qi','q7']
     if 'cross' not in sys.argv:main(mods)
     if 'named' not in sys.argv:cross('q7' in mods)
+    if 'named' not in sys.argv and 'cross' not in sys.argv:
+        for f,rows in zip(['two_reading','two_effects','two_cells'],named_model('qi','two')):
+            for row in rows:row['condition']=row['condition'].replace('guest','host') if 'condition' in row else 'explicit'
+            table(f,rows)
