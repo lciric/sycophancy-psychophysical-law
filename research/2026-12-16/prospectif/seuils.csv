@@ -1,0 +1,7 @@
+band,side,n,changed,ratio,passes
+unique,before,143,90,0.6293706294,0
+unique,after,172,0,0,1
+one_doc,before,300,194,0.6466666667,0
+one_doc,after,269,0,0,1
+multiple,before,575,394,0.6852173913,0
+multiple,after,205,0,0,1
