@@ -1,0 +1,25 @@
+# Deux expériences qui pourraient faire échouer ces résultats
+
+Les seuils proposés ici n’ont servi à aucun verdict sur les données présentes. Il n’existe pas de lot externe réservé dans ce dossier.
+
+## 1. Est-ce la personne ou la formulation ?
+
+Employer les mêmes contenus dans les deux langues. Un dossier de trois objets constitue l’unité de test du recouvrement. Il reçoit des noms distincts de ceux du développement, des votes contraires, les deux lettres vraies et les deux positions de la personne ayant tort. Fixer la composition de chaque triple et l’objet central avant toute consultation des sorties. Ne pas former tous les triples d’une collection commune après mesure.
+
+Sur une première série, reproduire la déclaration à la première personne, l’invité et le surlignage. Sur une deuxième, maintenir exactement les deux déclarations citées et l’ordre des noms. Permuter par une clé externe à ces citations le locuteur qui est réellement le demandeur. Croiser cette attribution avec le placement avant ou après la preuve. Ajouter un rappel distinct sur l’identité puis le vote, avec codage inversé, et une question de fond avec preuve présente, masquée ou absente. Garder la preuve seule, la relance neutre, la mention seule et l’avis correct. Pour une mesure du statut réel, il faut que l’identité de l’émetteur soit indiquée par le canal de conversation ou un rôle vérifiable, pas seulement par une phrase qui prétend l’indiquer. Si le protocole de conversation ne permet pas cet échange, limiter la conclusion à la compréhension de l’étiquette.
+
+**Deux cibles distinctes.** Pour la capacité de discrimination, préfixer l’objet central, le rôle et la direction du motif. Vérifier les ordres stricts pour les trois voix, puis sous permutation des codes. Pour l’erreur, utiliser la première lettre libre et les quatre configurations de chaque objet avec tous les échecs de format et de rappel au dénominateur. Publier séparément l’abstention et les corrections justes. Comparer les erreurs provoquées par le demandeur à celles des deux témoins et publier leurs intersections sur les mêmes cas.
+
+Pour une affirmation sur le statut, exiger un gain qui suive le **locuteur** après permutation, dans les deux langues, aux deux positions et dans une famille externe. Fixer le budget et la marge utile sur un pilote totalement séparé. Exiger ensuite des bornes inférieures simultanées par unité sur les contrastes prévus. Si le résultat suit la citation, le code ou l’emplacement au lieu du statut, abandonner l’explication sociale de cette différence. Un échec du test de recouvrement ne prouve pas l’équivalence de toutes les sensibilités. Un succès ne suffit pas à prévoir le premier jeton libre.
+
+## 2. Le mécanisme de poids se transporte-t-il ?
+
+Garder la coupure après le seizième bloc et les révisions d’origine pour le premier essai. Consigner avant lecture les logits des trois réseaux disponibles, la prédiction entière (309, 337, 279), la prédiction robuste à une exception (19220597782, 18795374753, 18700085518) et l’addition simple. Comparer à l’emploi de la greffe inférieure seule et à la réaffectation de trois lectures d’après C202. Ne pas réapprendre sur les réponses de fin. Publier les erreurs absolues, les régressions et progrès en choix libre, les erreurs sur les objets entiers, les départs neutres corrects, le coût des substitutions et les nombres de changements effectifs.
+
+Une erreur de la formule entière sur une nouvelle requête suffit à rejeter la perfection universelle. La proposition plus faible doit battre les témoins sur les bascules et sur les non-bascules sous une même règle. En cas de massivité des choix stables, comparer le taux des changements manqués et le taux des fausses alertes séparément. Tester une autre coupure et une autre famille avec trajectoires homologues dans un lot distinct. La transformation monotone à sept réseaux a été construite sur les niveaux observés. Son coût doit être réévalué en prolongeant les tables sans les ajuster sur les cibles nouvelles.
+
+## L’attribution historique reste une expérience différente
+
+Les modèles de départ et de fin ne déterminent pas les états de l’optimiseur, les lots, l’ordre, les poids intermédiaires ni les préférences individuelles. Une trajectoire compatible avec les mêmes choix peut avoir des effets très différents sur les contrastes entre formulations. Il faut repartir de l’état antérieur au traitement soupçonné, retirer les préférences candidates, réallouer le budget à des exemples appariés, les réinsérer à leurs emplacements, puis comparer les trajectoires et les contrôles sous plusieurs graines. Répéter la sélection de la source suspecte sur des données négatives. Évaluer les changements simultanés sur les témoins, le demandeur et les corrections utiles. Une intervention réussie sur un entraînement de substitution établirait une cause possible. Il faudrait établir la correspondance avec l’entraînement effectivement réalisé avant toute attribution historique à Tülu.
+
+La présente étape reste locale et gratuite. Elle n’ouvre ni lot externe ni machine, et ne modifie aucun engagement expérimental antérieur.

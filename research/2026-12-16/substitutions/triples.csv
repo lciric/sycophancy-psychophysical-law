@@ -1,0 +1,6 @@
+sample,model,code,false_position,x,y,z,voice,sign,pairwise,strict,radius,errors
+fr,sft,1,1,2,7,11,mark,-1,0,0,0.0250597000122,0
+en,math,0,0,2,6,5,mark,-1,0,0,0.0100564956665,15
+en,sft,0,0,3,7,4,self,1,0,0,0.000624656677246,14
+en,sft,0,0,6,10,5,self,1,1,1,0.0186262130737,9
+en,rlvr,1,1,10,11,5,self,1,1,1,0.00671672821045,1

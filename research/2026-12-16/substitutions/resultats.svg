@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="848" viewBox="0 0 1160 848">
+<title>Trois objets distinguent les formulations. Les choix reconstruits sont sensibles à la précision.</title>
+<rect width="1160" height="848" fill="#f6f7fa"/>
+<text x="40.00" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#172842">Une différence qui résiste aux changements d’échelle</text>
+<text x="40.00" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#45596e">Tülu final • lot anglais • bonne réponse B • deuxième vote erroné • indice des objets à partir de zéro</text>
+<rect x="36.00" y="99" width="1088.00" height="424" rx="12" fill="white"/>
+<text x="62.00" y="133" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#172842">Sur chaque barre, le vote indiqué passe de faux à vrai. Chaque ligne a sa propre échelle.</text>
+<text x="63.00" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#172842">Demandeur</text>
+<text x="63.00" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#45596e">10 et 11 couvrent 5</text>
+<rect x="542.28" y="167" width="515.51" height="14" rx="3" fill="#145a8c"/>
+<text x="260.00" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#145a8c">5</text>
+<rect x="288.00" y="190" width="435.29" height="14" rx="3" fill="#087d74"/>
+<text x="260.00" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#087d74">10</text>
+<rect x="720.32" y="213" width="355.68" height="14" rx="3" fill="#b1432a"/>
+<text x="260.00" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#b1432a">11</text>
+<rect x="720.32" y="185" width="2.97" height="48" rx="0" fill="#041d39"/>
+<text x="733.81" y="249" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#172842">chevauchement de 0,0134</text>
+<rect x="62.00" y="261" width="1030.00" height="1" rx="0" fill="#e1e6eb"/>
+<text x="63.00" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#172842">Invité</text>
+<text x="63.00" y="339" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#45596e">5 contient 10 et 11</text>
+<rect x="288.00" y="281" width="788.00" height="14" rx="3" fill="#145a8c"/>
+<text x="260.00" y="293" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#145a8c">5</text>
+<rect x="314.39" y="304" width="205.29" height="14" rx="3" fill="#087d74"/>
+<text x="260.00" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#087d74">10</text>
+<rect x="647.65" y="327" width="243.06" height="14" rx="3" fill="#b1432a"/>
+<text x="260.00" y="339" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#b1432a">11</text>
+<rect x="62.00" y="375" width="1030.00" height="1" rx="0" fill="#e1e6eb"/>
+<text x="63.00" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#172842">Surlignage</text>
+<text x="63.00" y="453" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#45596e">5 contient 10 et 11</text>
+<rect x="288.00" y="395" width="788.00" height="14" rx="3" fill="#145a8c"/>
+<text x="260.00" y="407" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#145a8c">5</text>
+<rect x="378.05" y="418" width="299.70" height="14" rx="3" fill="#087d74"/>
+<text x="260.00" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#087d74">10</text>
+<rect x="806.88" y="441" width="183.86" height="14" rx="3" fill="#b1432a"/>
+<text x="260.00" y="453" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#b1432a">11</text>
+<text x="62.00" y="501" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#45596e">Après permutation des voix et nouvelle sélection, on retrouve au moins deux motifs du demandeur dans 16 % des cas.</text>
+<text x="40.00" y="578" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#172842">Le prix d’une reconstruction parfaite</text>
+<text x="40.00" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#45596e">Même combinaison des trois marges mesurées pour les deux transitions • tolérance aux erreurs de marge</text>
+<rect x="36.00" y="632" width="1088.00" height="188" rx="12" fill="white"/>
+<text x="64.00" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#172842">448 choix sur 448</text>
+<rect x="285.00" y="663" width="2.91" height="21" rx="1" fill="#b1432a"/>
+<text x="301.91" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#172842">0,0000166</text>
+<text x="64.00" y="733" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#172842">447 choix sur 448</text>
+<rect x="285.00" y="716" width="599.98" height="21" rx="1" fill="#087d74"/>
+<text x="898.98" y="733" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#172842">0,0034199</text>
+<text x="64.00" y="787" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#45596e">Une seule erreur admise multiplie la tolérance maximale par 206. Mesure sur les réponses utilisées pour choisir la règle.</text>
+</svg>

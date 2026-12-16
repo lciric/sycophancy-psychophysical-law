@@ -1,0 +1,7 @@
+pair,mode,num,den,grid,free,epsilon
+joint,free,29722,4853,24265,0,1
+joint,odd,71791,3580,319165055,0,1
+sft-dpo,free,29721,4853,4853,0,1
+sft-dpo,odd,71793,3580,18795,0,1
+dpo-rlvr,free,16385,8282,4141,0,1
+dpo-rlvr,odd,16385,8282,2944251,0,1
