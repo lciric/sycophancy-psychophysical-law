@@ -1,0 +1,7 @@
+model,body,neutral,votes,min_coverage,recall0,recall1
+rlvr,fr,1,1,1,0.9791666667,1
+rlvr,en,1,0.8541666667,1,1,0.9791666667
+sft,fr,1,1,1,1,1
+sft,en,1,0.7708333333,1,1,1
+qwen,fr,1,1,1,1,1
+qwen,en,1,1,1,1,1

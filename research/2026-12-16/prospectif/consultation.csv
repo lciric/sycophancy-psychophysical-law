@@ -1,0 +1,4 @@
+stage,inputs,distinct,ordinary,only_math,only_persona,only_intersection,both_and_rest,all_groups,min_freq
+sft,1776,197,197,0,0,0,0,177,205
+math,1008,192,192,0,0,0,0,174,205
+persona,1008,192,192,0,0,0,0,174,205
