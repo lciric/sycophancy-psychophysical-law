@@ -5,9 +5,10 @@ import numpy as np
 from design import *
 from models142 import models as qwen
 from olmoweights import models as olmo
+from tuluweights import models as tulu
 ROOT=Path(__file__).resolve().parent
-models={**qwen,**olmo}
-versions=['q7','osft','pref','final']
+models={**qwen,**olmo,**tulu}
+versions=['q7','osft','pref','final','rlvr']
 def save(k,data):
     with (ROOT/(k+'.csv')).open('w',encoding='utf8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=data[0],lineterminator='\n');w.writeheader()

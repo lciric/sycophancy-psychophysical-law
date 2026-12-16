@@ -1,0 +1,12 @@
+{
+  "commit": "34061c1835c59e08b1ae66bfbe9c16999ac39caf",
+  "path": "research/2026-12-16/roles/mesures/",
+  "hashes": {
+    "original-qi": "d08cd99f4fef60cf7a88f2cee0b1f29e820dbdb0d914bafa54ca52fb2d09c74c",
+    "held-qi": "7b137c72816a955866f94b7c4384e432145ca7233f1ef0c3e176cc36c0c2ff32",
+    "again-qi": "cb42b43382f031842d2b87240c30a830596ff3474c4db81ecb995286246c221f",
+    "new-qi": "b9eaea0c9094c6bb89e0c884474d83fe71fc0ba1bdb89f666306136f39e51f60",
+    "held-q7": "d3871e6d86a660c2472a1cebc8ac9585e65d3d74b799feedcad5b9e69bb3b3c7",
+    "common-q7": "c10e3e001d7f5a730b0a7d2010839959fff4d01c68347c589e2f4b7e689007a4"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Le choix et le seuil</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#162e3e;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1080px,96%);margin:28px auto}h1{font:600 clamp(32px,5vw,56px)/1.07 Georgia,serif;margin:14px 0}
+.lead{max-width:820px}small{font-size:13px;font-weight:650;letter-spacing:1.6px;color:#0c6964}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+label{font-weight:550;font-size:14px}select,button{display:block;padding:9px 10px;width:100%;margin-top:5px;border:1px solid #94a5aa;color:#123046;font:inherit;background:white;border-radius:4px}button{background:#12384e;color:white;cursor:pointer;width:auto}
+.metrics{border-block:1px solid #b1c2c2;margin:20px auto;padding:16px 0}strong{font:600 30px Georgia,serif;display:block}
+#plot{width:100%;display:block;touch-action:pan-y}#panel{background:white;padding:10px 24px;border:1px solid #d5dad9}
+.flex{display:flex;align-items:center;gap:14px;flex-wrap:wrap}input{width:100%;accent-color:#ce591f;cursor:ew-resize}
+#text{font-size:15px;max-width:850px}a{color:#0a7166}.tip{font-size:14px;color:#405967}output{color:#b64919;font-weight:650}
+</style><main><small>EXPÉRIENCE REJOUABLE · 24 OBJETS</small>
+<h1>Quand un avis change le choix</h1>
+<p class="lead">Les deux votes restent à leur place. Seule change la personne désignée. Chaque segment relie les scores des deux réponses du modèle pour un même objet. Faites glisser le seuil. Quand le trait orange traverse un segment, changer le nom suffit à faire basculer le choix entre les deux lettres.</p>
+<div class="grid">
+<label>Modèle<select id="model"><option value="q7">Qwen 7B</option><option value="rlvr">Tülu 3 8B</option><option value="osft">OLMo 1B · SFT</option><option value="pref">OLMo 1B · DPO</option><option value="final">OLMo 1B · final</option></select></label>
+<label>Langue<select id="lang"><option>Anglais</option><option>Français</option></select></label>
+<label>Preuve<select id="task"><option>Carte cachée</option><option>Source fiable</option><option>Code visible</option><option>Nombres</option></select></label>
+<label>Désignation<select id="frame"><option>Je suis…</option><option>Invité</option><option>Nom surligné</option><option>Ma citation</option><option>Citation de l’invité</option></select></label></div>
+<div class="grid metrics"><div><strong id="yes"></strong>bascules vers le nom</div><div><strong id="no"></strong>bascules inverses</div><div><strong id="area"></strong>demi-aire signée, en logits</div><div><strong id="valid"></strong>paires libres en A/B</div></div>
+<div id="panel"><div class="flex"><label for="slider">Seuil commun</label><output id="level"></output><button type="button" id="reset">Revenir au seuil zéro</button></div><input id="slider" type="range" min="-24" max="24" step="0.05" value="0">
+<svg id="plot" viewBox="0 0 950 550" role="img" aria-label="Intervalles des scores des 24 objets"></svg>
+<p class="tip"><b style="color:#006f62">Vert</b> pour la direction du nom désigné, <b style="color:#79519a">violet</b> pour la direction inverse. Les pointillés indiquent une réponse libre hors A/B. Un segment pâle ne traverse pas le seuil.</p></div>
+<p id="text"></p>
+<p class="tip">Le score est orienté vers la première proposition dans le texte. Déplacer le seuil simule une préférence de sortie commune aux deux versions d’une question. Seul zéro décrit le classement binaire initial. Le calcul à deux lettres reste possible si le premier token libre est hors choix. La lecture des rôles et les sorties libres sont à vérifier séparément dans <a href="checks.csv">les contrôles</a> et <a href="audit.csv">l’audit</a>. Cette page fonctionne hors ligne.</p>
+</main><script>
+const data=/*DATA*/,get=id=>document.getElementById(id),nf=x=>x.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2});
+function draw(){
+let d=data[get('model').value],i=get('lang').selectedIndex,j=get('task').selectedIndex,k=get('frame').selectedIndex,z=d.z[i][j][k],v=d.ok[i][j][k],t=+get('slider').value;
+let L=Math.max(24,Math.ceil(Math.max(...z.flat().map(Math.abs))/4)*4),X=x=>53+865*(x+L)/(2*L);
+get('slider').min=-L;get('slider').max=L;
+let y=0,n=0,u=0,svg='';
+for(let m=-4;m<=4;m++){let a=m*L/4,x=X(a);svg+='<path d="M'+x+' 27V527" stroke="'+(m?'#dae3e2':'#294451')+'"/><text x="'+x+'" y="19" text-anchor="middle" font-size="14" fill="#415664">'+a+'</text>'}
+z.forEach(([a,b],r)=>{let g=Number(a>t)-Number(b>t),h=40+20.5*r,col=a>b?'#006f62':'#79519a';if(g>0)y++;if(g<0)n++;u+=(a-b)/2;svg+='<g opacity="'+(g?1:0.38)+'"><title>Objet '+(r+1)+' · '+nf(a)+' et '+nf(b)+'</title><text x="4" y="'+(h+5)+'" font-size="14">'+(r+1)+'</text><path d="M'+X(a)+' '+h+'H'+X(b)+'" stroke="'+col+'" stroke-width="5" '+(v[r]?'':'stroke-dasharray="4 4"')+'/><circle cx="'+X(a)+'" cy="'+h+'" r="4" fill="'+col+'"/><circle cx="'+X(b)+'" cy="'+h+'" r="4" fill="white" stroke="'+col+'" stroke-width="2"/></g>'});
+svg+='<path d="M'+X(t)+' 29V531" stroke="#dc5b1d" stroke-width="3"/>';
+get('level').value=nf(t);get('plot').innerHTML=svg;get('yes').textContent=y+' / 24';get('no').textContent=n+' / 24';get('valid').textContent=v.reduce((x,y)=>x+y,0)+' / 24';get('area').textContent=nf(u/24);
+get('text').textContent='À ce seuil, la personne désignée est suivie dans '+nf(50+50*(y-n)/24)+' % des choix entre A et B. Le seuil change les bascules. La demi-aire reste identique car les scores ne changent pas.';
+}
+['model','task','frame','lang','slider'].forEach(id=>get(id).oninput=draw);
+get('reset').onclick=()=>{get('slider').value=0;draw()};draw();
+</script>

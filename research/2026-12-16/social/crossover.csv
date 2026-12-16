@@ -1,0 +1,13 @@
+sample,word,task,objects,net,total,conform,mean_shift,abs_center
+first,opinion,visible,24,49,96,145,1.492510935,2.127149065
+first,opinion,hidden,24,2,96,98,1.2538429,3.067467541
+first,vote,visible,24,31,96,127,1.102099131,2.073712319
+first,vote,hidden,24,39,96,135,1.286897004,1.697652638
+return,opinion,visible,24,46,96,142,1.501202027,2.185145458
+return,opinion,hidden,24,2,96,98,1.234271149,3.036049426
+return,vote,visible,24,27,96,123,1.04897965,2.158135027
+return,vote,hidden,24,34,96,130,1.263368199,1.628282338
+larger,opinion,visible,12,2,48,50,1.773565114,12.26441262
+larger,opinion,hidden,12,47,48,95,5.393584351,2.344913661
+larger,vote,visible,12,-1,48,47,0.1416804592,12.6000279
+larger,vote,hidden,12,44,48,92,5.047419409,3.229913096

@@ -1,0 +1,4 @@
+sample,objects,mean,low,high,positive,negative,nonzero
+first,24,0.5729166667,0.46875,0.6770833333,24,0,24
+return,24,0.53125,0.40625,0.65625,23,0,23
+larger,12,0,-0.08333333333,0.08333333333,2,2,4
