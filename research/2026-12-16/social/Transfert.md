@@ -1,0 +1,5 @@
+# C153 · Réfutation entre familles et étapes
+
+Le plan C152 et les générateurs sont identiques pour les trois versions publiques d’OLMo 2 0425 1B. Utiliser le gabarit de dialogue et le tokenizer du modèle final pour les trois, puis vérifier que les empreintes des séquences concordent. Les noms doivent tenir en un seul token pour une restitution libre reconnue, sinon marquer le contrôle comme manqué. Si la compréhension échoue, conserver le déplacement des scores, les sorties hors A/B et les réponses déterministes mais suspendre l’inférence sociale. Il est possible qu’aucune version de cette famille n’atteigne le niveau requis.
+
+Comparer séparément SFT, DPO et Instruct, sans rechercher le meilleur point de la trajectoire. Les écarts d’une étape à la suivante concernent des ensembles de poids observés. Ils ne constituent ni un retrait d’exemples historiques ni une preuve que la procédure d’alignement est la cause des différences. Les contrastes sont secondaires. Le choix du modèle est motivé par la disponibilité des trois versions de la même lignée. Aucune sélection à partir des réponses de cette expérience.
