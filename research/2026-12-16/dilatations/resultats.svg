@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620">
+<title>Nombre de préférences collectives récupérables selon la liberté de mesure</title>
+<rect width="1160" height="620" fill="#faf8f3"/>
+<g font-family="Arial,sans-serif" fill="#162738">
+<text x="40" y="44" text-anchor="start" font-size="30" fill="#162738" font-weight="700">Quand la mesure efface la trace de l’apprentissage</text>
+<text x="40" y="78" text-anchor="start" font-size="18" fill="#162738" font-weight="400">Unité propre à chaque réseau, pentes entre 1 et K. Le lecteur connaît les réponses d’origine de chaque histoire.</text>
+<path d="M40 101L1120 101" stroke="#d2d7dc" stroke-width="1"/>
+<text x="40" y="138" text-anchor="start" font-size="19" fill="#162738" font-weight="700">Combien d’histoires sur 36 peut-on garantir en moyenne ?</text>
+<text x="40" y="167" text-anchor="start" font-size="16" fill="#162738" font-weight="400">Graine 31 · répétitions permises dans les prédictions</text>
+<path d="M87.0 197L87.0 477" stroke="#d2d7dc" stroke-width="1"/>
+<text x="87.0" y="503" text-anchor="middle" font-size="15" fill="#162738" font-weight="400">1</text>
+<path d="M270.33333333333337 197L270.33333333333337 477" stroke="#d2d7dc" stroke-width="1"/>
+<text x="270.33333333333337" y="503" text-anchor="middle" font-size="15" fill="#162738" font-weight="400">10</text>
+<path d="M453.6666666666667 197L453.6666666666667 477" stroke="#d2d7dc" stroke-width="1"/>
+<text x="453.6666666666667" y="503" text-anchor="middle" font-size="15" fill="#162738" font-weight="400">100</text>
+<path d="M637.0 197L637.0 477" stroke="#d2d7dc" stroke-width="1"/>
+<text x="637.0" y="503" text-anchor="middle" font-size="15" fill="#162738" font-weight="400">1000</text>
+<path d="M87 477.0L637 477.0" stroke="#d2d7dc" stroke-width="1"/>
+<text x="72" y="482.0" text-anchor="end" font-size="15" fill="#162738" font-weight="400">0</text>
+<path d="M87 408.6L637 408.6" stroke="#d2d7dc" stroke-width="1"/>
+<text x="72" y="413.6" text-anchor="end" font-size="15" fill="#162738" font-weight="400">9</text>
+<path d="M87 340.20000000000005L637 340.20000000000005" stroke="#d2d7dc" stroke-width="1"/>
+<text x="72" y="345.20000000000005" text-anchor="end" font-size="15" fill="#162738" font-weight="400">18</text>
+<path d="M87 271.8L637 271.8" stroke="#d2d7dc" stroke-width="1"/>
+<text x="72" y="276.8" text-anchor="end" font-size="15" fill="#162738" font-weight="400">27</text>
+<path d="M87 203.40000000000003L637 203.40000000000003" stroke="#d2d7dc" stroke-width="1"/>
+<text x="72" y="208.40000000000003" text-anchor="end" font-size="15" fill="#162738" font-weight="400">36</text>
+<path d="M87 203.40000000000003 H87.000 V203.400 H637" stroke="#263849" stroke-width="3" fill="none"/>
+<path d="M50 564L71 564" stroke="#263849" stroke-width="4"/>
+<text x="79" y="569" text-anchor="start" font-size="16" fill="#263849" font-weight="700">AdamW × 3</text>
+<path d="M87 203.40000000000003 H87.000 V203.400 H89.815 V211.000 H91.369 V218.600 H92.867 V226.200 H98.346 V233.800 H102.905 V241.400 H102.977 V249.000 H106.389 V256.600 H106.899 V264.200 H108.315 V271.800 H108.684 V279.400 H111.734 V287.000 H112.283 V294.600 H112.493 V302.200 H115.033 V309.800 H116.289 V317.400 H117.263 V325.000 H121.010 V332.600 H121.326 V340.200 H123.014 V347.800 H125.407 V355.400 H126.144 V363.000 H132.970 V370.600 H138.863 V378.200 H155.993 V385.800 H158.509 V393.400 H180.785 V401.000 H196.220 V408.600 H209.286 V416.200 H251.053 V423.800 H314.897 V431.400 H323.671 V439.000 H369.312 V446.600 H425.632 V454.200 H637" stroke="#a94017" stroke-width="3" fill="none"/>
+<path d="M204 564L225 564" stroke="#a94017" stroke-width="4"/>
+<text x="233" y="569" text-anchor="start" font-size="16" fill="#a94017" font-weight="700">SmolLM2</text>
+<path d="M87 203.40000000000003 H87.000 V203.400 H94.075 V211.000 H95.648 V218.600 H96.561 V226.200 H100.093 V233.800 H100.946 V241.400 H104.756 V249.000 H105.980 V256.600 H106.687 V264.200 H108.147 V271.800 H113.383 V279.400 H114.902 V287.000 H115.114 V294.600 H122.790 V302.200 H122.852 V309.800 H126.017 V317.400 H131.560 V325.000 H131.983 V332.600 H132.062 V340.200 H138.501 V347.800 H143.331 V355.400 H143.721 V363.000 H146.365 V370.600 H147.160 V378.200 H160.315 V385.800 H202.987 V393.400 H205.517 V401.000 H212.202 V408.600 H213.792 V416.200 H241.719 V423.800 H291.831 V431.400 H343.571 V439.000 H607.461 V446.600 H637" stroke="#007b71" stroke-width="3" fill="none"/>
+<path d="M358 564L379 564" stroke="#007b71" stroke-width="4"/>
+<text x="387" y="569" text-anchor="start" font-size="16" fill="#007b71" font-weight="700">Pythia</text>
+<path d="M87 203.40000000000003 H87.000 V203.400 H87.233 V211.000 H87.883 V218.600 H87.922 V226.200 H87.945 V233.800 H88.163 V241.400 H88.302 V249.000 H88.404 V256.600 H88.562 V264.200 H88.590 V271.800 H88.615 V279.400 H88.692 V287.000 H88.692 V294.600 H88.716 V302.200 H88.827 V309.800 H88.950 V317.400 H88.954 V325.000 H89.108 V332.600 H89.192 V340.200 H89.231 V347.800 H89.485 V355.400 H89.708 V363.000 H90.048 V370.600 H90.288 V378.200 H91.002 V385.800 H91.208 V393.400 H91.229 V401.000 H92.073 V408.600 H92.612 V416.200 H96.139 V423.800 H96.322 V431.400 H99.755 V439.000 H105.567 V446.600 H109.544 V454.200 H126.284 V461.800 H168.847 V469.400 H637" stroke="#73369c" stroke-width="3" fill="none"/>
+<path d="M512 564L533 564" stroke="#73369c" stroke-width="4"/>
+<text x="541" y="569" text-anchor="start" font-size="16" fill="#73369c" font-weight="700">DistilGPT2</text>
+<text x="360" y="532" text-anchor="middle" font-size="15" fill="#162738" font-weight="400">K · échelle logarithmique</text>
+<path d="M682 125L682 575" stroke="#d2d7dc" stroke-width="1"/>
+<text x="710" y="138" text-anchor="start" font-size="19" fill="#162738" font-weight="700">Le coût d’une réponse bijective</text>
+<text x="710" y="167" text-anchor="start" font-size="16" fill="#162738" font-weight="400">Pythia · SGD · graine 31 · fonction impaire</text>
+<text x="710" y="193" text-anchor="start" font-size="16" fill="#162738" font-weight="400">K = 1,36. Seules quatre lignes se confondent.</text>
+<path d="M760 308L910 237" stroke="#91a2ae" stroke-width="3"/>
+<path d="M760 308L910 379" stroke="#91a2ae" stroke-width="3"/>
+<path d="M1060 308L910 237" stroke="#91a2ae" stroke-width="3"/>
+<path d="M1060 308L910 379" stroke="#91a2ae" stroke-width="3"/>
+<path d="M910 237L910 379" stroke="#91a2ae" stroke-width="3"/>
+<circle cx="760" cy="308" r="22" fill="#a94017"/>
+<text x="760" y="314" text-anchor="middle" font-size="17" fill="white" font-weight="700">10</text>
+<circle cx="1060" cy="308" r="22" fill="#a94017"/>
+<text x="1060" y="314" text-anchor="middle" font-size="17" fill="white" font-weight="700">30</text>
+<circle cx="910" cy="237" r="22" fill="#263849"/>
+<text x="910" y="243" text-anchor="middle" font-size="17" fill="white" font-weight="700">8</text>
+<circle cx="910" cy="379" r="22" fill="#263849"/>
+<text x="910" y="385" text-anchor="middle" font-size="17" fill="white" font-weight="700">35</text>
+<text x="710" y="435" text-anchor="start" font-size="16" fill="#162738" font-weight="400">Un trait relie deux histoires pouvant donner</text>
+<text x="710" y="457" text-anchor="start" font-size="16" fill="#162738" font-weight="400">exactement la même observation.</text>
+<text x="710" y="506" text-anchor="start" font-size="24" fill="#007b71" font-weight="700">34 / 36</text>
+<text x="833" y="505" text-anchor="start" font-size="15" fill="#162738" font-weight="400">si les prédictions peuvent se répéter</text>
+<text x="710" y="552" text-anchor="start" font-size="24" fill="#a94017" font-weight="700">33,5 / 36</text>
+<text x="833" y="550" text-anchor="start" font-size="15" fill="#162738" font-weight="400">si chaque histoire doit servir une fois</text>
+<text x="40" y="602" text-anchor="start" font-size="14" fill="#162738" font-weight="400">C203 · Relecture de C176. La comparaison SGD et AdamW inclut aussi un changement de pas. Les nombres sont des garanties minimax.</text>
+</g></svg>

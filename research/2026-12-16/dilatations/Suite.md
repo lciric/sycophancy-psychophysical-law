@@ -1,0 +1,7 @@
+# Nouvelle tentative après l’obtention des deux prix par échanges
+
+Les certificats par paires donnent des seuils supérieurs à 100. Il reste possible qu’un cycle long y parvienne. Nous savons déjà que sur SmolLM2, AdamW et la graine 83, aucun cycle ne convient avant 1899707/23828. Un contrôle sur le même réseau et les deux graines pourrait suffire à réfuter le pronostic initial sur les cycles généraux. 
+
+Prendre chaque intervalle de pente, redistribuer ses coefficients par un potentiel de sommet dont la somme sur un cycle s’annule, puis autoriser provisoirement une dérivée différente sur chaque arête. Toute exclusion obtenue dans ce problème plus favorable à l’adversaire restera valable avec une dérivée commune. Vérifier les potentiels en entiers. Réunir ensuite les contraintes des rivaux restants. Un échec de cette relaxation laisse la question ouverte. Budget de calcul local borné, sans nouvelle location.
+
+Autre comparaison. Sur chaque catalogue, prendre neuf lecteurs ordinaux par colonne, direct, transport et blanchiment avec chacun des trois espacements, puis neuf espacements directs choisis sans utiliser le catalogue pour établir leur échelle. Choix hors graine et architecture. Refaire la sélection sous les permutations. Les résultats des 25 règles de la deuxième série sont déjà connus. Coût exprimé en nombres de lectures et d’affectations, sans égalité du nombre d’opérations. Mesurer aussi le transfert d’une déformation de la première tentative de chaque graine sur l’autre.

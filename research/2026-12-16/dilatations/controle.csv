@@ -1,0 +1,13 @@
+bank,raw,order
+smol_sgd_31_36,strict,beaten
+smol_adam_31_36,strict,tie
+smol_sgd_83_36,strict,beaten
+smol_adam_83_36,strict,beaten
+pythia_sgd_31_36,strict,beaten
+pythia_adam_31_36,strict,tie
+pythia_sgd_83_36,strict,beaten
+pythia_adam_83_36,strict,beaten
+third_sgd_31_36,strict,tie
+third_adam_31_36,strict,tie
+third_sgd_83_36,strict,tie
+third_adam_83_36,strict,tie
