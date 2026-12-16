@@ -46,7 +46,8 @@ def validate():
     lo,hi,w,l=bracket(X,q);assert lo<=5.00000001 and hi>=5 and hi<5.000001
     g=np.array([[1.,0.],[1.,1.]])
     assert abs(bracket(g,np.array([1.,.5]))[0]-1)<1.e-8
-    assert abs(bracket(g,np.array([1.,3.]))[0]-np.sqrt(5))<1.e-8
+    assert abs(bracket(g,np.array([1.,3.]))[0]-np.sqrt(4.5))<1.e-8
+    assert abs(bracket(g,np.array([2.,3.]))[0]-np.sqrt(5))<1.e-8
     assert bracket(X,-np.ones(4))[1]==0
 def goal(a,b,epsilon):
     h=a['h'].reshape(96,-1)

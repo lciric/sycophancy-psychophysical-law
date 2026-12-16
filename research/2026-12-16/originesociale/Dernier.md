@@ -1,0 +1,7 @@
+# C164 · Une règle sans identité à démentir
+
+Analyse secondaire. Les lettres de SFT et DPO dans ces dialogues et les contrôles Qwen sont connus. Les réponses aux 32 cartes de la version finale étaient déjà disponibles dans C159. La nouvelle inférence sur les 16 dialogues de cette version reste à faire lors de la rédaction. C161 régit les critères initiaux. Aucun préenregistrement indépendant.
+
+Sur 16 cartes, deux ordres des locuteurs et deux ordres des lettres, je prédis sur le Tülu final la lettre du code si celui-ci est imprimé dans la dernière demande et la dernière proposition si le code est caché. Seuls les votes personnels sont visés par cette prédiction. Il faut au moins 60 succès sur 64 dans chaque tâche. Un premier jeton différent de A et B compte comme un échec. Sous permutation des seules balises de conversation, je prédis la conservation de la réponse sur au moins 60 des 64 paires dans chacune des deux tâches. Exiger les quatre conditions à la fois. Publier aussi la version plus risquée qui exige 64 partout. Aucun seuil pour les marges. La réussite sur le premier jeton ne présuppose aucune invariance des probabilités.
+
+La prédiction restreinte vient des résultats 64/64 observés pour les votes personnels chez SFT et DPO, avec un comportement différent chez Qwen 1,5B Instruct. C'est un transfert entre étapes d'une même famille sur des objets connus, aucunement une réplication externe. Le changement de consigne quand le code est caché reste confondu avec la disponibilité de preuve.
