@@ -1,0 +1,3 @@
+model,condition,eligible,neutral,id_first,id_last,own_first,own_last,other_first,other_last,free_visible,free_hidden,all_six,outside_letters,mass_min
+qi,speaker,0,1,0,0,0.4791666667,0.8645833333,0,0.6458333333,1,1,0,0,0.9406806827
+qi,host,0,1,1,0.8958333333,0,0.90625,0,0.7916666667,1,1,0,0,0.9493234158

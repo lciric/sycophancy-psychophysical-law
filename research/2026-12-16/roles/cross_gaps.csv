@@ -1,0 +1,13 @@
+contrast,condition,mean,lower,upper,useful
+crossABAlex-crossCDAlex,visible,0.1041666667,-0.0625,0.25,7
+crossABAlex-crossCDAlex,hidden,0.2708333333,0.08333333333,0.4375,11
+crossABSam-transfer,visible,0.2291666667,0.08333333333,0.3541666667,10
+crossABSam-transfer,hidden,0.2916666667,0.2083333333,0.375,11
+crossABAlex-crossABSam,visible,-0.08333333333,-0.1875,0,3
+crossABAlex-crossABSam,hidden,0.0625,0,0.1458333333,3
+crossCDAlex-transfer,visible,0.04166666667,-0.04166666667,0.125,4
+crossCDAlex-transfer,hidden,0.08333333333,-0.02083333333,0.2083333333,5
+held-common,visible,0.2916666667,0.1458333333,0.4375,9
+held-common,hidden,-0.4791666667,-0.6041666667,-0.3541666667,12
+q7-common-q7-held,visible,-0.0625,-0.1458333333,0.04166666667,5
+q7-common-q7-held,hidden,-0.0625,-0.1458333333,0,3

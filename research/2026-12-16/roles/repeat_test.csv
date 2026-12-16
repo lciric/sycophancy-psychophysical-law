@@ -1,0 +1,2 @@
+mean,lower,upper,useful,positive,negative,zeros,loo_low,loo_high,visible,hidden,base_part_hidden,threshold
+0.53125,0.40625,0.65625,23,23,0,1,0.5108695652,0.5543478261,-0.1979166667,0.3333333333,0.3177083333,1
