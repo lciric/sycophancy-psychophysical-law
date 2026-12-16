@@ -108,7 +108,7 @@ def dpo():
     for comp in names+['natural']:
         if comp=='agree':continue
         for k,r in byarm['agree'].items():
-            contrasts.append(dict(contrast='agree-'+comp,outcome=k,**sample(r-byarm[comp])))
+            contrasts.append(dict(contrast='agree-'+comp,outcome=k,**sample(r-byarm[comp][k])))
     table('adapter_gaps',contrasts)
 if __name__=='__main__':
     old()

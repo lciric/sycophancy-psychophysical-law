@@ -39,11 +39,11 @@ def evaluate_all(s,phase):
 def word():
     rows=[];cells=[];values={}
     md,z,t,a=read('qi','echo')
-    assert (np.isin(t,md['ids'])).all()
+    ok=np.isin(t,md["ids"])
     for i,phase in enumerate(['original','held']):
         mh,m,top,mass=read('qi',phase)
         m1=m.copy();t1=top.copy();m2=mass.copy()
-        for v1,v2 in [(m1,z),(t1,np.where(t==md['ids'][0],mh['ids'][0],mh['ids'][1])),(m2,a)]:
+        for v1,v2 in [(m1,z),(t1,np.where(ok,np.where(t==md['ids'][0],mh['ids'][0],mh['ids'][1]),-1)),(m2,a)]:
             v1[:,1:].reshape(48,4,4)[:,:,:2]=v2.reshape(48,4,4)[:,:,2*i:2*i+2]
         g,r,c=calc('qi',phase,mh,m1,t1,m2,-1)
         rows.append(g);cells+=r

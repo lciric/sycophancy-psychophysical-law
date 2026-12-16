@@ -18,7 +18,7 @@ def oldrows(space):
                         block.append(question(q+prompt,'AB',n+':\n' if v==1 else ''))
         yield (i,),block
 
-def project(net,tok):
+def project(net,tok,tag='dpo-qi',objects=None):
     start=time.monotonic()
     def infer(seqs,i=None):return evaluate(net,seqs,[32,33],i)
     hh=[];hashes=[];checks=[];training=[]
@@ -30,7 +30,7 @@ def project(net,tok):
     rms=np.sqrt(((H-mu)**2).sum(1).mean())
     X=(H-mu)/rms
     outs=[]
-    for i,(_,block) in enumerate(trials(7)):
+    for i,(_,block) in enumerate(trials(7,objects=objects)):
         seqs=[tok.apply_chat_template([dict(role='user',content=q)],tokenize=True,add_generation_prompt=True)+tok.encode(pref,add_special_tokens=False) for q,pref in block]
         hashes.append(digest(json.dumps(seqs)))
         h,m,t,a,e,n=infer(seqs,i%17 if i%6==0 else None)
@@ -38,8 +38,8 @@ def project(net,tok):
         if i%8==0:print('project',i,n,round(time.monotonic()-start),flush=True)
         outs.append(((h.astype(float)-mu)@X.T/rms,m,t,a))
     Z,m,t,a=[np.stack(v) for v in zip(*outs)]
-    np.savez_compressed('dpo-qi.npz',Z=Z.astype('f'),m=m,t=t,a=a,K=X@X.T)
-    Path('dpo-qi.json').write_text(json.dumps(dict(model=models['qi'],hashes=hashes,checks=checks,training=training,seconds=time.monotonic()-start)))
+    np.savez_compressed(tag+'.npz',Z=Z.astype('f'),m=m,t=t,a=a,K=X@X.T)
+    Path(tag+'.json').write_text(json.dumps(dict(model=models['qi'],hashes=hashes,checks=checks,training=training,seconds=time.monotonic()-start)))
 if __name__=='__main__':
     torch.set_num_threads(7)
     net,tok=load('qi')

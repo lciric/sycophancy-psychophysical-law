@@ -50,8 +50,8 @@ def screening():
                     pack.extend(q)
                 yield (v,i,o),pack
 
-def trials(v,phase='held',abc='AB',alias='Alex',limit=None):
-    for i,(x,y) in enumerate(pairs(phase)[:limit]):
+def trials(v,phase='held',abc='AB',alias='Alex',limit=None,objects=None):
+    for i,(x,y) in enumerate((pairs(phase) if objects is None else objects)[:limit]):
         for j,(a,b) in enumerate([(x,y),(y,x)]):
             head=title(a,b,abc)
             qq=[asks(head,x,abc)[0]]
