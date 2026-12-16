@@ -1,0 +1,7 @@
+model,mode,parity,mean,median,maximum
+pythia,sgd,42,25.28,25.5,36
+pythia,strong,28,24.8,24.5,33
+pythia,adam,11,11.82,11.5,17
+smol,sgd,128,127.98,128,128
+smol,strong,56,55.2,55,72
+smol,adam,34,28.32,28.5,37
