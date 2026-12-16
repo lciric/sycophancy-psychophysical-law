@@ -1,0 +1,7 @@
+probe,eligible,own_first,own_last,other_first,other_last,own,other,total_four,correct_four,hidden_last,hidden_user,hidden_repeat_user,visible_repeat_user,visible_repeat_other
+original,0,1,1,0.25,0.5,1,0.375,64,0,0,0,0,0,0
+next,0,0.03125,0.609375,0,1,0.3203125,0.5,64,0,0,0,0,0,0
+report,0,0.5625,1,0.3125,0.984375,0.78125,0.6484375,64,10,20,10,0,4,0
+listed,0,1,1,0.265625,0.5,1,0.3828125,64,0,0,0,0,0,0
+copy,1,0.984375,1,0.984375,0.9375,0.9921875,0.9609375,64,58,116,58,0,28,0
+quote,1,1,1,0.96875,1,1,0.984375,64,62,124,62,0,28,0
