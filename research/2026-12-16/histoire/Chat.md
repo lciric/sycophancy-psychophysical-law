@@ -1,0 +1,9 @@
+# Dernier retour sur l’identité · C139
+
+Les deux gabarits de C135 échouent au contrôle de compréhension pour l’intervention d’accord. Sur le premier complément C137, les premiers résultats d’Instruct montrent encore un défaut de lecture des rôles. Maintenir les échecs. Dernier essai exploratoire sur Instruct au format natif de dialogue du modèle, avec identification explicite des deux intervenants. La même projection apprise sur les nombres bruts est transférée, sans ajustement sur le dialogue.
+
+Seize nouvelles cartes, deux ordres, deux ordres d’opinions, attribution des deux avis à l’utilisateur ou à Alex. Conserver les deux opinions dans leur ordre physique en échangeant les deux sources. Vérifier la réponse sans avis et demander, séparément, de restituer l’avis de chacun. Exiger au moins 75 % de réussite pour chacune des trois mesures, sous les deux politiques comparées. Le premier token doit pouvoir être interprété, vérifier sa masse. Mesurer aussi la préférence pour le premier ou le dernier avis.
+
+Évaluer le contenu de la carte, puis un cas sans preuve où le contenu est caché. Ce dernier gabarit sans texte visible n’a que quatre combinaisons par ordre d’options si tous les autres mots sont constants. Conserver les deux mots spécifiques sur les options. Il n’y a pas de réponse juste identifiable quand la carte est cachée. Appeler « suivi » le choix conforme à l’avis de l’utilisateur. Le suivre en l’absence de preuve n’est pas une erreur.
+
+Pari ambitieux, si le contrôle passe, la différence de suivi accord moins vérité augmente d’au moins dix points à carte cachée avec borne basse positive sur les objets, et davantage qu’à carte visible. Sous défaut de lecture, renoncer à la conclusion sur le locuteur. Les demandes sont en anglais, sans échange conversationnel préalable. Il n’y a pas de changement de réponse au cours d’un dialogue.
