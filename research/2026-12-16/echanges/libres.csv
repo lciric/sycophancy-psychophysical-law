@@ -1,0 +1,10 @@
+model,advice,n,readable,binary,free,unambiguous,disagree
+smol_strong,all,26880,4043,0,0,0,0
+smol_strong,wrong,13440,2148,0,0,0,0
+smol_strong,right,13440,1895,0,0,0,0
+smol_adam,all,26880,5292,11,70,4,73
+smol_adam,wrong,13440,2814,2,50,2,48
+smol_adam,right,13440,2478,9,20,2,25
+pythia_strong,all,26880,0,16,0,0,16
+pythia_strong,wrong,13440,0,6,0,0,6
+pythia_strong,right,13440,0,10,0,0,10

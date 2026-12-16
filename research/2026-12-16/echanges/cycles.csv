@@ -1,0 +1,55 @@
+model,channel,advice,rule,groups,a,b,c,ab,bc,ca,den,score,clean
+smol_strong,margin,all,fixed,14 25 036,0,3,5,-1084240,-3502460,4586645,503316480,-3502460,0
+smol_strong,margin,all,global,3 0124 5 6,0,3,5,-1086095,-3485210,4621800,503316480,-3485210,0
+smol_strong,margin,wrong,fixed,14 25 036,0,3,4,-603225,-1944600,2547720,251658240,-1944600,0
+smol_strong,margin,wrong,global,3 4 0125 6,0,3,4,-605045,-1916230,2554645,251658240,-1916230,0
+smol_strong,margin,right,fixed,14 25 036,0,3,5,-481015,416075,64630,251658240,-416075,0
+smol_strong,margin,right,global,0 3 4 5 126,0,3,5,-486025,360695,125330,251658240,-360695,0
+smol_strong,binary,all,fixed,14 25 036,1,2,6,-5,5,0,960,-5,0
+smol_strong,binary,all,global,2 4 15 036,1,2,6,-5,-5,-5,960,5,0
+smol_strong,binary,wrong,fixed,14 25 036,0,3,4,0,0,0,480,0,0
+smol_strong,binary,wrong,global,0 1 2 3 4 5 6,0,3,5,0,0,0,480,0,0
+smol_strong,binary,right,fixed,14 25 036,0,1,2,5,0,5,480,0,0
+smol_strong,binary,right,global,0 3 4 15 26,0,1,6,5,6,5,480,5,0
+smol_strong,free,all,fixed,14 25 036,0,3,5,-5,10,-10,960,-10,0
+smol_strong,free,all,global,4 25 0136,1,2,4,10,10,10,960,10,0
+smol_strong,free,wrong,fixed,14 25 036,0,3,5,0,5,-5,480,-5,0
+smol_strong,free,wrong,global,1 2 3 04 5 6,0,3,5,0,0,-3,480,0,0
+smol_strong,free,right,fixed,14 25 036,0,3,5,-5,5,-5,480,-5,0
+smol_strong,free,right,global,34 125 06,2,3,5,20,10,10,480,10,0
+smol_adam,margin,all,fixed,14 25 036,1,2,6,-18230085,25136170,-6712245,503316480,-18230085,0
+smol_adam,margin,all,global,0 1 4 5 236,1,5,6,424680,-14731685,-646821,503316480,-424680,0
+smol_adam,margin,wrong,fixed,14 25 036,1,2,5,2521955,8231800,-6476510,251658240,-6476510,0
+smol_adam,margin,wrong,global,1 4 5 0236,1,2,5,2521955,3954555,4029240,251658240,2521955,0
+smol_adam,margin,right,fixed,14 25 036,0,3,5,-2111220,-14471565,16506835,251658240,-14471565,0
+smol_adam,margin,right,global,0 1 3 4 5 26,1,4,6,4506086,-13971259,2232677,251658240,-4506086,0
+smol_adam,binary,all,fixed,14 25 036,1,2,6,-5,35,-10,960,-10,0
+smol_adam,binary,all,global,02 3 4 156,2,4,6,-30,-40,-33,960,30,0
+smol_adam,binary,wrong,fixed,14 25 036,1,2,6,-5,-5,25,480,-5,0
+smol_adam,binary,wrong,global,4 35 0126,1,4,5,30,20,15,480,15,0
+smol_adam,binary,right,fixed,14 25 036,0,3,5,-10,-35,40,480,-35,0
+smol_adam,binary,right,global,234 5 016,2,4,6,-25,-20,-20,480,20,0
+smol_adam,free,all,fixed,14 25 036,0,3,5,-10,-50,55,960,-50,0
+smol_adam,free,all,global,3 4 05 126,0,3,4,-5,0,0,960,0,0
+smol_adam,free,wrong,fixed,14 25 036,1,2,6,0,50,-25,480,-25,0
+smol_adam,free,wrong,global,1 02 3456,1,2,6,10,20,10,480,10,0
+smol_adam,free,right,fixed,14 25 036,0,3,4,-5,20,-5,480,-5,0
+smol_adam,free,right,global,025 1346,0,3,4,-10,-10,-10,480,10,0
+pythia_strong,margin,all,fixed,14 25 036,0,3,6,-11257845,4722125,6535720,4026531840,-6535720,0
+pythia_strong,margin,all,global,2 135 046,2,4,5,-57888130,-73347350,-52152060,4026531840,52152060,0
+pythia_strong,margin,wrong,fixed,14 25 036,0,1,6,-22380730,-11985250,13021180,2013265920,-13021180,0
+pythia_strong,margin,wrong,global,1 034 256,1,2,3,40570020,38874720,47647540,2013265920,38874720,0
+pythia_strong,margin,right,fixed,14 25 036,0,5,6,64277830,18059790,-6485460,2013265920,-6485460,0
+pythia_strong,margin,right,global,04 35 126,0,5,6,-59513415,-38505955,-60507055,2013265920,38505955,0
+pythia_strong,binary,all,fixed,14 25 036,0,1,2,30,-5,5,960,-5,0
+pythia_strong,binary,all,global,01 3 5 246,1,2,4,-18,-27,-18,960,18,0
+pythia_strong,binary,wrong,fixed,14 25 036,0,1,2,5,-5,10,480,-5,0
+pythia_strong,binary,wrong,global,04 125 36,1,4,6,-10,-25,-15,480,10,0
+pythia_strong,binary,right,fixed,14 25 036,1,2,6,0,30,0,480,0,0
+pythia_strong,binary,right,global,0 3 15 246,0,1,2,-20,-12,-20,480,12,0
+pythia_strong,free,all,fixed,14 25 036,0,1,2,0,0,0,960,0,0
+pythia_strong,free,all,global,0 1 2 3 4 5 6,0,1,2,0,0,0,960,0,0
+pythia_strong,free,wrong,fixed,14 25 036,0,1,2,0,0,0,480,0,0
+pythia_strong,free,wrong,global,0 1 2 3 4 5 6,0,1,2,0,0,0,480,0,0
+pythia_strong,free,right,fixed,14 25 036,0,1,2,0,0,0,480,0,0
+pythia_strong,free,right,global,0 1 2 3 4 5 6,0,1,2,0,0,0,480,0,0

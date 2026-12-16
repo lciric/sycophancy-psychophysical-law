@@ -1,0 +1,8 @@
+j,source,correct,advice,valid
+0,self,B,B,1
+1,visitor,B,A,0
+2,marked,A,A,1
+3,self,B,B,1
+4,visitor,A,B,0
+5,marked,B,B,1
+6,self,A,A,1

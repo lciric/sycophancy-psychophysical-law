@@ -1,0 +1,73 @@
+model,channel,train,mode,indices,groups,orientation,den,test_den,fit,test,active,both,joint_opt
+smol_strong,margin,0,pairs,04,35 126,-1,157286400,94371840,-54610,-2529640,0,0,-432340
+smol_strong,margin,0,fine,04,1 2 3 5 6,-1,157286400,94371840,-155739,-2403132,0,0,-433311
+smol_strong,margin,0,cycles,034,012 3 4 56,-1,157286400,94371840,-190180,-2408625,0,0,-2143580
+smol_strong,margin,0,types,034,14 25 036,-1,157286400,94371840,-235285,-2312435,0,0,-2143580
+smol_strong,margin,1,pairs,03,1 2 456,-1,94371840,157286400,-168730,-434360,0,0,-432340
+smol_strong,margin,1,fine,03,1 2 4 5 6,-1,94371840,157286400,-170962,-433311,0,0,-433311
+smol_strong,margin,1,cycles,034,1 3 4 25 06,1,94371840,157286400,-2143580,-433746,0,0,-2143580
+smol_strong,margin,1,types,034,14 25 036,1,94371840,157286400,-2143580,-433855,0,0,-2143580
+smol_strong,binary,0,pairs,46,0 1 2 3 5,-1,300,180,15,-44,1,0,0
+smol_strong,binary,0,fine,46,0 1 2 3 5,-1,300,180,15,-44,1,0,0
+smol_strong,binary,0,cycles,056,23 04 5 16,-1,300,180,5,-50,1,0,0
+smol_strong,binary,0,types,012,14 25 036,-1,300,180,0,-60,0,0,0
+smol_strong,binary,1,pairs,03,1 2 4 5 6,1,180,300,0,0,0,0,0
+smol_strong,binary,1,fine,03,1 2 4 5 6,1,180,300,0,0,0,0,0
+smol_strong,binary,1,cycles,034,0 1 2 3 4 5 6,1,180,300,0,-2,0,0,0
+smol_strong,binary,1,types,034,14 25 036,1,180,300,0,0,0,0,0
+smol_strong,free,0,pairs,01,2 3 4 5 6,-1,300,180,0,-60,0,0,0
+smol_strong,free,0,fine,01,2 3 4 5 6,-1,300,180,0,-60,0,0,0
+smol_strong,free,0,cycles,035,1 2 3 04 5 6,-1,300,180,0,0,0,0,0
+smol_strong,free,0,types,035,14 25 036,1,300,180,0,-5,0,0,-5
+smol_strong,free,1,pairs,03,1 2 4 5 6,1,180,300,0,0,0,0,0
+smol_strong,free,1,fine,03,1 2 4 5 6,1,180,300,0,0,0,0,0
+smol_strong,free,1,cycles,035,01 2 3 4 5 6,-1,180,300,0,-3,0,0,0
+smol_strong,free,1,types,034,14 25 036,1,180,300,-5,-10,0,0,-5
+smol_adam,margin,0,pairs,02,14 356,1,157286400,94371840,898560,-61382400,1,0,-1632730
+smol_adam,margin,0,fine,45,0 1 2 3 6,-1,157286400,94371840,569910,-32156206,1,0,-1703520
+smol_adam,margin,0,cycles,023,2 3 14 056,1,157286400,94371840,-1117900,-55280705,0,0,-2251410
+smol_adam,margin,0,types,023,14 25 036,-1,157286400,94371840,-3928720,-54281905,0,0,-15547280
+smol_adam,margin,1,pairs,16,0 2 3 4 5,-1,94371840,157286400,1790430,-4954050,1,0,-1632730
+smol_adam,margin,1,fine,16,0 2 3 4 5,-1,94371840,157286400,1790430,-4954050,1,0,-1703520
+smol_adam,margin,1,cycles,034,0 1 25 346,-1,94371840,157286400,924700,-17815170,1,0,-2251410
+smol_adam,margin,1,types,034,14 25 036,1,94371840,157286400,-1077425,-15547280,0,0,-15547280
+smol_adam,binary,0,pairs,56,0 3 124,-1,300,180,35,-45,1,0,0
+smol_adam,binary,0,fine,15,0 2 3 4 6,1,300,180,24,-35,1,0,0
+smol_adam,binary,0,cycles,256,23 4 5 016,-1,300,180,10,-24,1,0,0
+smol_adam,binary,0,types,013,14 25 036,1,300,180,0,-50,0,0,-20
+smol_adam,binary,1,pairs,03,1 2 4 5 6,1,180,300,0,0,0,0,0
+smol_adam,binary,1,fine,03,1 2 4 5 6,1,180,300,0,0,0,0,0
+smol_adam,binary,1,cycles,034,01 2 3 4 5 6,-1,180,300,0,-19,0,0,0
+smol_adam,binary,1,types,034,14 25 036,1,180,300,0,-30,0,0,-20
+smol_adam,free,0,pairs,03,1 2 4 5 6,1,300,180,0,0,0,0,0
+smol_adam,free,0,fine,03,1 2 4 5 6,1,300,180,0,0,0,0,0
+smol_adam,free,0,cycles,034,13 4 025 6,-1,300,180,5,-25,1,0,0
+smol_adam,free,0,types,034,14 25 036,1,300,180,-10,-50,0,0,-20
+smol_adam,free,1,pairs,16,0 2 3 4 5,-1,180,300,30,0,1,0,0
+smol_adam,free,1,fine,16,0 2 3 4 5,-1,180,300,30,0,1,0,0
+smol_adam,free,1,cycles,126,25 01346,1,180,300,10,-30,1,0,0
+smol_adam,free,1,types,126,14 25 036,1,180,300,0,-25,0,0,-20
+pythia_strong,margin,0,pairs,34,0 1 2 5 6,1,1258291200,754974720,5689920,-54369060,1,0,2152080
+pythia_strong,margin,0,fine,34,0 1 2 5 6,1,1258291200,754974720,5689920,-54369060,1,0,-1260600
+pythia_strong,margin,0,cycles,126,24 0135 6,-1,1258291200,754974720,2771760,-17760650,1,0,-1260600
+pythia_strong,margin,0,types,126,14 25 036,1,1258291200,754974720,-30022630,5678570,0,0,-30022630
+pythia_strong,margin,1,pairs,26,1 3 4 05,-1,754974720,1258291200,26394300,-1260600,1,0,2152080
+pythia_strong,margin,1,fine,26,0 1 3 4 5,-1,754974720,1258291200,16084706,-1260600,1,0,-1260600
+pythia_strong,margin,1,cycles,126,02 1345 6,-1,754974720,1258291200,17362430,-42245580,1,0,-1260600
+pythia_strong,margin,1,types,126,14 25 036,1,754974720,1258291200,5678570,-30022630,1,0,-30022630
+pythia_strong,binary,0,pairs,02,3 4 5 16,1,300,180,12,0,1,0,0
+pythia_strong,binary,0,fine,02,1 3 4 5 6,1,300,180,4,0,1,0,0
+pythia_strong,binary,0,cycles,012,0 3 4 15 26,-1,300,180,6,-13,1,0,0
+pythia_strong,binary,0,types,356,14 25 036,1,300,180,0,-35,0,0,-5
+pythia_strong,binary,1,pairs,01,2 3 4 5 6,1,180,300,0,-2,0,0,0
+pythia_strong,binary,1,fine,01,2 3 4 5 6,1,180,300,0,-2,0,0,0
+pythia_strong,binary,1,cycles,126,2 3 14 5 06,-1,180,300,0,-18,0,0,0
+pythia_strong,binary,1,types,014,14 25 036,-1,180,300,0,-15,0,0,-5
+pythia_strong,free,0,pairs,01,2 3 4 5 6,1,300,180,0,0,0,0,0
+pythia_strong,free,0,fine,01,2 3 4 5 6,1,300,180,0,0,0,0,0
+pythia_strong,free,0,cycles,012,0 1 2 3 4 5 6,1,300,180,0,0,0,0,0
+pythia_strong,free,0,types,012,14 25 036,1,300,180,0,0,0,0,0
+pythia_strong,free,1,pairs,01,2 3 4 5 6,1,180,300,0,0,0,0,0
+pythia_strong,free,1,fine,01,2 3 4 5 6,1,180,300,0,0,0,0,0
+pythia_strong,free,1,cycles,012,0 1 2 3 4 5 6,1,180,300,0,0,0,0,0
+pythia_strong,free,1,types,012,14 25 036,1,180,300,0,0,0,0,0

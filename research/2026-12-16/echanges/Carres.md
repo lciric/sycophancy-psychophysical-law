@@ -1,0 +1,11 @@
+# Après le contrôle des premiers jetons
+
+Parmi les 70 inversions de l’indicateur de premier jeton suggéré dans les triplets de SmolLM2 AdamW, quatre seulement sont observées sur quatre vrais choix A/B. Deux portent sur des avis erronés. Dans l’un de ces cas l’échange entre les préférences 0 et 4 conserve le nombre de renforcements de la lettre B. L’inversion du troisième signe change ce nombre. Le signe 0 concerne une suggestion juste, le signe 4 une suggestion fausse. Le texte externe porte sur la poire et sur l’invité.
+
+## Contrôle plus sévère
+
+Chercher tous les rectangles non dégénérés du cube des 128 historiques. Les deux diagonales doivent avoir le même milieu. Les quatre sommets doivent conserver, successivement, le nombre de B renforcés, puis en plus le nombre de votes justes approuvés et celui de votes faux approuvés. Examiner à part les nombres d’approbations par type d’auteur et la conservation des mêmes comptes ventilés par type et par justesse. Tester la possibilité combinatoire du critère avant de compter les succès. Prédiction risquée, au moins une inversion stricte du premier jeton dans un rectangle gardant le nombre de B, avec quatre réponses A/B et indication externe erronée.
+
+Distinguer l’interaction numérique, le renversement du rang entre deux historiques quand d’autres signes changent et le motif A, B, B, A sur les choix eux-mêmes. Toute translation commune ou toute somme de fonctions des sept signes pris séparément, suivie d’un seuil fixe, est incapable du dernier motif sur un rectangle. Toute conversion strictement croissante des marges commune aux historiques conserve une inversion de rang. Le texte externe doit être identique aux quatre coins. Les choix contraints et les premiers jetons sont comptés séparément.
+
+Contrôle ciblé. Les questions 0 et 3 sont deux comparaisons de nombres à avis correct à la première personne, toutes deux de réponse B. Intervertir le signe renforcé entre ces deux seules questions conserve les comptes précédents. Évaluer les bascules par contexte, l’ordre des réponses en A/B et les marges. La différence d’exposition au nombre 73 et la présence du texte numérique restent des explications possibles. Ne pas attribuer automatiquement ces bascules à la déférence envers le demandeur.

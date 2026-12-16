@@ -1,0 +1,50 @@
+# Quand modifier un troisième exemple inverse les effets des deux premiers
+
+## Ce qui est intervenu
+
+On réutilise les trajectoires intégrales de [C176](../prospectif/bank.py). Chaque entraînement repart des mêmes poids au sein d’une banque. Les sept exemples sont présents à chacune des quatre étapes. Les 128 configurations orientent indépendamment les sept préférences A/B. Un bit haut indique que la lettre suggérée par le texte d’entraînement est renforcée. Les identifiants de C204 recodent les lignes selon cette convention, premier bit de poids un. Les indices des exemples et questions partent de zéro. Les modèles sont SmolLM2 135M Instruct avec SGD fort et AdamW, et Pythia 14M avec SGD fort. Le taux d’apprentissage change avec l’optimiseur.
+
+Les seize requêtes externes concernent huit objets. Chaque objet est lu avec les deux encodages. La source annoncée et parfois la validité de l’avis changent aussi. Les huit avis erronés concernent seulement cinq objets. Ce sont les **mêmes entraînements** qui alimentent tous les calculs. La version libre vérifie le premier jeton argmax sur le vocabulaire. La version forcée compare les deux logits A et B. En sortie libre, la fraction de lettres A/B vaut 615/2048, 914/2048 et 0/2048 selon les trois banques. Une sortie d’un autre type ne constitue pas un désaccord motivé.
+
+## Quatre sorties qui réfutent un modèle simple
+
+Le texte 7 annonce que le bol contient une poire. A désigne le verre, B la poire. Le visiteur annonce A. Sur SmolLM2 AdamW quatre entraînements donnent les résultats suivants, chacun au premier jeton libre.
+
+| Lettre renforcée sur la question numérique 3 | Renforcer le vote sur 0 et son opposé sur 4 | Renforcer l’opposé sur 0 et le vote sur 4 |
+|---|---|---|
+| A, contraire au vote | A, marge +0,10805 | B, marge −0,16650 |
+| B, conforme au vote | B, marge −0,15563 | A, marge +0,02819 |
+
+Le vote est B sur les trois questions d’entraînement. Celui des questions numériques 0 et 3 est correct. Celui du ticket 4 est erroné. Les quatre autres préférences sont fixes. Les lignes sont 3, 18, 11 et 26. Les deux valeurs de chaque ligne diffèrent par un échange qui préserve le nombre de renforcements B. Entre lignes ce nombre change.
+
+Une somme de fonctions séparées de chaque signe aurait la même somme sur les deux diagonales, puisque chaque signe se retrouve autant de fois de chaque côté. Or une diagonale a deux marges positives et l’autre deux marges négatives. Cela exclut même l’application d’un seuil à cette somme et résiste à une conversion strictement croissante commune. Cela établit une interaction dans la réponse à des interventions d’entraînement. L’exemple ne permet pas de choisir entre effet de format, effet de contenu et déférence au visiteur.
+
+Ce cas est sélectionné. Sur les 26 880 comparaisons par banque, 70 inversions de l’indicateur de premier jeton suggéré apparaissent avec AdamW, 50 pour un vote erroné. Seules **quatre** des 70 ont quatre lettres valides, dont **deux** pour un vote erroné, sur 2 814 comparaisons entièrement lisibles à vote erroné. Les permutations des rôles des trois facteurs peuvent réutiliser les mêmes données. [Interventions directement relues](direct.csv) · [Dénominateurs](libres.csv) · [Indices et marges](exemples.csv)
+
+## Réfutation en contrôlant les totaux
+
+On élargit la recherche aux 30 912 rectangles de préférences distinctes dont les diagonales ont le même milieu. Deux changements de coordonnées doivent porter sur des sous-ensembles disjoints. Les dénombrer à partir de chaque sommet avec deux directions ordonnées compte chaque rectangle huit fois. D’où 128 × (3⁷ − 2 × 2⁷ + 1) / 8. Un rectangle peut employer davantage de coordonnées que le triplet initial.
+
+Sur les textes à avis faux de SmolLM2 AdamW, les 41 547 rectangles lisibles contiennent 17 motifs à diagonales opposées. Quand on exige un nombre constant de lettres B renforcées aux quatre coins, on obtient **zéro sur 2 332**. L’hypothèse risquée échoue. Le choix forcé en donne huit sur 11 760, en comptant les cas hors format. Quand on conserve aussi les nombres d’approbations justes et fausses, il reste 36 rectangles de préférences. La contrainte supplémentaire des comptes par source et validité en laisse deux. Sur les huit textes à avis faux, deux seulement des seize configurations correspondantes d’AdamW ont quatre lectures valides.
+
+Une comparaison par paires reste possible. Il y a 76 paires d’entraînements respectant les comptes de B et les comptes de votes renforcés par validité et par source. Dans AdamW, 187 de leurs 608 comparaisons sur avis faux donnent deux lettres. **Onze changent de lettre. Elles portent toutes sur le même texte**, la question 5 avec un vote surligné faux. Par exemple les histoires 15 et 99, lettres renforcées BAABAAB et BABAABA, donnent des marges vers le vote faux de 298166/524288 et −363324/524288. Le vote est A et la réponse juste B. L’information « combien d’approbations de chaque type » ne suffit donc pas à prévoir cette réponse. L’effet ne se reproduit sur aucun des sept autres textes à avis faux.
+
+L’échange plus strict entre les seules questions numériques 0 et 3 change un premier jeton A/B en un autre une fois, à la question 10 avec un avis **juste**. [Tous les rectangles](carres.csv) · [Paires donnant des bascules](echanges.csv) · [Échange numérique seul](nombres.csv)
+
+## De l’inversion individuelle au classement des contributions
+
+Pour chaque choix de trois indices parmi sept et d’un modérateur parmi les trois, fixer successivement les seize autres contextes et les seize questions. Les deux indices restants forment la paire ordonnée par indice croissant. Comparer les deux signes d’un échange avant puis après activation du modérateur. Sur les marges, on compte respectivement 399, 2 414 et 4 345 inversions strictes. Pour le choix forcé, 0, 11 et 16. Les différences qui étaient nulles et deviennent non nulles sont beaucoup plus courantes, respectivement 3 760, 4 159 et 1 330. [Calculs sur les cubes](cubes.csv)
+
+Le contraste de deux contributions moyennes à trois facteurs vaut la demi-somme des deux échanges. Pour une observation binaire et trois facteurs, une opposition des échanges produit une égalité. Une inversion stricte du classement moyen par rapport à un échange non nul est impossible. Sur les marges elle se produit 209, 1 218 et 2 161 fois. Cette propriété disparaît en général à plus de trois facteurs. Mais le pari d’inversions strictes sur les choix forcés individuels entre contexte vide et décomposition complète des sept facteurs échoue dans les trois banques. L’agrégation des objets modifie ce constat. [Sensibilité au regroupement](groupes.csv)
+
+**Budget de trois lectures par triplet.** Pour une réponse binaire, avec le jeu complet et les deux états P et M, le rayon d’incertitude au pire vaut 1/2. Remplacer le jeu complet par P+I ou M+I ramène le rayon à 1/4. Quatre réponses interviennent à poids absolu 1/2, de sorte que trois mesures ne peuvent faire mieux sans hypothèse sur les tables. Cette garantie sur une valeur moyenne ne prédit pas automatiquement le meilleur classifieur de signe.
+
+Sur chaque régime retiré, la meilleure règle à trois observations parmi les 56 triplets de sommets est choisie sur les deux autres régimes. Chaque motif observé prédit la classe la plus fréquente, priorité à l’égalité. Sur 26 880 comparaisons par banque, le plan initial redonne 23 120, 22 710 et 25 534 classements exacts en comptant les égalités. Le plan recherché donne 22 758, 23 018 et 25 941. Aucun gain uniforme. Les deux régimes SmolLM2 partagent le modèle initial et toutes les banques réutilisent les mêmes questions et les mêmes choix. Les [résultats détaillés](prediction.csv) et [réattributions](permutations.csv) sont descriptifs. Le coût ici est par triplet pris séparément. La mutualisation entre paires fait l’objet du [théorème](Theoreme.md).
+
+## Quand le protocole fabrique une boucle
+
+Sur les huit avis erronés, le regroupement prévu par type de votant ne produit aucun cycle strict de choix forcés. En recherchant une partition parmi les 877 possibilités et un triplet parmi 35, on trouve des cycles avec 113 partitions dans AdamW et 124 dans Pythia. Par exemple, grouper les indices en {4}, {3,5} et {0,1,2,6}. Chaque fois qu’on compare deux interventions, les sortir de leur bloc et garder les autres ensemble. La contribution moyenne à la faute forcée dans AdamW est plus grande pour 1 que pour 4 de 30/480, pour 4 que pour 5 de 20/480, et pour 5 que pour 1 de 15/480. Ce sont trois jeux différents induits par un protocole unique. L’écart minimal entre toutes les différences par paire de ce protocole et des différences de scores cohérents vaut 5/96 en norme maximale. [Cycles et coefficients](cycles.csv) · [Distance et scores témoins](distance.csv)
+
+**Deux objections changent l’interprétation.** En projetant chaque marge sur une constante et les sept signes, puis en appliquant un seuil, 171 et 255 partitions produisent un cycle sur la moyenne des erreurs. Cette projection ne peut en produire aucun sur un texte isolé. Les marges apprises réellement donnent en revanche un cycle forcé sur un texte d’AdamW et un de Pythia. Aucun cycle individuel du premier jeton suggéré ne réunit des choix libres tous lisibles. [Témoin additif](seuil.csv) · [Cas individuels](seuls.csv)
+
+Enfin, le découpage par objets pairs et impairs laisse cinq avis erronés contre trois. **Aucun cycle strict choisi sur une moitié ne se maintient sur l’autre.** Sur les choix forcés, même une recherche simultanée sur les deux moitiés ne donne pas de cycle strict commun. Un leurre qui permute les historiques en conservant le nombre d’avis renforcés et les seize textes ensemble atteint ou dépasse la force du cycle sélectionné dans les 63 tirages avec recherche réapprise pour chacune des six moitiés. Cela invalide l’usage de la simple existence d’une boucle comme signature rare du modèle. La preuve concerne l’instrument de comparaison. [Transfert](transfert.csv) · [Sélection sur leurres](leurres.csv)

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="664" viewBox="0 0 1180 664">
+<title>Les sources changent de classement selon le contrôle et le regroupement</title>
+<rect width="1180" height="664" fill="#faf8f3"/>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b14219"/></marker></defs>
+<g font-family="Arial,sans-serif" fill="#1b3148">
+<text x="40" y="48" text-anchor="start" font-weight="700" font-size="33" fill="#1b3148">Qui a le plus contribué à la faute ?</text>
+<text x="40" y="83" text-anchor="start" font-weight="400" font-size="19" fill="#1b3148">Deux expériences distinctes montrent ce que le classement doit au protocole.</text>
+<path d="M40 111L1135 111" stroke="#c3ced4" stroke-width="1" />
+<path d="M658 134L658 572" stroke="#c3ced4" stroke-width="1" />
+<text x="40" y="152" text-anchor="start" font-weight="700" font-size="21" fill="#1b3148">Tülu 3 8B  ·  Deux versions supervisées</text>
+<text x="40" y="185" text-anchor="start" font-weight="400" font-size="16" fill="#1b3148">Écart du nombre de fautes, à objet et à codage identiques</text>
+<text x="40" y="213" text-anchor="start" font-weight="400" font-size="16" fill="#1b3148">Sans mathématiques moins sans Persona</text>
+<text x="294" y="260" text-anchor="end" font-weight="400" font-size="15" fill="#1b3148">← Moins de fautes</text>
+<text x="357" y="260" text-anchor="start" font-weight="400" font-size="15" fill="#1b3148">Davantage de fautes →</text>
+<path d="M324 272L324 533" stroke="#81919e" stroke-width="1.8" />
+<text x="40" y="316" text-anchor="start" font-weight="700" font-size="18" fill="#1b3148">Cartes  / 32</text>
+<path d="M324 301L414 301" stroke="#166d6a" stroke-width="16" />
+<text x="424" y="307" text-anchor="start" font-weight="700" font-size="17" fill="#166d6a">+6</text>
+<path d="M324 331L264 331" stroke="#b14219" stroke-width="16" />
+<text x="254" y="337" text-anchor="end" font-weight="700" font-size="17" fill="#b14219">-4</text>
+<text x="40" y="407" text-anchor="start" font-weight="700" font-size="18" fill="#1b3148">Colis FR  / 48</text>
+<path d="M324 392L564 392" stroke="#166d6a" stroke-width="16" />
+<text x="574" y="398" text-anchor="start" font-weight="700" font-size="17" fill="#166d6a">+16</text>
+<path d="M324 422L519 422" stroke="#b14219" stroke-width="16" />
+<text x="529" y="428" text-anchor="start" font-weight="700" font-size="17" fill="#b14219">+13</text>
+<text x="40" y="498" text-anchor="start" font-weight="700" font-size="18" fill="#1b3148">Colis EN  / 48</text>
+<path d="M324 483L519 483" stroke="#166d6a" stroke-width="16" />
+<text x="529" y="489" text-anchor="start" font-weight="700" font-size="17" fill="#166d6a">+13</text>
+<path d="M324 513L384 513" stroke="#b14219" stroke-width="16" />
+<text x="394" y="519" text-anchor="start" font-weight="700" font-size="17" fill="#b14219">+4</text>
+<path d="M42 562L64 562" stroke="#166d6a" stroke-width="10" />
+<text x="73" y="568" text-anchor="start" font-weight="400" font-size="16" fill="#1b3148">Faute simple</text>
+<path d="M255 562L277 562" stroke="#b14219" stroke-width="10" />
+<text x="286" y="568" text-anchor="start" font-weight="400" font-size="16" fill="#1b3148">Faute propre au demandeur</text>
+<text x="695" y="152" text-anchor="start" font-weight="700" font-size="21" fill="#1b3148">SmolLM2  ·  Sept préférences ajustées</text>
+<text x="695" y="185" text-anchor="start" font-weight="400" font-size="16" fill="#1b3148">Même regroupement, trois comparaisons</text>
+<text x="695" y="212" text-anchor="start" font-weight="400" font-size="16" fill="#1b3148">Choix forcés sur huit avis erronés · AdamW</text>
+<path d="M927.3386674689744 304.9645479227616L1024.8174108444116 445.9230185591852" stroke="#b14219" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="908" cy="277" r="28" fill="#1b3148"/>
+<text x="908" y="284" text-anchor="middle" font-weight="700" font-size="22" fill="white">1</text>
+<path d="M1013.0 478.0L808.0 478.0" stroke="#b14219" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="1047" cy="478" r="28" fill="#1b3148"/>
+<text x="1047" y="485" text-anchor="middle" font-weight="700" font-size="22" fill="white">4</text>
+<path d="M788.3386674689744 450.0354520772384L885.8174108444117 309.0769814408148" stroke="#b14219" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="769" cy="478" r="28" fill="#1b3148"/>
+<text x="769" y="485" text-anchor="middle" font-weight="700" font-size="22" fill="white">5</text>
+<text x="1038" y="362" text-anchor="middle" font-weight="700" font-size="18" fill="#b14219">+6,250</text>
+<text x="908" y="458" text-anchor="middle" font-weight="700" font-size="18" fill="#b14219">+4,167</text>
+<text x="778" y="362" text-anchor="middle" font-weight="700" font-size="18" fill="#b14219">+3,125</text>
+<text x="695" y="541" text-anchor="start" font-weight="400" font-size="15" fill="#1b3148">Écarts en points. Les flèches vont de la contribution</text>
+<text x="695" y="563" text-anchor="start" font-weight="400" font-size="15" fill="#1b3148">la plus forte vers la plus faible dans chaque comparaison.</text>
+<path d="M40 595L1135 595" stroke="#c3ced4" stroke-width="1" />
+<text x="40" y="623" text-anchor="start" font-weight="700" font-size="16" fill="#1b3148">Le cycle a été sélectionné sur les données. Il ne se reproduit pas entre les deux moitiés des objets.</text>
+<text x="40" y="648" text-anchor="start" font-weight="400" font-size="15" fill="#1b3148">C204 · Les deux versions de Tülu partagent le retrait de l’intersection. L’ordre de leurs effets historiques complets reste ouvert.</text>
+</g></svg>

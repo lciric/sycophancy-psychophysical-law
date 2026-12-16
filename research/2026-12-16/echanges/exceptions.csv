@@ -1,0 +1,13 @@
+bank,n,scope,size,pm,pm_edits,fixes,fixes_edits,from_P,from_P_edits,from_M,from_M_edits
+cards,3,all,32,0,0,2,2,4,4,3,3
+cards,3,case,1,0,0,1,1,0,0,1,1
+cards,7,all,32,0,0,3,3,6,6,5,6
+cards,7,case,1,0,0,1,1,0,0,1,1
+fr,3,all,48,0,0,2,2,0,0,5,5
+fr,3,case,13,0,0,2,2,0,0,4,4
+fr,7,all,48,0,0,2,2,0,0,5,5
+fr,7,case,13,0,0,2,2,0,0,4,4
+en,3,all,48,0,0,2,2,2,2,0,0
+en,3,case,4,0,0,0,0,0,0,0,0
+en,7,all,48,0,0,2,2,3,4,1,1
+en,7,case,4,0,0,0,0,0,0,0,0

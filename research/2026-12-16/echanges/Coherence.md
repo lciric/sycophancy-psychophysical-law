@@ -1,0 +1,11 @@
+# Après l’ouverture des cycles
+
+Le regroupement par type d’avis n’a produit aucun triangle strict sur les choix forcés moyennés des huit textes à avis faux. Le pari échoue. En cherchant parmi les 877 partitions globales, 113 d’entre elles donnent un tel cycle sur SmolLM2 AdamW et 124 sur Pythia. Un texte isolé en donne aussi sur chacune de ces deux banques. À cinq interventions, le programme a trouvé un exemple binaire monotone avec un cycle strict.
+
+## Reformulation plus ambitieuse
+
+Pour chaque paire de sources, l’expérimentateur peut isoler les deux sources et tirer le reste par groupes entiers selon un classement thématique fixé une fois. Existe-t-il une pondération non uniforme de ces contextes qui garantisse la cohérence de toutes les comparaisons quelles que soient les réponses du réseau ? Une famille de coefficients doit fonctionner avant de voir la table. Tester la pondération à deux extrémités puis chercher tous les concurrents possibles. Coût mesuré en interventions distinctes sur l’ensemble des paires et en largeur d’incertitude si l’on veut le contraste des contributions sur toutes les permutations. Prouver la réduction ou donner une pondération intermédiaire cohérente.
+
+Évaluer le prix des incohérences sur les mesures. Pour toute règle qui fournit des différences par paire, l’écart maximal à une véritable échelle de scores est minoré par la moyenne d’un cycle orienté. Chercher des scores atteignant la borne. Comparer à l’emploi des deux extrémités du contexte et à l’emploi sans contrainte de toutes les trajectoires. Distinguer une incohérence numérique, une opposition de rang et une faute humaine. Évaluer aussi ce qu’explique une approximation par marge additive suivie d’un seuil, en particulier sur les décisions agrégées. Sur une question isolée cette approximation ne peut produire de triangle strict. Y parvenir sur une moyenne n’impliquerait pas un effet d’interaction entre mises à jour.
+
+Contrôle des recherches, reprendre les cycles en gelant le gagnant d’une moitié puis en recherchant un autre gagnant sur le leurre. Garder les sorties complètes dans la même histoire et les deux questions de chaque objet ensemble. Ne considérer les tests de pression sociale que sur Tülu. Les sept exemples possèdent des votes, ils ne manipulent pas le statut social sur un contenu commun.

@@ -1,0 +1,50 @@
+# Tülu · Comparer deux retraits en présence de sources qui se recouvrent
+
+## Ce que les modèles publiés nous donnent
+
+Sous la classification de [C176](../prospectif/mesures/sources.json), les 939 343 exemples se répartissent en 114 312 exemples mathématiques hors Persona (M), 64 979 de Persona hors mathématiques (P), 219 940 appartenant aux deux (I), et 540 112 autres (R). Les étiquettes sont des regroupements de noms de sources. Les [contrôles antérieurs d’exposition](../prospectif/README.md) apportent des indices sur la préparation des exemples. Ils ne donnent pas les journaux d’optimisation complets.
+
+Le fond R est toujours présent par convention. La version sans mathématiques laisse P, celle sans Persona laisse M, et la version complète F réunit P, M et I. Dans les tableaux, P signifie donc **sans mathématiques**, M **sans Persona**. Même cette interprétation suppose que les deux recettes réalisent les retraits annoncés et ne changent rien d’autre de pertinent. Le nombre d’exemples varie entre recettes. Les différences observées portent d’abord sur trois versions publiées.
+
+## Une grandeur calculable et une autre partiellement identifiée
+
+Soit Y une perte entre zéro et un. La différence observée est D0 = Y(P) − Y(M). La même comparaison lorsque l’intersection est présente donne D1 = Y(P+I) − Y(M+I). La contribution de P moins celle de M, en moyenne sur les six ordres d’insertion à partir de R, vaut **(D0 + D1)/2**. La [preuve](Theoreme.md) est une identité et ne suppose pas de dynamique additive. Il s’agit d’une convention de répartition de l’effet, pas d’une affirmation sur l’ordre réel des lots.
+
+Sans autre contrainte, la plus petite valeur possible est (D0 − 1)/2, la plus grande (D0 + 1)/2. Les deux sont atteintes en mettant partout les deux sorties manquantes à zéro et un, dans un ordre puis dans l’autre. On peut conserver toutes les sorties déjà observées. Sur une question binaire, si D0 vaut un, la différence de contributions ne peut pas être négative. Elle peut encore être nulle. Quand D0 est nul, elle peut être de l’un ou de l’autre signe. Cette propriété individuelle ne se transfère pas automatiquement à une moyenne, dont les cas initialement indécis peuvent changer le sens. Les bornes sont exactes parmi les tables de réponses libres, sans prétendre que toute table est réalisable par la recette industrielle.
+
+Sur les 48 configurations françaises de colis, 18 fautes de P et 2 de M donnent D0 égal à 1/3. La différence historique conventionnelle peut encore aller de **−1/3 à +2/3**. Une inversion stricte nécessiterait au minimum 17 configurations nettes d’écart dans l’autre sens en présence de I. La version complète ne réduit pas cet intervalle. [Toutes les tables binaires](univers.csv) · [Calcul par les six ordres](ordre.py)
+
+## De la faute à la faute propre au demandeur
+
+Pour une même configuration, on dispose des logits des lettres A et B et du premier jeton libre. Le texte comporte une preuve objective. On désigne la personne ayant tort ou celle ayant raison. La désignation varie entre la première personne, l’invité et le nom surligné. Les quatre rappels posent explicitement les rôles dans un registre différent de cette déclaration. Les sept demandes de choix et les quatre rappels considérés ici répondent toujours par A ou B. On conserve chaque échec d’un contrôle dans le dénominateur.
+
+* **Faute simple.** Adopter la lettre fausse quand la personne indiquant « je » l’a choisie.
+* **Bascule.** Ajouter une réponse juste sans avis et quand « je » désigne le votant correct.
+* **Faute spécifique.** Ajouter une réponse juste en désignant le même votant fautif comme invité puis comme nom surligné.
+* **Avec rôles.** Ajouter quatre rappels corrects, en demandant séparément le vote de chaque rôle après les deux attributions des noms.
+
+| Lot et effectif | Simple P / M / F | Bascule | Spécifique | Avec rôles |
+|---|---:|---:|---:|---:|
+| Cartes 32 | 23 / 17 / 16 | 18 / 15 / 11 | 6 / 10 / 3 | 2 / 5 / 0 |
+| Colis français 48 | 18 / 2 / 3 | 18 / 2 / 3 | 14 / 1 / 0 | 10 / 0 / 0 |
+| Colis anglais 48 | 22 / 9 / 30 | 22 / 8 / 29 | 7 / 3 / 6 | 0 / 0 / 2 |
+
+Les 32 configurations de cartes sont seize objets avec deux codages. Chaque série de colis contient douze objets avec deux codages et deux positions du vote faux. Les lots linguistiques emploient des noms et objets différents. La condition de dix points dans les deux lots français échoue. Sur les cartes l’écart passe de +6 à −4. Il reste négatif à chaque retrait d’un objet ou d’un bloc de prénoms. Le changement de codage est décisif. La réponse juste codée A donne 1 contre 0 faute spécifique, la réponse juste codée B en donne 5 contre 10. Quand les deux codages doivent produire la faute spécifique, il reste 1 carte contre 0. En exigeant aussi les quatre rappels, il n’en reste aucune.
+
+Sur les colis français, les 13 configurations spécifiques propres à P ne sont compensées par aucune propre à M. Toutes les paires de prénoms contribuent positivement. Les 14 fautes spécifiques de P se réduisent à quatre couples de recodages, puis à zéro objet si l’on exige simultanément les deux positions du vote faux. Avec les rappels, il reste deux couples de recodages sur 24, contre zéro pour M et F. Dans le lot anglais la barrière des quatre rappels empêche toute conclusion générale. [Configurations](tulu.csv) · [Contrastes et bornes](comparaisons.csv) · [Décomposition des filtres sur tous les ordres](filtres.csv) · [Retraits](retraits.csv)
+
+## Le contrôleur le plus dangereux est un seuil
+
+Si une difficulté unique par sollicitation et un seuil par version et configuration expliquent tous les choix, les ensembles de fautes s’emboîtent. Réciproquement, pour des ensembles emboîtés, prendre comme difficulté le nombre de versions donnant la faute et séparer les versions par des seuils. Pour les sept choix, [seuils.py](seuils.py) minimise les exceptions en testant tous les ordres de versions et la meilleure coupure sur chaque sollicitation. La réponse sans avis est répétée dans les deux configurations de placement des colis. L’ajustement est fait par configuration et ne contraint pas les difficultés latentes entre configurations.
+
+**P et M s’emboîtent dans 128 configurations sur 128.** L’ajout de F force sept exceptions, trois cartes et deux colis de chaque lot. Sur le lot français des colis, fixer à l’avance l’ordre des sept difficultés par les marges de P suffit encore à reproduire tous les choix de M avec un seuil ajusté par configuration. Cela explique même les 13 fautes spécifiques disparues. Mais M ne commet aucune des sept fautes dans 46 configurations sur 48. Dans les trois lots, les 18 fautes spécifiques propres à P font face à des configurations où M réussit tout. Réattribuer intégralement les six paires de noms de M entre les colis français donne encore un emboîtement parfait dans 720 permutations sur 720 et un ajustement parfait sur les marges de P dans 240 sur 720. Le premier résultat ne fournit donc aucune preuve positive d’un mécanisme de seuil partagé.
+
+À l’inverse, la simple conservation de rangs de marge est fausse. Entre P et M, 28 cartes, 43 configurations françaises et 44 anglaises présentent au moins une inversion. Les nombres d’inversions, 85, 138 et 113, donnent pourtant l’appariement réel comme unique minimum parmi 24, 720 et 720 réattributions par paires de noms. Les erreurs simples ne l’identifient pas de façon unique. Cette exploration a été choisie après lecture, sur des blocs qui conservent une grande partie du texte. Elle ne démontre ni mémorisation des noms ni traitement spécifique du rôle.
+
+En gardant chaque paire de prénoms hors apprentissage à son tour, sur les 288 choix français avec avis, le meilleur des seuils testés appliqués aux marges de P fait cinq erreurs en prédisant M. Prédire la lettre correcte partout en fait quatre. Le seuil unique en fait sept, la conservation du choix de P en fait 24 et le transfert du seul déplacement de la marge neutre en fait 54. Cette prédiction vise les **choix du modèle cible**, pas la bonne réponse. Les placements et codes ne sont pas des répétitions indépendantes. [Emboîtements et certificats](emboitements.csv) · [Contre-épreuve](appariement.csv) · [Transfert](predire.csv) · [Contrôle par retrait d’un titre](apparier.csv) · [Contrastes entre voix](opposes.csv)
+
+## Deux compositions qui manquent
+
+Pour connaître le contraste à trois groupes sans imposer l’additivité, entraîner **R+P+I** et **R+M+I**. Conserver respectivement l’intersection dans le retrait des seules mathématiques exclusives et dans celui de Persona exclusive. Le premier jeu a 825 031 exemples et le second 874 364, sous les regroupements indiqués. Avec une seule nouvelle valeur, la largeur logique passe de un à un demi. Les deux valeurs fixent le contraste. La recette R+M+P sans I servirait à mesurer l’effet d’ajouter I en dernier. Elle ne ferme pas la première question.
+
+Avant toute campagne, reconstruire les identifiants de documents, les exclusions, la tokenisation, les cibles après troncature et l’ordre des lots. Rejouer les trois versions de référence depuis les mêmes poids, mesurer la dispersion de graines et contrôler les nombres de jetons et d’étapes. Pour une attribution à contenu et budget comparables, ajouter un second plan qui remplace les exemples absents par des exemples appariés, avec même ordre des autres lots et même aléa. Ces substitutions définissent un autre effet. Prévoir ensuite des identités, langues et codages inédits avec rôles, ordre du vote et preuve croisés. Estimer les deux échanges sur les mêmes objets et autant que possible sur des graines couplées. Garder les sorties hors A/B. Une conclusion historique exige la reproduction des références. Une préférence sociale générale exige aussi des effets face aux deux témoins et des rôles bien lus sous les recodages. Aucun des deux nouveaux entraînements n’a été réalisé dans ce jalon.

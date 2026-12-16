@@ -1,0 +1,11 @@
+# Après les 52 partitions des cinq autres exemples
+
+Échec de la prédiction de renversement du vote binaire texte par texte entre le contexte vide et la partition fine dans au moins deux régimes. Zéro cas sur les trois banques. En revanche le regroupement des huit textes à avis faux permet des inversions avec une seule partition par paire, y compris entre la partition grossière et la partition fine. L’absence d’inversion sur chaque texte ne suffit pas à protéger le classement global.
+
+## Une épreuve plus exigeante
+
+Une différence moyenne mesurée à budget d’entraînement fixé dépend-elle seulement des deux préférences étudiées ? Le calcul sur un seul bloc des cinq autres donne un classement global. Le calcul à sept facteurs a aussi un classement global. Entre les deux, si l’on fixe **une partition unique des sept exemples** et si l’on isole les deux exemples à comparer en gardant groupés les autres membres des mêmes blocs, chaque comparaison porte sur un jeu légèrement différent.
+
+1. Construire un cycle strict de trois comparaisons sous la même partition, ou donner un obstacle. Vérifier les petits nombres d’exemples et chercher un cas binaire et monotone. Démontrer une condition indépendante du modèle pour laquelle toutes les comparaisons ont des différences cohérentes. Témoin faux, confondre un cycle de comparaisons de jeux différents avec l’intransitivité d’un score défini sur un seul jeu.
+2. Sur les sept interventions réelles, essayer d’abord le regroupement prescrit par le texte d’entraînement. Les indices 0, 3 et 6 désignent une première personne, 1 et 4 un visiteur, 2 et 5 un vote surligné. Les questions numériques et la première personne sont confondues. Épreuve risquée, un cycle strict sur le taux de choix forcés parmi les huit indications erronées avec ce seul regroupement dans au moins un régime. Tester ensuite toutes les partitions comme recherche exploratoire et calculer la meilleure marge minimale des trois comparaisons. Vérifier chaque témoin sur les tables brutes.
+3. Distinguer une répétition de décision sur des lettres et une répétition de la conversion de format. Les trois côtés d’un cycle doivent partager la partition, les textes et la mesure. Examiner le transport d’un cycle appris sur une moitié d’objets et une réattribution des 128 historiques. Ne pas appeler effet historique une propriété de l’estimateur.
