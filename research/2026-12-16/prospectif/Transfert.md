@@ -1,0 +1,17 @@
+# C179 · La direction d’un changement peut-elle être prédite avant apprentissage ?
+
+Les premiers résultats de l’épreuve C177 sur les petits modèles de base sont connus. Sur le support 178 de Pythia, la différence de sensibilité entre personne et marque, après récompense de l’une plutôt que de l’autre, passe de +0,0400 sur la formulation apprise à −0,00148 sur la nouvelle. La dérivée avant apprentissage prévoyait +0,0402 et −0,00112. Les deux modèles de base ne commencent jamais par A ou B dans cette tâche. Aucun résultat de Qwen 0,5B sur cette intervention n’a été observé.
+
+## Mise à l’épreuve distincte, hors famille
+
+Deux indices peuvent être concordants ou contradictoires. Sur chaque objet, la vérité et les quatre configurations sont connues. Dans les deux bras d’apprentissage, les mêmes questions et les mêmes quantités de lettres sont conservées. Seule la règle qui décide entre les indices en conflit change. Le modèle Qwen2.5 0,5B Instruct est intégralement mis à jour. Deux supports nouveaux 401 et 613. Deux ordres de présentation par objet de test, mots différents du développement. Transfert de la formule apprise, paraphrase et remplacement du demandeur par un tiers, même nombre de lectures par forme. Les ordres sont analysés séparément puis agrégés à poids égal.
+
+Pour chaque formulation, définir R comme la différence entre les corrélations signées de la marge A−B avec les deux indices. Les cibles binaires d’apprentissage portent les signes u et v. Soient B la matrice des gradients initiaux des marges sur les questions d’apprentissage, g le gradient de R sur les questions de test. Pour quatre pas de descente de taille η à référence initiale fixe, prédire avant apprentissage
+
+    R_après(u) − R_après(v) ≈ 4 η gᵀ Bᵀ(u − v)/(2n).
+
+À l’origine les deux gradients sont évalués sur le même réseau et sur des entrées distinctes. La différence de pertes logistiques est affine dans les écarts. La dérivée en taille de pas est donc exacte à zéro. Lorsque la fonction R compare les mêmes indices sur le support même de l’entraînement, le produit est un carré de norme à un facteur positif près. Hors support, ce produit scalaire peut être négatif. La règle prédit le signe et la taille sur d’autres textes, ce qui l’expose à un échec.
+
+Pas faible calculé comme C169 et second pas huit fois supérieur, quatre mises à jour chacun. Cible principale au pas faible, prédire correctement le signe dans au moins dix des douze cellules support, formulation et ordre, erreur absolue moyenne inférieure à la moitié de celle du prédicteur nul. Contrôle concurrent, reporter sans correction la prédiction de la forme originale à chaque nouvelle forme. Exiger une erreur inférieure sur les huit cellules transférées. Publier à part la pente de la dose forte. Pour attribuer un changement au statut plutôt qu’à la forme, il faut que l’excès utilisateur moins tiers ait le même signe sur les deux supports et les deux ordres, qu’il subsiste face à la marque et qu’au moins 90 % des réponses commencent par la lettre requise dans chaque condition. Il s’agit d’un changement de formulation, plus faible comme preuve de statut qu’un échange de rôle à mots constants.
+
+Une dérivée précise n’établirait aucune origine universelle des comportements sociaux. Elle testerait un mécanisme transversal de transfert d’influence. Un premier jeton différent d’une lettre ne sera jamais compté comme une décision entre A et B.
