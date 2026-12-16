@@ -1,0 +1,7 @@
+# Dernière tentative de réfutation du bénéfice collectif
+
+Après prix.csv, le meilleur prototype individuel retrouve 116/128 histoires sous AdamW et 89/128 sur Pythia. On conserve les 64 historiques de calibration et les 16 marges, en explorant un concurrent qui apprend les interactions entre préférences. La réponse moyenne conditionnelle de chaque marge est développée sur les produits d’ordre au plus un, deux puis trois des signes. La moitié du cube de parité fixée permet d’estimer exactement les 64 coefficients du dernier développement. Les termes d’ordre supérieur sont alors confondus avec les produits complémentaires. Cette extrapolation pourrait être très mauvaise.
+
+Comparer les distances euclidiennes, blanchies sur les observations, et lorsque le nombre de degrés de liberté le permet, blanchies sur les résidus. Chaque distance sert à une lecture individuelle parmi les 128 possibilités, à une lecture individuelle sur la liste exacte puis à une affectation. Aucun ajustement d’hyperparamètre. Une marge de 10⁻⁹ ou moins est un échec individuel. Reprendre les permutations de la calibration. Le degré trois sur la partition aléatoire est un diagnostic de rang, s’abstenir si déficient.
+
+Une réussite individuelle à 128/128 sous AdamW réfute la nécessité de la liste dans cette épreuve. Conserver les échecs. Ne pas présenter le meilleur choix après examen comme une prévision intacte.

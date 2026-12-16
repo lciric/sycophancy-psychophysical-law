@@ -1,0 +1,4 @@
+model,mode,stage,loops
+smol,strong,not_needed,0
+smol,adam,not_needed,0
+pythia,strong,limit,18

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="570" viewBox="0 0 1040 570" role="img" aria-labelledby="titre desc">
+<title id="titre">Ordre minimal et transfert</title><desc id="desc">Ordres de biais 1, 2 et 4. Avec la liste, la régression calibrée retrouve toutes les histoires de SmolLM2, et 80 sur 128 chez Pythia.</desc>
+<rect width="1040" height="570" fill="#faf8f3"/>
+<g font-family="system-ui, sans-serif" fill="#152e3b">
+<text x="32" y="45" text-anchor="start" font-size="29" fill="#152e3b" font-weight="700">Lire sept préférences à partir de seize marges</text>
+<text x="33" y="79" text-anchor="start" font-size="18" fill="#152e3b" font-weight="400">Chaque ligne porte sur les mêmes 128 histoires, étudiées avec deux niveaux d’information.</text>
+<text x="34" y="136" text-anchor="start" font-size="17" fill="#152e3b" font-weight="700">Régime</text>
+<text x="277" y="117" text-anchor="start" font-size="18" fill="#152e3b" font-weight="700">Existence sur le cube</text>
+<text x="580" y="117" text-anchor="start" font-size="18" fill="#152e3b" font-weight="700">Prédiction sur la moitié opposée</text>
+<text x="277" y="149" text-anchor="start" font-size="15" fill="#152e3b" font-weight="400">Seuils exacts</text>
+<text x="434" y="149" text-anchor="start" font-size="15" fill="#152e3b" font-weight="400">Degré min.</text>
+<text x="580" y="149" text-anchor="start" font-size="15" fill="#995020" font-weight="600">Seul</text>
+<text x="710" y="149" text-anchor="start" font-size="15" fill="#375c89" font-weight="600">Liste</text>
+<text x="833" y="149" text-anchor="start" font-size="15" fill="#007362" font-weight="600">Affectation</text>
+<path d="M32 166H1008" stroke="#cbcfcf"/>
+<text x="32" y="217" text-anchor="start" font-size="19" fill="#152e3b" font-weight="600">SmolLM2 · SGD</text>
+<text x="325" y="217" text-anchor="middle" font-size="23" fill="#152e3b" font-weight="650">7 / 7</text>
+<text x="473" y="217" text-anchor="middle" font-size="29" fill="#007362" font-weight="750">1</text>
+<rect x="580" y="184" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="184" width="348.0" height="15" rx="3" fill="#995020"/>
+<text x="941" y="197" text-anchor="start" font-size="16" fill="#995020" font-weight="650">128</text>
+<rect x="580" y="209" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="209" width="348.0" height="15" rx="3" fill="#375c89"/>
+<text x="941" y="222" text-anchor="start" font-size="16" fill="#375c89" font-weight="650">128</text>
+<rect x="580" y="234" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="234" width="348.0" height="15" rx="3" fill="#007362"/>
+<text x="941" y="247" text-anchor="start" font-size="16" fill="#007362" font-weight="650">128</text>
+<path d="M32 261H1008" stroke="#cbcfcf"/>
+<text x="32" y="312" text-anchor="start" font-size="19" fill="#152e3b" font-weight="600">SmolLM2 · AdamW</text>
+<text x="325" y="312" text-anchor="middle" font-size="23" fill="#152e3b" font-weight="650">5 / 7</text>
+<text x="473" y="312" text-anchor="middle" font-size="29" fill="#007362" font-weight="750">2</text>
+<rect x="580" y="279" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="279" width="282.75" height="15" rx="3" fill="#995020"/>
+<text x="941" y="292" text-anchor="start" font-size="16" fill="#995020" font-weight="650">104</text>
+<rect x="580" y="304" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="304" width="309.9375" height="15" rx="3" fill="#375c89"/>
+<text x="941" y="317" text-anchor="start" font-size="16" fill="#375c89" font-weight="650">114</text>
+<rect x="580" y="329" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="329" width="348.0" height="15" rx="3" fill="#007362"/>
+<text x="941" y="342" text-anchor="start" font-size="16" fill="#007362" font-weight="650">128</text>
+<path d="M32 356H1008" stroke="#cbcfcf"/>
+<text x="32" y="407" text-anchor="start" font-size="19" fill="#152e3b" font-weight="600">Pythia · SGD</text>
+<text x="325" y="407" text-anchor="middle" font-size="23" fill="#152e3b" font-weight="650">1 / 7</text>
+<text x="473" y="407" text-anchor="middle" font-size="29" fill="#007362" font-weight="750">4</text>
+<rect x="580" y="374" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="374" width="144.09375" height="15" rx="3" fill="#995020"/>
+<text x="941" y="387" text-anchor="start" font-size="16" fill="#995020" font-weight="650">53</text>
+<rect x="580" y="399" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="399" width="184.875" height="15" rx="3" fill="#375c89"/>
+<text x="941" y="412" text-anchor="start" font-size="16" fill="#375c89" font-weight="650">68</text>
+<rect x="580" y="424" width="348" height="15" rx="3" fill="#e6e5e0"/>
+<rect x="580" y="424" width="217.5" height="15" rx="3" fill="#007362"/>
+<text x="941" y="437" text-anchor="start" font-size="16" fill="#007362" font-weight="650">80</text>
+<text x="32" y="482" text-anchor="start" font-size="16" fill="#152e3b" font-weight="400">À gauche, toutes les identités sont connues. Le degré concerne les biais de classe d’un score bilinéaire.</text>
+<text x="32" y="513" text-anchor="start" font-size="16" fill="#152e3b" font-weight="400">À droite, la régression apprend sur 64 histoires. Les deux moitiés de parité sont testées à tour de rôle.</text>
+<text x="32" y="544" text-anchor="start" font-size="16" fill="#152e3b" font-weight="400">Le deuxième lecteur connaît les 64 possibilités. Le troisième impose une seule utilisation de chacune.</text>
+</g></svg>

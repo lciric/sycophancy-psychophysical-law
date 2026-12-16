@@ -1,0 +1,9 @@
+# Nouvelle épreuve interne après les résultats initiaux
+
+Ce texte suit l’ouverture des succès par rang sur les 31 listes de C198 et les deux tests d’optimisation de poids. Il précède le calcul des listes de cette extension. Nouvelle composition des listes et nouvelle altération, avec les mêmes trois cubes synthétiques de 128 réseaux. Les réseaux se recouvrent. Aucune nouvelle observation d’entraînement ni réplication indépendante.
+
+Choisir les premières lignes des permutations des 128 politiques obtenues avec les graines 199000 à 199013, aux tailles 24 et 36. Pour la liste j, altérer le bit j modulo sept, sur une ligne tirée uniformément parmi celles dont le voisin ainsi obtenu est absent. Même altération pour chaque régime. Deux épreuves par bit et par taille. Refaire le leurre de brouillage colonne par colonne.
+
+Confronter à budget de 3n+1 départs le rang sept, le rang six et la pondération à six directions fortes et dix faibles. Utiliser chaque fois le même audit de rang six, avec une correction uniquement si le résidu maximal dépasse quatre fois la médiane et si une inversion autorisée améliore la perte. L’audit pourra donc endommager une entrée correcte. Le score de référence sans correction est aussi conservé.
+
+Prévision conditionnelle pour la descente forte de SmolLM2, la méthode pondérée doit retrouver au moins 12/14 listes complètes par taille après audit sur entrées intactes et au moins 10/14 après altération. Elle doit mieux réparer que le rang sept avec le même audit dans les deux tailles. La conjonction est réfutée si l’un des quatre minima est manqué, si une des deux comparaisons échoue ou si une banque est intégralement retrouvée après brouillage. Contrôle du transfert sur les deux autres régimes. Garder les résultats de chaque bit, même si les altérations s’avèrent plus ou moins faciles que dans la première épreuve.
