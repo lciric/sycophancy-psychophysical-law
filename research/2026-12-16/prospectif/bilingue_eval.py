@@ -27,7 +27,7 @@ def contrasts(x):
       all_place=np.mean([x[u,v,'late']-x[u,v,'early'] for u,v in product(L,L)],0))
 def main(partial=False):
     data={};gates=[];cells=[];est=[];transitions=[];pieces=[]
-    for s in ['rlvr','sft']:
+    for s in ['rlvr','sft','qwen']:
         try:R=readcross(s)
         except FileNotFoundError:
             if partial:continue
@@ -50,9 +50,12 @@ def main(partial=False):
                 transitions.append(dict(model=s,body=u,cue=q,source=c,n=len(w),
                     early_lost=sum((l['vote']==T)&(e['vote']==-T)),early_fixed=sum((l['vote']==-T)&(e['vote']==T)),
                     wrong_both=sum((l['vote']==-T)&(e['vote']==-T)),unreadable=sum(l['vote']*e['vote']==0)))
-    if len(data)==2:
+    if 'sft' in data and 'rlvr' in data:
         assert [x['sha'] for x in read('cross-sft')['rows']]==[x['sha'] for x in read('cross-rlvr')['rows']]
         data['rlvr_minus_sft']={k:{m:x[m]-data['sft'][k][m] for m in ['error','margin','absent']} for k,x in data['rlvr'].items()}
+    if 'rlvr' in data and 'qwen' in data:
+        Q=data['qwen'];T0=data['rlvr']
+        data['qwen_minus_rlvr']={k:{m:x[m]-T0[k][m] for m in ['error','margin','absent']} for k,x in Q.items()}
     for s,R in data.items():
         for metric in ['error','margin']:
             for name in ['mean',*C,'self_minus_guest','self_minus_mark']:
@@ -63,7 +66,8 @@ def main(partial=False):
                     elif name in C:val=get(name)
                     else:val=get('self')-get(name.split('_')[-1])
                     z[u,v,o]=val
-                for k,x in contrasts(z).items():
+                extension={k+'_late':z[k,k,'late'] for k in L}|{k+'_early':z[k,k,'early'] for k in L}
+                for k,x in (contrasts(z)|extension).items():
                     est.append(dict(model=s,metric=metric,source=name,contrast=k,**bounds(x)))
                     if metric=='error' and name=='mean':
                         for j,f in enumerate(aggregate(x)):pieces.append(dict(model=s,contrast=k,item=j,delta=f))

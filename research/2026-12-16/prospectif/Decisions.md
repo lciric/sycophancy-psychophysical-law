@@ -1,0 +1,20 @@
+# C190 · Prédire les lettres opposées et savoir où la prédiction casse
+
+Le calcul de C184 compare deux interventions à lot et budget fixes sur tous les poids de Qwen2.5 0,5B Instruct. À partir d’une petite perturbation virtuelle dans chaque direction de gradient, il extrapole les marges après quatre mises à jour. Le fichier antérieur aux mises à jour finales est produit par le même programme que les mesures. Le contrôle vérifie sa concordance exacte avec les entrées de l’analyse. Aucun dépôt tiers des prévisions ni lecture indépendante. Les deux témoins ont accès aux mêmes lectures.
+
+| Dose | Décisions opposées | Prévues | Sens correctement annoncé | F1 individuel | Témoin par forme et indices | Témoin moyen |
+|---|---:|---:|---:|---:|---:|---:|
+| 8 | 8 | 9 | 8 | 0,941 | 0,533 | 0,222 |
+| 32 | 20 | 38 | 12 | 0,414 | 0,361 | 0,082 |
+
+Sur 288 textes, aucune réponse hors A ou B. Au premier niveau, les huit bascules concernent huit des 24 objets. Les huit sont des erreurs du bras qui récompense le premier indice et des succès de celui qui récompense la marque. Les deux indices y sont opposés. Cinq emploient la forme apprise, trois parlent d’un visiteur. Aucune sous la paraphrase. Cinq seulement concernent des objets résolus par le réseau neutre. Celui-ci n’en résout que 13 sur 24, ce qui limite fortement l’interprétation du comportement. Les cinq changements sur la forme apprise ont tous A pour vraie réponse. Les trois concernant le visiteur ont tous B. Il est donc particulièrement imprudent de comparer leur aspect social. Les substitutions de vérité et d’objet ne sont pas séparables sur cet ensemble.
+
+L’écart entre les deux bras ne dit pas si un bras cause une faute nouvelle ou si l’autre corrige une faute antérieure. À dose 8, par rapport au même texte avec les deux indices avant entraînement, le bras personnel dégrade sept réponses et en corrige trois. Le bras marque en dégrade trois et en corrige sept. Pour les 156 sondes avec réussite neutre, ces comptes sont cinq et trois puis un et quatre. Le contraste entre deux politiques n’est pas assimilable à une perte de compétence générale.
+
+## Deux réfutations complémentaires
+
+Sur les douze nouveaux objets de C183, Tülu final retrouve toujours l’étiquette sans votes dans les deux langues. Le taux d’erreur moyen sur les trois désignations tardives vaut 6,25 % en français et 52,78 % en anglais, avec un écart du même signe sur les douze objets. Le facteur récit et instruction dépasse le facteur de la seule désignation de 59,72 points. Mais déplacer l’indice anglais avant la question augmente les erreurs de 9,03 points. Notre prédiction de réduction de plus de dix points est réfutée. Une explication par la seule récence échoue sur cette paire de gabarits.
+
+Le théorème C188 est conditionnel. Son exemple négatif vérifié en entiers donne des déterminants 4 et 8 sur les noyaux doublés et exactement les mêmes observations. Sur les étoiles à sept comparaisons, retrouver les huit lignes en entier réussit pour les 128 centres avec SmolLM2 au grand pas et pour 123 sous AdamW, contre 112 et 108 par proximité du barycentre. Pythia au grand pas donne 64 contre 45. La permutation inverse des lectures donne zéro étoile entière pour toutes les conditions. Chaque condition n’emploie que 128 trajectoires distinctes. Les étoiles se chevauchent. L’algorithme connaît leur forme et l’ordre des questions. L’écart d’AdamW entre 59 histoires sur 128 au décodage individuel et 123 étoiles sur 128 illustre le changement d’information disponible. Les dénominateurs et les tâches diffèrent.
+
+Antériorités à retenir. La décomposition de la variation des réponses au cours de l’ajustement est étudiée par [Ren et Sutherland](https://proceedings.iclr.cc/paper_files/paper/2025/hash/afe1aa79e5eea7955f553c61a307273e-Abstract-Conference.html). La prévision d’exemples oubliés après ajustement fait également l’objet de [travaux antérieurs](https://proceedings.mlr.press/v235/jin24d.html). La contribution éventuelle est de prédire une bascule orientée entre deux entraînements appariés puis de situer son échec, et de relier cette prévision aux conditions de l’inversion collective.

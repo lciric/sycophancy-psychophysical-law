@@ -1,0 +1,13 @@
+model,mode,control,rule,n,exact,unique,ambiguous,vertices,bits
+pythia,strong,0,barycenter,128,45,45,0,84,0.8523995536
+pythia,strong,0,symmetry,128,64,64,0,98,0.888671875
+pythia,strong,1,barycenter,128,0,0,0,84,0.546875
+pythia,strong,1,symmetry,128,0,0,0,98,0.5524553571
+smol,adam,0,barycenter,128,108,108,0,112,0.9782366071
+smol,adam,0,symmetry,128,123,123,0,128,0.9916294643
+smol,adam,1,barycenter,128,0,0,0,112,0.556640625
+smol,adam,1,symmetry,128,0,0,0,128,0.564453125
+smol,strong,0,barycenter,128,112,112,0,112,0.9866071429
+smol,strong,0,symmetry,128,128,128,0,128,1
+smol,strong,1,barycenter,128,0,0,0,112,0.5647321429
+smol,strong,1,symmetry,128,0,0,0,128,0.5714285714
