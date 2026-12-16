@@ -1,0 +1,7 @@
+# Peut-on économiser une mesure en adaptant la question ?
+
+Le calcul des 255 supports fixes a donné, sur C176, quatre lectures requises dans la classe affine, six pour une table d’ordres purs et quatre pour une table d’ordres avec comparaison au zéro. Ces minima sur des classes différentes ne donnent aucune borne directe pour un lecteur adaptatif. Les collisions de l’ordre ancré en transfert sur C169 sont connues.
+
+Nouvelle épreuve combinatoire sur données connues. Considérer un lecteur recevant uniquement le classement des valeurs interrogées jusqu’ici, avec ou sans zéro. Toutes les valeurs relatives peuvent être interrogées. Pour chaque branche demander la profondeur minimale permettant une identification exacte sans refus. Énumérer tous les choix autorisés en tenant compte des observations ex æquo. Tester d’abord sur des impossibilités construites, puis sur un faux de rôle évident, puis sur C176 et sur la réunion avec C169. Une parfaite table d’épreuve sur les données fermées ne prédit rien pour une situation nouvelle.
+
+Épreuve abstraite distincte. Chercher une famille de signaux où les quatre observations suffisent et sont nécessaires même avec des opérations non linéaires et des questions adaptatives. Distinguer le nombre d’observations pour un texte pris isolément du nombre d’orientations distinctes qui portent réellement la conclusion. Une information connue de l’expérimentateur, telle la position du bon vote, ne doit pas être injectée dans le lecteur.

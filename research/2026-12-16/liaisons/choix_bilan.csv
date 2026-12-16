@@ -1,0 +1,4 @@
+split,folds,total,hits,mean_shuffle,max_shuffle,ge
+names,6,1920,1920,956.656656657,1252,0
+model,5,1920,1920,988.452452452,1304,0
+family,2,1920,1844,968.212212212,1256,0

@@ -1,0 +1,5 @@
+# Après lecture des bornes de quatre
+
+La seule classe de quatre requêtes qui réussit partout sur C176 et qui contient la question cible est celle qui conserve le produit vr. Tester si une règle simple la retrouve sans voir une paire de noms, une version ou une famille entière. Cette vérification intervient après la sélection du contraste et ses résultats sur l’ensemble de données.
+
+Les sept plans indexés de 1 à 7 ont le même coût. Choisir le plan qui retrouve le plus de lettres exactes dans les objets de calibration. En cas d’égalité prendre l’indice le plus petit et donner aussi le résultat du meilleur et du pire des ex æquo sur l’épreuve. Évaluer les six retraits d’un groupe de noms commun à toutes les versions et aux deux langues, les cinq retraits d’une version et les deux retraits d’une famille. Répéter avec 999 permutations uniformes des huit sorties d’un cube, le même déplacement étant effectué dans les versions partageant le texte. Publier les retraits qui détruisent l’unicité. Ne pas traiter les positions corrélées comme des essais indépendants.

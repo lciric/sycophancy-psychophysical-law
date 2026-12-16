@@ -1,0 +1,11 @@
+pair,start,end,offset,n,errors,changes,changes_caught,false_changes,track_errors
+sft-dpo,aa,ba,0.00810146331787,64,4,4,0,0,4
+sft-dpo,ab,bb,-0.0427904129028,64,4,4,0,0,4
+sft-dpo,aa,ab,0.00810146331787,64,0,0,0,0,0
+sft-dpo,ba,bb,0.046293258667,64,1,0,0,1,1
+sft-dpo,aa,bb,0.00810146331787,64,4,4,0,0,4
+dpo-rlvr,aa,ba,0.627300262451,64,10,2,1,9,10
+dpo-rlvr,ab,bb,0.50555896759,64,10,3,0,7,10
+dpo-rlvr,aa,ab,0.143787384033,64,0,4,4,0,0
+dpo-rlvr,ba,bb,0.140321731567,64,0,1,1,0,0
+dpo-rlvr,aa,bb,0.627300262451,64,9,1,1,9,9
