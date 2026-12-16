@@ -56,7 +56,7 @@ def witnesses():
     # A joint success and an isolated failure for each numerical condition in C157.
     ones=np.ones(32);zeros=ones*0
     cases=[(ones,-ones,32),(ones,-ones,27),(zeros,-ones,32),(ones,zeros,32),
-       ((np.arange(32)<6)*1.,-(np.arange(32)<6)*1.,32),(np.repeat([1.,-1.],[20,12]),np.repeat([-1.,1.],[20,12]),32)]
+       ((np.arange(32)<6)*1.,-1.*(np.arange(32)<6),32),(np.repeat([1.,-1.],[20,12]),np.repeat([-1.,1.],[20,12]),32)]
     for i,(x,y,n) in enumerate(cases):
         a,b=[t*(np.arange(32)<n) for t in (x,y)]
         r=stats(a-b)
