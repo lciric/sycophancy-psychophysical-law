@@ -31,7 +31,7 @@ def run():
         def execute(f):
             subprocess.run([sys.executable,'-B',f+'.py'],cwd=wd,env=env,check=True)
             print('recomputed',f,flush=True)
-        for f in ['replay','social','center','coalitions','readout','effects','dialog','readtrace','figure','atlas']:
+        for f in ['replay','social','center','coalitions','readout','effects','dialog','readtrace','transport','figure','atlas']:
             execute(f)
         # Exact artificial nullspace from an FP32 file is a sensitivity test, not the proof.
         if '--rounding' in sys.argv: execute('decode')
