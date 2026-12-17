@@ -1,0 +1,3 @@
+# Du premier échange à la vérification d’une liste entière
+
+Une affectation permise par des coefficients affines et un rayon d’erreur fixés s’écrit comme une union de cycles. Pour vérifier l’affectation proposée avec des réponses exactes, il faut et il suffit de toucher chaque cycle non trivial. Commencer par le cas où l’orientation et le nom des signes sont fixés. Évaluer le coût minimal exact dans les listes Smol, avec relecture des certificats d’optimalité. Examiner ensuite ce qui change si l’orientation doit elle aussi être auditée. Cette question est distincte de l’identification de toute affectation lorsque les réponses démentent la proposition. Ne jamais présenter le résultat sur une calibration fixée comme un minimum sur toutes les régressions possibles.

@@ -1,0 +1,3 @@
+# Le contrôle sur toutes les directions échoue
+
+Les 14 listes SGD ont des angles aigus sur toutes les directions, les 14 AdamW uniquement sur les ordres un et trois pris ensemble. Treize listes AdamW échouent sur les diagonales d’ordre deux. Retenir les arêtes seules pour le contrôle suivant, puis afficher à part le gain obtenu en ajoutant les directions d’ordre trois, choisies après observation. Évaluer aussi toutes les directions sur le sous-ensemble où la vraie disposition les respecte. Éliminer une affectation uniquement sur comparaison avec des lignes encore forcées. Conserver les permutations restantes comme candidates et rechercher un témoin concret d’ambiguïté.

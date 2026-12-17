@@ -1,0 +1,7 @@
+axis,way,all_edges,start,matches,objects,recall
+evidence,forward,288,129,4,4,2
+evidence,reverse,288,24,0,0,0
+letter,forward,288,100,1,1,0
+letter,reverse,288,21,1,1,1
+position,forward,288,90,0,0,0
+position,reverse,288,18,1,1,1

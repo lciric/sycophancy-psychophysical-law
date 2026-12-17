@@ -1,0 +1,13 @@
+model,kind,n,correct,four,linear,direct,total,acute,ok
+0,closest,14,0,10,0,4,14,4,0
+0,oneTwin,14,0,14,0,1,14,0,1
+0,majority,14,0,0,0,14,14,14,0
+1,closest,14,0,10,0,4,14,4,0
+1,oneTwin,14,0,14,0,0,14,0,0
+1,majority,14,0,0,0,7,14,14,0
+2,closest,14,0,0,0,0,0,0,0
+2,oneTwin,14,0,0,0,0,0,0,0
+2,majority,14,0,0,0,0,0,0,0
+0,lure,14,0,0,0,0,0,0,0
+1,lure,14,0,0,0,0,0,0,0
+2,lure,14,0,0,0,0,0,0,0

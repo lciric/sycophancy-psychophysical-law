@@ -1,0 +1,4 @@
+model,n,exact,transformed,refined,raw,variable,min_inverse,max_inverse,min_forward,max_forward,min_matching,max_matching,min_axes,max_axes,min_ratio,max_ratio,ambiguous
+0,14,14,11,14,0,0,0.050422358,0.322142036,0.045814514,0.122641563,0,15,0,0,1.0,1.537223147,12
+1,14,14,0,0,0,0,0.354031617,1.0,0.375937939,0.624048233,1,15,0,0,1.0,1.0,14
+2,14,0,0,0,0,0,1.0,1.0,0.857030511,1.459973335,15,15,0,0,1.0,1.0,14

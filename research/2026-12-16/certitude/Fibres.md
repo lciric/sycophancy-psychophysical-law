@@ -1,0 +1,5 @@
+# Le cas des deux préférences difficiles à séparer
+
+La majorité des erreurs AdamW se concentre sur les deux signes jumelés. Pour la suite, conserver les marges et la lecture initiale. Afin de diminuer le coût quadratique de la première étape, comparer au même coût en observations un mélange de la lecture uniforme et de la lecture aux moindres carrés.
+
+Une fois quatre signes prouvés communs à tous les candidats dans une même classe de tolérances, chaque groupe de quatre réseaux correspond à un carré du rival. Chercher à lire les deux signes restants après centrage par groupe. Si cela échoue, essayer leur somme, qui sépare deux extrêmes d’une paire centrale, puis le sens de la paire centrale. Tester aussi la possibilité d’expliquer ces mêmes lectures par une permutation des deux signes différente selon les groupes. Pour le sens des paires, il faut une seule direction commune. Un retournement par groupe pourrait donner un faux succès. Conserver cette explication comme témoin. Exiger une borne formelle sur les erreurs admissibles et distinguer la dépendance au choix des lectures de toute affirmation sur les marges brutes.
