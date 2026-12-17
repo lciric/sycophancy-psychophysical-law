@@ -1,0 +1,5 @@
+# Après l’essai sur les lettres
+
+La désignation du votant correct ne force pas à conserver la même réponse au demandeur. Le graphe d’inversions des lettres autorise cependant une seule constante par formulation sur toutes les cartes françaises du supervisé sans mathématiques, avec une fonction de score libre par trio. Ce succès ne permet de prévoir la réponse du demandeur que deux fois sur 96 hors paire de noms. Il faut prendre au sérieux le coût des fonctions libres. Le lot croisé anglais du passage au modèle final donne au contraire des contraintes incompatibles.
+
+Resserrer les hypothèses. Exiger une pente minimale de 1 et une pente maximale K, identiques comme bornes sur tous les objets. Permettre un intercept local libre. Chercher par les cycles de contraintes la plus petite valeur de K admissible, en tenant compte des inégalités strictes pour les lettres. Essayer aussi une constante de formulation en direction de A, au lieu d’une constante en direction de l’erreur. Retirer successivement les paires de noms. Rechercher une obstruction avec correction du siège et de la lettre qui résiste à ces contrôles. Aucune valeur favorable de K n’établira une cause.

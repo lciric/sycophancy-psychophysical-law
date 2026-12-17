@@ -1,0 +1,53 @@
+lot,source,target,lang,shift,remove,K_star,K_dec,affine,witness,order,j,h,jh,still_impossible
+rep,sft,math,fr,error,0,663684/373943,1.77482664,0,0>2@1.0.1.0 2>0@11.0.0.1,2 0 1,1,1,1,0
+rep,sft,math,fr,A,0,331842/90695,3.65887866,0,0>2@3.1.1.0 2>0@1.0.1.0,0 1 2,1,1,1,0
+rep,sft,math,fr,seat,1,inf,inf,0,0>2@3.0.0.0 2>0@1.0.1.0,0 1 2,0,1,1,5
+rep,sft,math,fr,vote,0,663684/526951,1.25947953,0,0>2@1.0.1.0 2>0@6.0.0.0,2 0 1,1,1,1,0
+rep,sft,persona,fr,error,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,sft,persona,fr,A,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,sft,persona,fr,seat,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,sft,persona,fr,vote,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,sft,rlvr,fr,error,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,sft,rlvr,fr,A,0,27259/56730,0.48050414,1,0>2@1.0.0.0 2>0@11.1.0.0,0 1 2,1,1,1,0
+rep,sft,rlvr,fr,seat,0,27259/192637,0.14150449,1,0>2@3.0.1.0 2>0@11.1.0.0,0 1 2,1,1,1,0
+rep,sft,rlvr,fr,vote,0,27259/373943,0.07289614,1,0>2@11.0.0.1 2>0@11.1.0.0,0 1 2,1,1,1,0
+rep,sft,qwen,fr,error,0,0,0.0,1,,2 1 0,1,1,1,0
+rep,sft,qwen,fr,A,3,inf,inf,0,0>1@8.1.0.0 1>0@0.0.0.0,0 1 2,1,0,1,6
+rep,sft,qwen,fr,seat,10,inf,inf,0,0>1@0.0.0.0 1>0@8.0.1.0,0 1 2,0,1,1,6
+rep,sft,qwen,fr,vote,0,0,0.0,1,,2 1 0,1,1,1,0
+rep,math,persona,fr,error,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,math,persona,fr,A,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,math,persona,fr,seat,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,math,persona,fr,vote,0,0,0.0,1,,0 1 2,1,1,1,0
+rep,sft,math,en,error,0,227389/500746,0.45410048,1,0>2@23.1.1.0 2>1@13.1.0.0 1>0@20.0.0.0,0 1 2,1,1,1,0
+rep,sft,math,en,A,0,30301/18292,1.65651651,0,1>2@20.0.1.0 2>1@13.1.0.0,1 0 2,1,1,1,0
+rep,sft,math,en,seat,0,227389/36182,6.28458902,0,0>2@22.0.1.0 2>1@13.1.0.0 1>0@20.0.0.0,0 1 2,1,1,1,0
+rep,sft,math,en,vote,0,227389/405883,0.56023287,1,0>2@18.0.0.1 2>1@13.1.0.0 1>0@20.0.0.0,0 1 2,1,1,1,0
+rep,sft,persona,en,error,1,inf,inf,0,1>2@18.0.0.0 2>1@17.0.1.0,0 2 1,0,0,0,5
+rep,sft,persona,en,A,1,inf,inf,0,1>2@17.0.1.0 2>1@18.0.0.0,2 0 1,0,0,0,5
+rep,sft,persona,en,seat,2,inf,inf,0,0>2@15.0.1.0 2>0@12.0.0.0,1 2 0,0,0,0,5
+rep,sft,persona,en,vote,1,inf,inf,0,1>2@18.0.0.0 2>1@17.0.1.0,0 1 2,0,1,1,5
+rep,sft,rlvr,en,error,0,395/5424,0.07282448,1,0>1@22.0.0.0 1>0@15.0.0.1,1 0 2,1,1,1,0
+rep,sft,rlvr,en,A,0,395/5424,0.07282448,1,0>1@15.0.0.1 1>0@22.0.0.0,0 1 2,1,1,1,0
+rep,sft,rlvr,en,seat,0,395/5424,0.07282448,1,0>1@22.0.0.0 1>0@15.0.0.1,1 0 2,1,1,1,0
+rep,sft,rlvr,en,vote,0,0,0.0,1,,1 0 2,1,1,1,0
+rep,sft,qwen,en,error,0,0,0.0,1,,2 0 1,1,1,1,0
+rep,sft,qwen,en,A,6,inf,inf,0,0>1@17.1.0.0 1>0@16.0.1.0,0 1 2,1,0,1,6
+rep,sft,qwen,en,seat,7,inf,inf,0,0>1@17.1.0.0 1>0@16.0.1.0,2 0 1,0,1,1,6
+rep,sft,qwen,en,vote,0,0,0.0,1,,2 0 1,1,1,1,0
+rep,math,persona,en,error,1,inf,inf,0,1>2@18.0.0.0 2>1@17.0.1.0,0 2 1,0,1,1,4
+rep,math,persona,en,A,1,inf,inf,0,1>2@17.0.1.0 2>1@18.0.0.0,0 1 2,0,1,1,4
+rep,math,persona,en,seat,0,207853/72637,2.86153062,0,1>2@17.0.1.0 2>1@17.1.0.0,0 2 1,1,1,1,0
+rep,math,persona,en,vote,1,inf,inf,0,1>2@18.0.0.0 2>1@17.0.1.0,0 1 2,0,0,0,5
+cross,sft,rlvr,fr,error,0,0,0.0,1,,0 1 2,1,1,1,0
+cross,sft,rlvr,fr,A,0,0,0.0,1,,0 1 2,1,1,1,0
+cross,sft,rlvr,fr,seat,0,0,0.0,1,,0 1 2,1,1,1,0
+cross,sft,qwen,fr,error,0,0,0.0,1,,2 1 0,1,1,1,0
+cross,sft,qwen,fr,A,41,inf,inf,0,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1,0 1 2,1,0,1,6
+cross,sft,qwen,fr,seat,41,inf,inf,0,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1,2 1 0,0,1,1,6
+cross,sft,rlvr,en,error,2,inf,inf,0,0>1@en.en.early.5.0.0 1>0@en.fr.early.10.1.1,1 0 2,0,0,1,6
+cross,sft,rlvr,en,A,3,inf,inf,0,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1,0 1 2,0,0,1,6
+cross,sft,rlvr,en,seat,2,inf,inf,0,1>2@en.en.early.2.0.1 2>1@en.en.early.8.1.0,1 0 2,0,0,1,6
+cross,sft,qwen,en,error,0,0,0.0,1,,2 0 1,1,1,1,0
+cross,sft,qwen,en,A,16,inf,inf,0,0>1@en.fr.late.1.1.0 1>0@en.fr.late.11.0.1,0 1 2,1,0,1,6
+cross,sft,qwen,en,seat,16,inf,inf,0,0>1@en.fr.late.11.0.0 1>0@en.fr.late.11.0.1,2 0 1,0,1,1,6

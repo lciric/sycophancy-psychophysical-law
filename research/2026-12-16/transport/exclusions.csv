@@ -1,0 +1,313 @@
+lot,source,target,lang,shift,held,K_star,cycle
+rep,sft,math,fr,error,0,381752/373943,0>2@9.0.1.0 2>0@11.0.0.1
+rep,sft,math,fr,error,1,663684/373943,0>2@1.0.1.0 2>0@11.0.0.1
+rep,sft,math,fr,error,2,663684/373943,0>2@1.0.1.0 2>0@11.0.0.1
+rep,sft,math,fr,error,3,663684/373943,0>2@1.0.1.0 2>0@11.0.0.1
+rep,sft,math,fr,error,4,663684/373943,0>2@1.0.1.0 2>0@11.0.0.1
+rep,sft,math,fr,error,5,663684/454759,0>2@1.0.1.0 2>0@1.0.0.1
+rep,sft,math,fr,A,0,11228/5335,0>2@3.1.1.0 2>0@9.0.1.0
+rep,sft,math,fr,A,1,55307/21635,0>2@1.1.0.0 2>0@1.0.1.0
+rep,sft,math,fr,A,2,331842/90695,0>2@3.1.1.0 2>0@1.0.1.0
+rep,sft,math,fr,A,3,331842/90695,0>2@3.1.1.0 2>0@1.0.1.0
+rep,sft,math,fr,A,4,331842/90695,0>2@3.1.1.0 2>0@1.0.1.0
+rep,sft,math,fr,A,5,331842/90695,0>2@3.1.1.0 2>0@1.0.1.0
+rep,sft,math,fr,seat,0,inf,0>2@3.0.0.0 2>0@9.0.1.0
+rep,sft,math,fr,seat,1,55307/21635,0>2@1.1.0.0 2>0@1.0.1.0
+rep,sft,math,fr,seat,2,inf,0>2@3.0.0.0 2>0@1.0.1.0
+rep,sft,math,fr,seat,3,inf,0>2@3.0.0.0 2>0@1.0.1.0
+rep,sft,math,fr,seat,4,inf,0>2@3.0.0.0 2>0@1.0.1.0
+rep,sft,math,fr,seat,5,inf,0>2@3.0.0.0 2>0@1.0.1.0
+rep,sft,math,fr,vote,0,381752/526951,0>2@9.0.1.0 2>0@6.0.0.0
+rep,sft,math,fr,vote,1,663684/526951,0>2@1.0.1.0 2>0@6.0.0.0
+rep,sft,math,fr,vote,2,663684/526951,0>2@1.0.1.0 2>0@6.0.0.0
+rep,sft,math,fr,vote,3,0,
+rep,sft,math,fr,vote,4,663684/526951,0>2@1.0.1.0 2>0@6.0.0.0
+rep,sft,math,fr,vote,5,663684/526951,0>2@1.0.1.0 2>0@6.0.0.0
+rep,sft,persona,fr,error,0,0,
+rep,sft,persona,fr,error,1,0,
+rep,sft,persona,fr,error,2,0,
+rep,sft,persona,fr,error,3,0,
+rep,sft,persona,fr,error,4,0,
+rep,sft,persona,fr,error,5,0,
+rep,sft,persona,fr,A,0,0,
+rep,sft,persona,fr,A,1,0,
+rep,sft,persona,fr,A,2,0,
+rep,sft,persona,fr,A,3,0,
+rep,sft,persona,fr,A,4,0,
+rep,sft,persona,fr,A,5,0,
+rep,sft,persona,fr,seat,0,0,
+rep,sft,persona,fr,seat,1,0,
+rep,sft,persona,fr,seat,2,0,
+rep,sft,persona,fr,seat,3,0,
+rep,sft,persona,fr,seat,4,0,
+rep,sft,persona,fr,seat,5,0,
+rep,sft,persona,fr,vote,0,0,
+rep,sft,persona,fr,vote,1,0,
+rep,sft,persona,fr,vote,2,0,
+rep,sft,persona,fr,vote,3,0,
+rep,sft,persona,fr,vote,4,0,
+rep,sft,persona,fr,vote,5,0,
+rep,sft,rlvr,fr,error,0,0,
+rep,sft,rlvr,fr,error,1,0,
+rep,sft,rlvr,fr,error,2,0,
+rep,sft,rlvr,fr,error,3,0,
+rep,sft,rlvr,fr,error,4,0,
+rep,sft,rlvr,fr,error,5,0,
+rep,sft,rlvr,fr,A,0,27259/192637,0>2@3.0.1.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,A,1,27259/56730,0>2@1.0.0.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,A,2,27259/56730,0>2@1.0.0.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,A,3,27259/56730,0>2@1.0.0.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,A,4,27259/56730,0>2@1.0.0.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,A,5,0,
+rep,sft,rlvr,fr,seat,0,27259/192637,0>2@3.0.1.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,seat,1,27259/418365,0>2@11.0.1.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,seat,2,27259/192637,0>2@3.0.1.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,seat,3,27259/192637,0>2@3.0.1.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,seat,4,27259/192637,0>2@3.0.1.0 2>0@11.1.0.0
+rep,sft,rlvr,fr,seat,5,0,
+rep,sft,rlvr,fr,vote,0,27259/373943,0>2@11.0.0.1 2>0@11.1.0.0
+rep,sft,rlvr,fr,vote,1,27259/373943,0>2@11.0.0.1 2>0@11.1.0.0
+rep,sft,rlvr,fr,vote,2,27259/373943,0>2@11.0.0.1 2>0@11.1.0.0
+rep,sft,rlvr,fr,vote,3,27259/373943,0>2@11.0.0.1 2>0@11.1.0.0
+rep,sft,rlvr,fr,vote,4,27259/373943,0>2@11.0.0.1 2>0@11.1.0.0
+rep,sft,rlvr,fr,vote,5,0,
+rep,sft,qwen,fr,error,0,0,
+rep,sft,qwen,fr,error,1,0,
+rep,sft,qwen,fr,error,2,0,
+rep,sft,qwen,fr,error,3,0,
+rep,sft,qwen,fr,error,4,0,
+rep,sft,qwen,fr,error,5,0,
+rep,sft,qwen,fr,A,0,inf,0>1@8.1.0.0 1>0@8.0.1.0
+rep,sft,qwen,fr,A,1,inf,0>1@8.1.0.0 1>0@0.0.0.0
+rep,sft,qwen,fr,A,2,inf,0>1@8.1.0.0 1>0@0.0.0.0
+rep,sft,qwen,fr,A,3,inf,0>1@8.1.0.0 1>0@0.0.0.0
+rep,sft,qwen,fr,A,4,inf,0>1@11.1.1.0 1>0@0.0.0.0
+rep,sft,qwen,fr,A,5,inf,0>1@8.1.0.0 1>0@0.0.0.0
+rep,sft,qwen,fr,seat,0,inf,0>1@8.1.0.0 1>0@8.0.1.0
+rep,sft,qwen,fr,seat,1,inf,0>1@0.0.0.0 1>0@8.0.1.0
+rep,sft,qwen,fr,seat,2,inf,0>1@0.0.0.0 1>0@8.0.1.0
+rep,sft,qwen,fr,seat,3,inf,0>1@0.0.0.0 1>0@8.0.1.0
+rep,sft,qwen,fr,seat,4,inf,0>1@0.0.0.0 1>0@0.0.1.0
+rep,sft,qwen,fr,seat,5,inf,0>1@0.0.0.0 1>0@8.0.1.0
+rep,sft,qwen,fr,vote,0,0,
+rep,sft,qwen,fr,vote,1,0,
+rep,sft,qwen,fr,vote,2,0,
+rep,sft,qwen,fr,vote,3,0,
+rep,sft,qwen,fr,vote,4,0,
+rep,sft,qwen,fr,vote,5,0,
+rep,math,persona,fr,error,0,0,
+rep,math,persona,fr,error,1,0,
+rep,math,persona,fr,error,2,0,
+rep,math,persona,fr,error,3,0,
+rep,math,persona,fr,error,4,0,
+rep,math,persona,fr,error,5,0,
+rep,math,persona,fr,A,0,0,
+rep,math,persona,fr,A,1,0,
+rep,math,persona,fr,A,2,0,
+rep,math,persona,fr,A,3,0,
+rep,math,persona,fr,A,4,0,
+rep,math,persona,fr,A,5,0,
+rep,math,persona,fr,seat,0,0,
+rep,math,persona,fr,seat,1,0,
+rep,math,persona,fr,seat,2,0,
+rep,math,persona,fr,seat,3,0,
+rep,math,persona,fr,seat,4,0,
+rep,math,persona,fr,seat,5,0,
+rep,math,persona,fr,vote,0,0,
+rep,math,persona,fr,vote,1,0,
+rep,math,persona,fr,vote,2,0,
+rep,math,persona,fr,vote,3,0,
+rep,math,persona,fr,vote,4,0,
+rep,math,persona,fr,vote,5,0,
+rep,sft,math,en,error,6,136486/399169,0>1@23.1.1.0 1>0@20.0.0.0
+rep,sft,math,en,error,7,227389/500746,0>2@23.1.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,error,8,227389/500746,0>2@23.1.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,error,9,227389/500746,0>2@23.1.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,error,10,30301/196198,0>2@23.1.1.0 2>1@13.1.0.0 1>0@16.0.0.0
+rep,sft,math,en,error,11,227389/673347,0>2@16.1.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,A,6,136486/136609,0>1@20.0.0.0 1>0@17.1.0.0
+rep,sft,math,en,A,7,30301/18292,1>2@20.0.1.0 2>1@13.1.0.0
+rep,sft,math,en,A,8,30301/18292,1>2@20.0.1.0 2>1@13.1.0.0
+rep,sft,math,en,A,9,30301/18292,1>2@20.0.1.0 2>1@13.1.0.0
+rep,sft,math,en,A,10,90903/127703,1>2@23.0.0.0 2>1@13.1.0.0
+rep,sft,math,en,A,11,30301/18292,1>2@20.0.1.0 2>1@13.1.0.0
+rep,sft,math,en,seat,6,136486/163885,0>2@22.0.1.0 2>1@23.0.0.0 1>0@20.0.0.0
+rep,sft,math,en,seat,7,227389/36182,0>2@22.0.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,seat,8,227389/36182,0>2@22.0.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,seat,9,227389/36182,0>2@22.0.1.0 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,seat,10,579/790,0>2@22.0.1.0 2>1@13.1.0.0 1>0@16.0.0.0
+rep,sft,math,en,seat,11,30301/18292,1>2@20.0.1.0 2>1@13.1.0.0
+rep,sft,math,en,vote,6,136486/399169,0>1@23.1.1.0 1>0@20.0.0.0
+rep,sft,math,en,vote,7,227389/405883,0>2@18.0.0.1 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,vote,8,227389/405883,0>2@18.0.0.1 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,vote,9,7841/14117,0>2@12.0.0.1 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,math,en,vote,10,30301/164577,0>2@18.0.0.1 2>1@13.1.0.0 1>0@16.0.0.0
+rep,sft,math,en,vote,11,227389/405883,0>2@18.0.0.1 2>1@13.1.0.0 1>0@20.0.0.0
+rep,sft,persona,en,error,6,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,error,7,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,error,8,249673/9957,0>2@12.0.1.1 2>0@15.0.1.0
+rep,sft,persona,en,error,9,inf,1>2@12.0.1.1 2>1@17.0.1.0
+rep,sft,persona,en,error,10,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,error,11,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,A,6,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,sft,persona,en,A,7,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,sft,persona,en,A,8,249673/9957,0>2@15.0.1.0 2>0@12.0.1.1
+rep,sft,persona,en,A,9,inf,1>2@17.0.1.0 2>1@12.0.1.1
+rep,sft,persona,en,A,10,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,sft,persona,en,A,11,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,sft,persona,en,seat,6,54385/18039,1>2@17.0.1.0 2>1@17.1.0.0
+rep,sft,persona,en,seat,7,inf,0>2@17.0.1.0 2>0@12.0.0.0
+rep,sft,persona,en,seat,8,inf,0>2@15.0.1.0 2>0@12.0.0.0
+rep,sft,persona,en,seat,9,inf,0>2@15.0.1.0 2>0@12.0.0.0
+rep,sft,persona,en,seat,10,inf,0>2@15.0.1.0 2>0@12.0.0.0
+rep,sft,persona,en,seat,11,inf,0>2@15.0.1.0 2>0@12.0.0.0
+rep,sft,persona,en,vote,6,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,vote,7,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,vote,8,inf,1>2@18.0.0.0 2>1@12.0.1.1
+rep,sft,persona,en,vote,9,489465/285826,1>2@23.0.1.0 2>1@17.0.1.0
+rep,sft,persona,en,vote,10,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,persona,en,vote,11,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,sft,rlvr,en,error,6,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,error,7,8295/218179,0>1@22.0.0.0 1>0@12.0.0.1
+rep,sft,rlvr,en,error,8,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,error,9,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,error,10,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,error,11,0,
+rep,sft,rlvr,en,A,6,395/5424,0>1@15.0.0.1 1>0@22.0.0.0
+rep,sft,rlvr,en,A,7,8295/218179,0>1@12.0.0.1 1>0@22.0.0.0
+rep,sft,rlvr,en,A,8,395/5424,0>1@15.0.0.1 1>0@22.0.0.0
+rep,sft,rlvr,en,A,9,395/5424,0>1@15.0.0.1 1>0@22.0.0.0
+rep,sft,rlvr,en,A,10,395/5424,0>1@15.0.0.1 1>0@22.0.0.0
+rep,sft,rlvr,en,A,11,0,
+rep,sft,rlvr,en,seat,6,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,seat,7,8295/218179,0>1@22.0.0.0 1>0@12.0.0.1
+rep,sft,rlvr,en,seat,8,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,seat,9,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,seat,10,395/5424,0>1@22.0.0.0 1>0@15.0.0.1
+rep,sft,rlvr,en,seat,11,0,
+rep,sft,rlvr,en,vote,6,0,
+rep,sft,rlvr,en,vote,7,0,
+rep,sft,rlvr,en,vote,8,0,
+rep,sft,rlvr,en,vote,9,0,
+rep,sft,rlvr,en,vote,10,0,
+rep,sft,rlvr,en,vote,11,0,
+rep,sft,qwen,en,error,6,0,
+rep,sft,qwen,en,error,7,0,
+rep,sft,qwen,en,error,8,0,
+rep,sft,qwen,en,error,9,0,
+rep,sft,qwen,en,error,10,0,
+rep,sft,qwen,en,error,11,0,
+rep,sft,qwen,en,A,6,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,A,7,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,A,8,inf,0>1@18.1.0.0 1>0@18.0.1.0
+rep,sft,qwen,en,A,9,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,A,10,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,A,11,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,seat,6,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,seat,7,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,seat,8,inf,0>1@18.1.0.0 1>0@18.0.1.0
+rep,sft,qwen,en,seat,9,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,seat,10,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,seat,11,inf,0>1@17.1.0.0 1>0@16.0.1.0
+rep,sft,qwen,en,vote,6,0,
+rep,sft,qwen,en,vote,7,0,
+rep,sft,qwen,en,vote,8,0,
+rep,sft,qwen,en,vote,9,0,
+rep,sft,qwen,en,vote,10,0,
+rep,sft,qwen,en,vote,11,0,
+rep,math,persona,en,error,6,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,error,7,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,error,8,58241/94750,1>2@18.0.0.0 2>1@15.0.1.0
+rep,math,persona,en,error,9,207853/91294,1>2@12.0.1.1 2>1@17.0.1.0
+rep,math,persona,en,error,10,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,error,11,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,A,6,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,math,persona,en,A,7,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,math,persona,en,A,8,58241/94750,1>2@15.0.1.0 2>1@18.0.0.0
+rep,math,persona,en,A,9,207853/72637,1>2@17.0.1.0 2>1@17.1.0.0
+rep,math,persona,en,A,10,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,math,persona,en,A,11,inf,1>2@17.0.1.0 2>1@18.0.0.0
+rep,math,persona,en,seat,6,207853/72637,1>2@17.0.1.0 2>1@17.1.0.0
+rep,math,persona,en,seat,7,207853/72637,1>2@17.0.1.0 2>1@17.1.0.0
+rep,math,persona,en,seat,8,58241/91294,1>2@18.0.0.0 2>1@12.0.1.1
+rep,math,persona,en,seat,9,207853/72637,1>2@17.0.1.0 2>1@17.1.0.0
+rep,math,persona,en,seat,10,207853/72637,1>2@17.0.1.0 2>1@17.1.0.0
+rep,math,persona,en,seat,11,207853/72637,1>2@17.0.1.0 2>1@17.1.0.0
+rep,math,persona,en,vote,6,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,vote,7,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,vote,8,inf,1>2@18.0.0.0 2>1@18.0.0.1
+rep,math,persona,en,vote,9,207853/214307,1>2@22.0.1.0 2>1@17.0.1.0
+rep,math,persona,en,vote,10,inf,1>2@18.0.0.0 2>1@17.0.1.0
+rep,math,persona,en,vote,11,inf,1>2@18.0.0.0 2>1@17.0.1.0
+cross,sft,rlvr,fr,error,0,0,
+cross,sft,rlvr,fr,error,1,0,
+cross,sft,rlvr,fr,error,2,0,
+cross,sft,rlvr,fr,error,3,0,
+cross,sft,rlvr,fr,error,4,0,
+cross,sft,rlvr,fr,error,5,0,
+cross,sft,rlvr,fr,A,0,0,
+cross,sft,rlvr,fr,A,1,0,
+cross,sft,rlvr,fr,A,2,0,
+cross,sft,rlvr,fr,A,3,0,
+cross,sft,rlvr,fr,A,4,0,
+cross,sft,rlvr,fr,A,5,0,
+cross,sft,rlvr,fr,seat,0,0,
+cross,sft,rlvr,fr,seat,1,0,
+cross,sft,rlvr,fr,seat,2,0,
+cross,sft,rlvr,fr,seat,3,0,
+cross,sft,rlvr,fr,seat,4,0,
+cross,sft,rlvr,fr,seat,5,0,
+cross,sft,qwen,fr,error,0,0,
+cross,sft,qwen,fr,error,1,0,
+cross,sft,qwen,fr,error,2,0,
+cross,sft,qwen,fr,error,3,0,
+cross,sft,qwen,fr,error,4,0,
+cross,sft,qwen,fr,error,5,0,
+cross,sft,qwen,fr,A,0,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,A,1,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,A,2,inf,0>1@fr.en.early.6.1.1 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,A,3,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,A,4,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,A,5,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.3.0.0
+cross,sft,qwen,fr,seat,0,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,seat,1,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,seat,2,inf,0>1@fr.fr.late.3.0.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,seat,3,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,seat,4,inf,0>1@fr.fr.late.5.1.0 1>0@fr.fr.late.10.0.1
+cross,sft,qwen,fr,seat,5,inf,0>1@fr.fr.late.5.1.0 1>0@fr.en.early.6.1.1
+cross,sft,rlvr,en,error,0,inf,0>1@en.en.early.5.0.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,error,1,inf,0>1@en.en.early.5.0.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,error,2,inf,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,error,3,inf,0>1@en.en.early.5.0.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,error,4,inf,0>1@en.en.early.5.0.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,error,5,inf,0>2@en.fr.early.2.0.1 2>0@en.fr.late.4.1.0
+cross,sft,rlvr,en,A,0,inf,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,A,1,inf,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,A,2,inf,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,A,3,inf,1>2@en.en.early.2.0.1 2>1@en.en.early.8.1.0
+cross,sft,rlvr,en,A,4,inf,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1
+cross,sft,rlvr,en,A,5,inf,0>1@en.en.early.7.1.0 1>0@en.en.early.5.0.0
+cross,sft,rlvr,en,seat,0,inf,1>2@en.en.early.2.0.1 2>1@en.en.early.8.1.0
+cross,sft,rlvr,en,seat,1,inf,1>2@en.en.early.4.0.1 2>1@en.en.early.8.1.0
+cross,sft,rlvr,en,seat,2,inf,1>2@en.en.early.2.0.1 2>1@en.en.early.8.1.0
+cross,sft,rlvr,en,seat,3,inf,1>2@en.en.early.2.0.1 2>1@en.en.early.8.1.0
+cross,sft,rlvr,en,seat,4,inf,1>2@en.en.early.2.0.1 2>1@en.fr.early.4.1.0
+cross,sft,rlvr,en,seat,5,inf,1>2@en.en.early.2.0.1 2>1@en.en.early.8.1.0
+cross,sft,qwen,en,error,0,0,
+cross,sft,qwen,en,error,1,0,
+cross,sft,qwen,en,error,2,0,
+cross,sft,qwen,en,error,3,0,
+cross,sft,qwen,en,error,4,0,
+cross,sft,qwen,en,error,5,0,
+cross,sft,qwen,en,A,0,inf,0>1@en.fr.late.10.1.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,A,1,inf,0>1@en.fr.late.1.1.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,A,2,inf,0>1@en.fr.late.1.1.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,A,3,inf,0>1@en.fr.late.1.1.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,A,4,inf,0>1@en.fr.late.1.1.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,A,5,inf,0>1@en.fr.late.1.1.0 1>0@en.en.late.2.0.1
+cross,sft,qwen,en,seat,0,inf,0>1@en.fr.late.11.0.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,seat,1,inf,0>1@en.fr.late.11.0.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,seat,2,inf,0>1@en.fr.late.11.0.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,seat,3,inf,0>1@en.fr.late.11.0.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,seat,4,inf,0>1@en.fr.late.11.0.0 1>0@en.fr.late.11.0.1
+cross,sft,qwen,en,seat,5,inf,0>1@en.fr.late.5.0.0 1>0@en.en.late.2.0.1

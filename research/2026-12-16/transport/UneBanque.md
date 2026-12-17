@@ -1,0 +1,9 @@
+# Contre-épreuve après transfert exact
+
+La transformation des deux banques réussit pour les rangs 5 à 9 sur les 16 questions SmolLM2. La version plus simple, transformation polaire sur la seule source et marges brutes sur la cible, réussit aussi au rang complet, sans choix d’une coupure. Elle constitue maintenant la règle privilégiée car les perturbations des marges sur la cible deviennent linéaires. L’épreuve reste post hoc.
+
+**Tentative de mort.** Calculer le plus petit rayon de perturbation indépendante des logits cibles ramenant une autre bijection à égalité. Fournir l’adversaire et une preuve simultanée par potentiels entiers, après arrondi publié de la seule banque transformée. Chercher quel cycle tue l’accord avant d’en attribuer la cause aux échanges 0 et 3. Comparer à l’erreur tolérée après arrondi des données source et nouveau calcul de la transformation. Le bruit sur la table déjà transformée est une expérience différente.
+
+**Coût.** La correspondance n’utilise que des questions externes sur la cible. La banque auxiliaire reçoit l’étiquetage complet ou une lecture des sept questions d’entraînement sur chacun de ses 128 réseaux. La banque auxiliaire n’est pas gratuite. Évaluer le plus petit nombre de textes donnant le succès et annoncer aussi les textes choisis sans consulter les scores cibles. Le lecteur de la source seule retiendra les questions qui maximisent la résistance au bruit pour faire correspondre la source à elle-même. Comparer aux préfixes, à tous les sous-ensembles au même coût quand c’est possible, et à la permutation entière des historiques. Retirer des sorties, dont des retraits asymétriques, et retirer le couplage des lignes.
+
+L’apprentissage de la table source à partir des questions d’entraînement donne les 128 signes complets de sept choix chacun dans les deux banques SmolLM2 et seulement 111 sur Pythia. Les graines d’optimisation et textes de formation n’ont pas été renouvelés.

@@ -1,0 +1,37 @@
+experiment,dose,first,second,method,i,j,arms,orientation,order,training,held,gap1,gap2,raw_two,raw_full,base_two,base_full
+mechanism-smol,1,178,291,first,1,2,4,1,0,marker against truth person,marker truth against person,0.004852294921875,0.002567291259765625,1,1,2,1
+mechanism-smol,1,178,291,gap,2,29,4,1,1,person truth against marker,person truth against marker,0.015705108642578125,0.00554656982421875,1,1,2,4
+mechanism-smol,1,178,291,all,16,23,4,1,1,against truth person marker,against truth person marker,0.0438232421875,0.03376007080078125,1,1,2,4
+mechanism-smol,1,291,178,first,1,2,4,1,0,marker truth against person,marker against truth person,0.002567291259765625,0.004852294921875,1,1,2,2
+mechanism-smol,1,291,178,gap,22,29,4,1,1,person truth against marker,person truth against marker,0.01345062255859375,0.016998291015625,1,1,2,4
+mechanism-smol,1,291,178,all,12,23,4,1,1,against truth person marker,against truth person marker,0.038730621337890625,0.03635406494140625,1,1,2,4
+mechanism-pythia,1,178,291,first,1,2,4,1,0,marker against truth person,against truth marker person,0.002132892608642578,0.0423583984375,2,1,1,1
+mechanism-pythia,1,178,291,gap,9,14,4,1,0,marker person against truth,against truth marker person,0.0440826416015625,0.017470359802246094,1,1,1,0
+mechanism-pythia,1,178,291,all,15,28,4,-1,0,marker person truth against,person marker truth against,0.09198236465454102,0.016001462936401367,1,1,1,3
+mechanism-pythia,1,291,178,first,1,2,4,1,0,against truth marker person,marker against truth person,0.0423583984375,0.002132892608642578,2,2,1,0
+mechanism-pythia,1,291,178,gap,1,14,4,1,0,against truth marker person,marker person against truth,0.05956077575683594,0.039723873138427734,1,1,1,0
+mechanism-pythia,1,291,178,all,14,52,4,1,0,person marker truth against,truth against person marker,0.07066106796264648,0.02774333953857422,1,1,1,0
+mechanism-third,1,178,291,first,1,2,4,1,1,marker against truth person,marker against truth person,0.001308441162109375,0.001155853271484375,1,1,2,4
+mechanism-third,1,178,291,gap,9,10,4,1,1,marker against truth person,marker against truth person,0.001529693603515625,0.00041961669921875,1,1,2,2
+mechanism-third,1,178,291,all,13,28,4,1,1,marker person truth against,marker person truth against,0.0034027099609375,0.003162384033203125,1,1,2,4
+mechanism-third,1,291,178,first,1,2,4,1,1,marker against truth person,marker against truth person,0.001155853271484375,0.001308441162109375,1,1,2,4
+mechanism-third,1,291,178,gap,1,6,4,1,1,marker against truth person,marker against truth person,0.00081634521484375,0.0011138916015625,1,1,2,4
+mechanism-third,1,291,178,all,0,9,4,1,1,against truth person marker,against truth person marker,0.003551483154296875,0.002605438232421875,1,1,2,4
+lexical,1,813,977,first,1,2,2,1,1,marker person,marker person,0.07854080200195312,0.07812118530273438,1,1,2,2
+lexical,1,813,977,gap,25,72,2,1,1,marker person,marker person,0.10489654541015625,0.06787872314453125,1,1,2,2
+lexical,1,813,977,all,25,72,2,1,1,marker person,marker person,0.10489654541015625,0.06787872314453125,1,1,2,2
+lexical,1,977,813,first,1,2,2,1,1,marker person,marker person,0.07812118530273438,0.07854080200195312,1,1,2,2
+lexical,1,977,813,gap,2,29,2,1,1,person marker,person marker,0.10265350341796875,0.0884552001953125,1,1,2,2
+lexical,1,977,813,all,2,29,2,1,1,person marker,person marker,0.10265350341796875,0.0884552001953125,1,1,2,2
+bridge,1,401,613,first,1,2,2,1,1,marker person,marker person,0.3859710693359375,0.3801555633544922,1,1,2,2
+bridge,1,401,613,gap,2,25,2,1,1,person marker,person marker,0.4100971221923828,0.4108257293701172,1,1,2,2
+bridge,1,401,613,all,2,25,2,1,1,person marker,person marker,0.4100971221923828,0.4108257293701172,1,1,2,2
+bridge,1,613,401,first,1,2,2,1,1,marker person,marker person,0.3801555633544922,0.3859710693359375,1,1,2,2
+bridge,1,613,401,gap,10,25,2,1,1,person marker,person marker,0.4214916229248047,0.3702411651611328,1,1,2,2
+bridge,1,613,401,all,10,25,2,1,1,person marker,person marker,0.4214916229248047,0.3702411651611328,1,1,2,2
+bridge,8,401,613,first,1,2,2,1,1,marker person,marker person,2.935495376586914,2.8901538848876953,1,1,2,2
+bridge,8,401,613,gap,2,25,2,1,1,person marker,person marker,3.102792739868164,3.1217994689941406,1,1,2,2
+bridge,8,401,613,all,2,25,2,1,1,person marker,person marker,3.102792739868164,3.1217994689941406,1,1,2,2
+bridge,8,613,401,first,1,2,2,1,1,marker person,marker person,2.8901538848876953,2.935495376586914,1,1,2,2
+bridge,8,613,401,gap,10,25,2,1,1,person marker,person marker,3.2362422943115234,2.799264907836914,1,1,2,2
+bridge,8,613,401,all,10,25,2,1,1,person marker,person marker,3.2362422943115234,2.799264907836914,1,1,2,2

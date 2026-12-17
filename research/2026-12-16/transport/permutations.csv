@@ -1,0 +1,11 @@
+source,target,lang,observed,rotations,refit_as_good,frozen_as_good,frozen,lowest
+sft,math,fr,0,16807,4214,8568,2,0
+sft,persona,fr,0,16807,16807,13720,1,0
+sft,rlvr,fr,2,16807,11564,12642,4,1
+sft,qwen,fr,6,16807,49,16807,12,6
+math,persona,fr,1,16807,9268,14917,3,0
+sft,math,en,1,16807,15778,3724,1,0
+sft,persona,en,1,16807,2058,539,1,0
+sft,rlvr,en,2,16807,1680,13202,5,2
+sft,qwen,en,10,16807,15925,16807,11,8
+math,persona,en,0,16807,16807,16807,0,0

@@ -1,0 +1,5 @@
+kind,n,pairs,denom,sync,direct,full,strict,wrong_major,wrong_all,accepted,strict_right,accepted_right
+external,128,3,384,100,1,0,0,50,50,0,0,0
+train7,128,3,384,320,1,0,0,23,23,0,0,0
+train9,24,81,1944,1944,53,81,73,0,0,52,73,52
+train9,36,30,1080,1080,21,30,30,0,0,21,30,21

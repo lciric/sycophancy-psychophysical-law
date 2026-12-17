@@ -1,0 +1,5 @@
+# Du facteur commun à 32 intensités libres
+
+Le test de C211 à multiplicateur commun suggère une transition brutale. Réduire chaque différence au millionième conserve les 128 correspondances. À zéro on perd le sens des 32 échanges. La perturbation qui tue le transfert à pleine amplitude touche dans les deux sens une des paires 0 et 3.
+
+**Tentative plus radicale.** Modifier séparément l’intensité de chaque moitié de chaque différence, jusqu’à zéro. Demander si seuls les échanges au sein des paires peuvent devenir optimaux, et si le rayon d’erreur est exactement le minimum des 32 rayons des paires multipliés par les intensités moyennes restantes. Prévoir un contre-exemple sur une autre permutation. Détour par les cycles de longueur supérieure à deux, en regroupant un éventuel déplacement vers le partenaire et l’arête suivante. Certifier toutes les intensités d’un coup en majorant les pertes de score et en minorant les gains par les deux extrémités de chaque segment. Si la borne n’aboutit pas, séparer l’échec du certificat et l’existence d’un contre-exemple. Cette manipulation modifie les relevés. Elle n’intervient pas sur l’apprentissage.

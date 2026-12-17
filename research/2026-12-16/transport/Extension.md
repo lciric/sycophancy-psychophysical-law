@@ -1,0 +1,5 @@
+# Retirer l’hypothèse du même réseau
+
+Les contrôles sur SmolLM2 concernent la seule paire de banques externes disponible. Les deux sens d’appariement à transformation polaire unilatérale donnent exactement les mêmes identités. Utiliser cet accord comme diagnostic de transfert, avec abstention pour toute la banque en cas de désaccord. Tester la règle sur Pythia et, à part, les neuf questions d’apprentissage des banques 31 et 83 de C176. Garder la correspondance des textes. Les deux directions sont deux objectifs distincts, pas deux lots d’observations indépendants.
+
+Dans les autres banques, les neuf mesures portent sur les textes mêmes de formation. Le témoin qui emploie directement la correspondance des questions et des signes réussit déjà sur les douze banques complètes selon C200. Il faut donc rapporter sa réussite et l’avantage ou le coût de la règle de transport plus générale, préciser exactement l’information accordée et montrer les erreurs de l’accord lui-même. Une banque de 24 histoires incluse dans celle de 36 ne compte pas comme réplication supplémentaire.

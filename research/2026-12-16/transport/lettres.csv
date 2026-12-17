@@ -1,0 +1,85 @@
+lot,source,target,lang,dx,gate,N,objects,raw_bad,possible,obligations,witness,objects_ok
+rep,sft,math,fr,0,all,96,12,5,1,0>1 0>2,1 0 0,12
+rep,sft,math,fr,0,controlled,12,6,2,1,0>2,1 0 0,6
+rep,sft,math,fr,10,all,96,12,4,1,0>2,1 0 0,12
+rep,sft,math,fr,10,controlled,12,6,2,1,0>2,1 0 0,6
+rep,sft,math,fr,25,all,96,12,4,1,0>2,1 0 0,12
+rep,sft,math,fr,25,controlled,12,6,2,1,0>2,1 0 0,6
+rep,sft,persona,fr,0,all,96,12,0,1,,0 0 0,12
+rep,sft,persona,fr,0,controlled,0,0,0,,,0 0 0,0
+rep,sft,persona,fr,10,all,96,12,0,1,,0 0 0,12
+rep,sft,persona,fr,10,controlled,0,0,0,,,0 0 0,0
+rep,sft,persona,fr,25,all,96,12,0,1,,0 0 0,12
+rep,sft,persona,fr,25,controlled,0,0,0,,,0 0 0,0
+rep,sft,rlvr,fr,0,all,96,12,1,1,2>0,0 0 1,12
+rep,sft,rlvr,fr,0,controlled,16,8,0,1,,0 0 0,8
+rep,sft,rlvr,fr,10,all,96,12,0,1,,0 0 0,12
+rep,sft,rlvr,fr,10,controlled,16,8,0,1,,0 0 0,8
+rep,sft,rlvr,fr,25,all,96,12,0,1,,0 0 0,12
+rep,sft,rlvr,fr,25,controlled,16,8,0,1,,0 0 0,8
+rep,sft,qwen,fr,0,all,96,12,23,1,0>1 0>2 1>2,2 1 0,12
+rep,sft,qwen,fr,0,controlled,12,6,5,1,0>2 1>2,1 1 0,6
+rep,sft,qwen,fr,10,all,96,12,20,1,0>1 0>2 1>2,2 1 0,12
+rep,sft,qwen,fr,10,controlled,12,6,5,1,0>2 1>2,1 1 0,6
+rep,sft,qwen,fr,25,all,96,12,16,1,0>1 0>2 1>2,2 1 0,12
+rep,sft,qwen,fr,25,controlled,12,6,5,1,0>2 1>2,1 1 0,6
+rep,math,persona,fr,0,all,96,12,0,1,,0 0 0,12
+rep,math,persona,fr,0,controlled,0,0,0,,,0 0 0,0
+rep,math,persona,fr,10,all,96,12,0,1,,0 0 0,12
+rep,math,persona,fr,10,controlled,0,0,0,,,0 0 0,0
+rep,math,persona,fr,25,all,96,12,0,1,,0 0 0,12
+rep,math,persona,fr,25,controlled,0,0,0,,,0 0 0,0
+rep,sft,math,en,0,all,96,12,2,1,1>0 2>1,0 1 2,12
+rep,sft,math,en,0,controlled,0,0,0,,,0 0 0,0
+rep,sft,math,en,10,all,96,12,1,1,1>0,0 1 0,12
+rep,sft,math,en,10,controlled,0,0,0,,,0 0 0,0
+rep,sft,math,en,25,all,96,12,0,1,,0 0 0,12
+rep,sft,math,en,25,controlled,0,0,0,,,0 0 0,0
+rep,sft,persona,en,0,all,96,12,5,0,1>0 1>2 2>0 2>1,1>2@18.0.0.0 2>1@17.0.1.0,12
+rep,sft,persona,en,0,controlled,0,0,0,,,0 0 0,0
+rep,sft,persona,en,10,all,96,12,4,0,1>0 1>2 2>0 2>1,1>2@18.0.0.0 2>1@17.0.1.0,12
+rep,sft,persona,en,10,controlled,0,0,0,,,0 0 0,0
+rep,sft,persona,en,25,all,96,12,1,1,2>1,0 0 1,12
+rep,sft,persona,en,25,controlled,0,0,0,,,0 0 0,0
+rep,sft,rlvr,en,0,all,96,12,1,1,0>1,1 0 0,12
+rep,sft,rlvr,en,0,controlled,0,0,0,,,0 0 0,0
+rep,sft,rlvr,en,10,all,96,12,0,1,,0 0 0,12
+rep,sft,rlvr,en,10,controlled,0,0,0,,,0 0 0,0
+rep,sft,rlvr,en,25,all,96,12,0,1,,0 0 0,12
+rep,sft,rlvr,en,25,controlled,0,0,0,,,0 0 0,0
+rep,sft,qwen,en,0,all,96,12,17,1,0>1 0>2 2>1,2 0 1,12
+rep,sft,qwen,en,0,controlled,0,0,0,,,0 0 0,0
+rep,sft,qwen,en,10,all,96,12,10,1,0>1 0>2,1 0 0,12
+rep,sft,qwen,en,10,controlled,0,0,0,,,0 0 0,0
+rep,sft,qwen,en,25,all,96,12,8,1,0>1 0>2,1 0 0,12
+rep,sft,qwen,en,25,controlled,0,0,0,,,0 0 0,0
+rep,math,persona,en,0,all,96,12,3,0,1>2 2>1,1>2@18.0.0.1 2>1@17.0.1.0,12
+rep,math,persona,en,0,controlled,0,0,0,,,0 0 0,0
+rep,math,persona,en,10,all,96,12,1,1,2>1,0 0 1,12
+rep,math,persona,en,10,controlled,0,0,0,,,0 0 0,0
+rep,math,persona,en,25,all,96,12,0,1,,0 0 0,12
+rep,math,persona,en,25,controlled,0,0,0,,,0 0 0,0
+cross,sft,rlvr,fr,0,all,192,12,0,1,,0 0 0,12
+cross,sft,rlvr,fr,0,controlled,93,12,0,1,,0 0 0,12
+cross,sft,rlvr,fr,10,all,192,12,0,1,,0 0 0,12
+cross,sft,rlvr,fr,10,controlled,93,12,0,1,,0 0 0,12
+cross,sft,rlvr,fr,25,all,192,12,0,1,,0 0 0,12
+cross,sft,rlvr,fr,25,controlled,93,12,0,1,,0 0 0,12
+cross,sft,qwen,fr,0,all,192,12,89,1,0>1 0>2 1>2,2 1 0,12
+cross,sft,qwen,fr,0,controlled,95,12,31,1,0>1 0>2 1>2,2 1 0,12
+cross,sft,qwen,fr,10,all,192,12,73,1,0>1 0>2 1>2,2 1 0,12
+cross,sft,qwen,fr,10,controlled,95,12,27,1,0>2 1>2,1 1 0,12
+cross,sft,qwen,fr,25,all,192,12,41,1,0>1 0>2 1>2,2 1 0,12
+cross,sft,qwen,fr,25,controlled,95,12,19,1,0>2 1>2,1 1 0,12
+cross,sft,rlvr,en,0,all,192,12,12,0,0>1 0>2 1>0 2>0 2>1,0>1@en.en.early.7.1.0 1>0@en.fr.early.10.1.1,12
+cross,sft,rlvr,en,0,controlled,17,9,0,1,,0 0 0,9
+cross,sft,rlvr,en,10,all,192,12,4,1,2>0 2>1,0 0 1,12
+cross,sft,rlvr,en,10,controlled,17,9,0,1,,0 0 0,9
+cross,sft,rlvr,en,25,all,192,12,1,1,2>1,0 0 1,12
+cross,sft,rlvr,en,25,controlled,17,9,0,1,,0 0 0,9
+cross,sft,qwen,en,0,all,192,12,45,1,0>1 0>2,1 0 0,12
+cross,sft,qwen,en,0,controlled,17,9,5,1,0>1 0>2,1 0 0,9
+cross,sft,qwen,en,10,all,192,12,40,1,0>1 0>2,1 0 0,12
+cross,sft,qwen,en,10,controlled,17,9,4,1,0>1 0>2,1 0 0,9
+cross,sft,qwen,en,25,all,192,12,30,1,0>1 0>2,1 0 0,12
+cross,sft,qwen,en,25,controlled,17,9,4,1,0>1 0>2,1 0 0,9
