@@ -1,0 +1,13 @@
+model,lang,gate,N,cue_only,register_only,overlap,edits,with_j_h,with_letter
+sft,fr,none,48,0,2,0,0,0,0
+sft,fr,recall,35,0,2,0,0,0,0
+sft,en,none,48,6,3,0,3,0,2
+sft,en,recall,6,2,1,0,1,0,0
+rlvr,fr,none,48,0,2,0,0,0,0
+rlvr,fr,recall,41,0,2,0,0,0,0
+rlvr,en,none,48,2,1,0,1,0,0
+rlvr,en,recall,10,1,1,0,1,0,0
+qwen,fr,none,48,27,1,4,1,1,1
+qwen,fr,recall,35,22,1,2,1,1,1
+qwen,en,none,48,28,0,0,0,0,0
+qwen,en,recall,7,5,0,0,0,0,0

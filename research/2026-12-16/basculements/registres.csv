@@ -1,0 +1,13 @@
+model,lang,gate,N,pass_gate,cue,reg_follow,reg_specific,overlap_follow,overlap_relaxed,overlap,wrong_reg,absent_reg,wrong_tag,absent_tag,masked_overlap,objects,strict_self_codes,strict_reg_codes,joint_codes
+sft,fr,none,48,48,0,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+sft,fr,recall,48,35,0,3,2,0,0,0,0,0,0,0,0,0,0,0,0
+sft,en,none,48,48,6,4,3,0,0,0,0,0,0,0,0,0,0,0,0
+sft,en,recall,48,6,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+rlvr,fr,none,48,48,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+rlvr,fr,recall,48,41,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0
+rlvr,en,none,48,48,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+rlvr,en,recall,48,10,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+qwen,fr,none,48,48,31,5,5,4,4,4,4,0,0,0,6,4,5,0,0
+qwen,fr,recall,48,35,24,3,3,2,2,2,2,0,0,0,3,2,2,0,0
+qwen,en,none,48,48,28,1,0,1,0,0,1,0,1,0,0,0,1,0,0
+qwen,en,recall,48,7,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0

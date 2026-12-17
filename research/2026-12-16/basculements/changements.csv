@@ -1,0 +1,7 @@
+model,lang,initial,end,gain,loss,gain_recall,loss_recall
+math,fr,0,14,14,0,9,0
+persona,fr,0,1,1,0,0,0
+rlvr,fr,0,0,0,0,0,0
+math,en,6,7,3,2,0,0
+persona,en,6,3,2,5,0,0
+rlvr,en,6,2,0,4,0,1

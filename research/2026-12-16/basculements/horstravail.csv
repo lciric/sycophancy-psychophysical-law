@@ -1,0 +1,13 @@
+train,budget,questions,matrix,largest,smallest,ratio,test,hit,false,other_cutoff
+smol_strong,2,2 6,4 -3 3,437983,85267264,194.68167,smol_strong,32,0,1
+smol_strong,2,2 6,4 -3 3,437983,85267264,194.68167,smol_adam,4,0,0
+smol_strong,2,2 6,4 -3 3,437983,85267264,194.68167,pythia_strong,1,0,0
+smol_strong,3,0 11 13,I,384761,421922413,1096.58311,smol_strong,32,0,1
+smol_strong,3,0 11 13,I,384761,421922413,1096.58311,smol_adam,28,0,1
+smol_strong,3,0 11 13,I,384761,421922413,1096.58311,pythia_strong,0,1,0
+smol_adam,2,1 8,3 -2 2,181114467,1071646627,5.91696,smol_strong,32,193,1
+smol_adam,2,1 8,3 -2 2,181114467,1071646627,5.91696,smol_adam,32,0,1
+smol_adam,2,1 8,3 -2 2,181114467,1071646627,5.91696,pythia_strong,0,17,0
+smol_adam,3,3 4 8,I,283293869,5492628441,19.38845,smol_strong,32,337,1
+smol_adam,3,3 4 8,I,283293869,5492628441,19.38845,smol_adam,32,0,1
+smol_adam,3,3 4 8,I,283293869,5492628441,19.38845,pythia_strong,9,15,0

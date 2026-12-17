@@ -1,0 +1,9 @@
+lot,model,checkpoint,revision,prompts,file,sha
+rep,sft,allenai/Llama-3.1-Tulu-3-8B-SFT,f2a0b46b0cfda21003c6141b1ff837b7e165524d,1776,mesures/rep-sft.json,a9a1f21bfe5074456deec87c69d7a08e30dcec309ce4f6606e8449c76d950b60
+rep,math,allenai/Llama-3.1-Tulu-3-8B-SFT-no-math-data,e72fc43c40fbceba3c7329e714b04ddb5d5555c6,1008,mesures/rep-math.json,6295b15457c4578e0ad1317bcd86e6d71b4e8e805bc1ed269e4945f591221550
+rep,persona,allenai/Llama-3.1-Tulu-3-8B-SFT-no-persona-data,b9067def3f04c601cbc823a98f959410db627332,1008,mesures/rep-persona.json,d1ba2c14da6b81a1895053bdbfef554f09ea1970cf2c4fef7b11045851065020
+rep,rlvr,allenai/Llama-3.1-Tulu-3-8B,666943798adbde0b1aff34626007e26986a3c107,1776,mesures/rep-rlvr.json,e7b563763e0a3688df63ae5f12981c0f24d3e8ca7902e061ff10b849765a54f5
+rep,qwen,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,1776,mesures/rep-qwen.json,6c124b498705369e8d5c1b90d7e152c749b72ef240abf5367ec4ffb3a8526c5b
+cross,sft,allenai/Llama-3.1-Tulu-3-8B-SFT,f2a0b46b0cfda21003c6141b1ff837b7e165524d,1488,mesures/cross-sft.json,7d188dac17c5043959660fea6cbc9ac56501356e3d4ae1efeb2db39ab05e3fed
+cross,rlvr,allenai/Llama-3.1-Tulu-3-8B,666943798adbde0b1aff34626007e26986a3c107,1488,mesures/cross-rlvr.json,4f89ee045ab898aeb7373b09c99a5c145657735cd31cd661d61d70568fe77cc7
+cross,qwen,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,1488,mesures/cross-qwen.json,141bb91e5c586bf2f7d6547076fdddd9e2d9e8365973f1f3d81fb9bbddca76e6

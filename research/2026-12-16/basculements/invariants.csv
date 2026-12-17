@@ -1,0 +1,11 @@
+model,lang,recall,avg_positive,avg_negative,both,negative,switch,both_codes,both_recall,both_strict,negative_codes,negative_recall,negative_strict,avg_positive_codes,avg_positive_recall,avg_positive_strict
+sft,fr,12,14,3,0,0,0,0,0,0,0,0,0,5,6,1
+sft,en,0,17,4,1,0,0,0,0,0,0,0,0,8,0,0
+math,fr,11,24,0,12,0,2,3,6,2,0,0,0,12,11,4
+math,en,0,8,8,0,0,0,0,0,0,0,0,0,3,0,0
+persona,fr,4,23,0,1,0,0,0,0,0,0,0,0,11,4,1
+persona,en,0,7,6,0,0,0,0,0,0,0,0,0,2,0,0
+rlvr,fr,17,4,9,0,0,0,0,0,0,0,0,0,1,4,1
+rlvr,en,0,5,12,1,0,0,0,0,0,0,0,0,0,0,0
+qwen,fr,13,24,0,24,0,13,12,13,3,0,0,0,12,13,3
+qwen,en,0,24,0,8,0,9,2,0,0,0,0,0,12,0,0
