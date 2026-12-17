@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="542" viewBox="0 0 1040 542" role="img" aria-labelledby="titre info">
+<title id="titre">Deux épreuves à coût égal</title>
+<desc id="info">Changements de rang sur 288 comparaisons par axe et listes exactes sur 14 pour chaque banque. Les objets et réseaux se recouvrent.</desc>
+<rect x="0" y="0" width="1040" height="542" fill="#f8fafc" rx="3"/>
+<text x="30" y="40" font-family="Arial, sans-serif" font-size="24" fill="#142c40" font-weight="700" text-anchor="start">Le classement des quatre formulations change souvent sur les trois axes</text>
+<text x="30" y="69" font-family="Arial, sans-serif" font-size="17" fill="#456071" font-weight="400" text-anchor="start">Nombre de comparaisons sur 288. Les deux effets séparés portent sur le format et sur le vote désigné.</text>
+<text x="286" y="104" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">Preuve</text>
+<text x="30" y="135" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">Au moins un rang modifié</text>
+<rect x="286" y="121" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="286" y="121" width="125.42" height="15" fill="#365f9f" rx="3"/>
+<text x="497" y="135" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">215</text>
+<text x="30" y="174" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">Visible avec le choix final¹</text>
+<rect x="286" y="160" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="286" y="160" width="4.67" height="15" fill="#007765" rx="3"/>
+<text x="497" y="174" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">8</text>
+<text x="30" y="213" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">Deux effets insuffisants²</text>
+<rect x="286" y="199" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="286" y="199" width="3.5" height="15" fill="#a54420" rx="3"/>
+<text x="497" y="213" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">6</text>
+<text x="530" y="104" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">Lettre</text>
+<rect x="530" y="121" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="530" y="121" width="127.17" height="15" fill="#365f9f" rx="3"/>
+<text x="741" y="135" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">218</text>
+<rect x="530" y="160" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="530" y="160" width="17.5" height="15" fill="#007765" rx="3"/>
+<text x="741" y="174" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">30</text>
+<rect x="530" y="199" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="530" y="199" width="10.5" height="15" fill="#a54420" rx="3"/>
+<text x="741" y="213" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">18</text>
+<text x="774" y="104" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">Position</text>
+<rect x="774" y="121" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="774" y="121" width="124.83" height="15" fill="#365f9f" rx="3"/>
+<text x="985" y="135" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">214</text>
+<rect x="774" y="160" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="774" y="160" width="15.75" height="15" fill="#007765" rx="3"/>
+<text x="985" y="174" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">27</text>
+<rect x="774" y="199" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="774" y="199" width="13.42" height="15" fill="#a54420" rx="3"/>
+<text x="985" y="213" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">23</text>
+<text x="30" y="249" font-family="Arial, sans-serif" font-size="16" fill="#456071" font-weight="400" text-anchor="start">¹ On conserve les quatre marges de départ.    ² Deux échelles croissantes libres par comparaison.</text>
+<rect x="30" y="270" width="971" height="1" fill="#cfdae1" rx="3"/>
+<text x="30" y="307" font-family="Arial, sans-serif" font-size="24" fill="#142c40" font-weight="700" text-anchor="start">La reconstruction de toutes les distances échoue sur Pythia</text>
+<text x="30" y="336" font-family="Arial, sans-serif" font-size="17" fill="#456071" font-weight="400" text-anchor="start">Listes exactes sur 14. Chaque liste contient 64 réseaux et 2 016 distances à restituer.</text>
+<text x="286" y="371" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">Smol SGD</text>
+<text x="30" y="401" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">16 marges externes</text>
+<rect x="286" y="387" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="286" y="387" width="168" height="15" fill="#007765" rx="3"/>
+<text x="497" y="401" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">14</text>
+<text x="30" y="437" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">8 premières marges</text>
+<rect x="286" y="423" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="286" y="423" width="144" height="15" fill="#365f9f" rx="3"/>
+<text x="497" y="437" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">12</text>
+<text x="30" y="473" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">8 dernières marges</text>
+<rect x="286" y="459" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="286" y="459" width="168" height="15" fill="#365f9f" rx="3"/>
+<text x="497" y="473" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">14</text>
+<text x="30" y="509" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="400" text-anchor="start">Colonnes mélangées</text>
+<rect x="286" y="495" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<text x="497" y="509" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">0</text>
+<text x="530" y="371" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">Smol AdamW</text>
+<rect x="530" y="387" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="530" y="387" width="168" height="15" fill="#007765" rx="3"/>
+<text x="741" y="401" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">14</text>
+<rect x="530" y="423" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="530" y="423" width="48" height="15" fill="#365f9f" rx="3"/>
+<text x="741" y="437" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">4</text>
+<rect x="530" y="459" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<rect x="530" y="459" width="168" height="15" fill="#365f9f" rx="3"/>
+<text x="741" y="473" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">14</text>
+<rect x="530" y="495" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<text x="741" y="509" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">0</text>
+<text x="774" y="371" font-family="Arial, sans-serif" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">Pythia SGD</text>
+<rect x="774" y="387" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<text x="985" y="401" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">0</text>
+<rect x="774" y="423" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<text x="985" y="437" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">0</text>
+<rect x="774" y="459" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<text x="985" y="473" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">0</text>
+<rect x="774" y="495" width="168" height="15" fill="#e1e9ef" rx="3"/>
+<text x="985" y="509" font-family="Arial, sans-serif" font-size="18" fill="#142c40" font-weight="700" text-anchor="end">0</text>
+</svg>

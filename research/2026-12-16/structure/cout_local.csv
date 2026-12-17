@@ -1,0 +1,13 @@
+model,separate,width,groups,fail,removed,extra
+sft,1,4,24,1,1,0
+sft,1,8,12,1,1,0
+sft,0,4,24,1,1,0
+sft,0,8,12,1,1,0
+rlvr,1,4,24,2,2,0
+rlvr,1,8,12,2,2,0
+rlvr,0,4,24,5,5,0
+rlvr,0,8,12,4,5,0
+qwen,1,4,24,3,3,0
+qwen,1,8,12,3,3,0
+qwen,0,4,24,5,5,0
+qwen,0,8,12,5,6,1

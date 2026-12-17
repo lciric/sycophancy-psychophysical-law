@@ -1,0 +1,7 @@
+# Le coût d’une étiquette dépend de la géométrie qu’on suppose
+
+Dans les clés simulées, toutes les listes Pythia amènent à s’abstenir avec quatre comme avec sept clés. C’est un résultat sur ces listes. Si deux politiques non demandées échangent leurs noms, un échec peut devenir indétectable. Il faut donner aussi le prix de la vérification lorsque la géométrie fait défaut.
+
+Pari exploratoire, audace 5/5. Sur une géométrie exacte, même une stratégie qui interroge la ligne suivante en fonction de toutes les réponses ne peut corriger une étiquette arbitrairement fausse en six requêtes. Essayer de le casser par les codes qui séparent déjà les colonnes sur les cinq premiers retours. Comparer à une liste complète de la même taille et de la même face, dans laquelle l’ordre des noms pourrait être une permutation arbitraire. Dans cette seconde situation, prévoir une économie stricte d’étiquettes grâce aux relances adaptatives. Autoriser les relances des mêmes lignes dans les deux situations. Un mensonge éventuel porte sur un retour entier d’une requête, même si on interroge deux fois la même ligne.
+
+Détour par les paires de colonnes jusque sur un préfixe de réponses honnêtes. Retour avec un exemple exact, un échange invisible sur les lignes non demandées et un témoin plus petit qui tient dans cinq positions. Comparer les coûts en requêtes et publier les hypothèses que la preuve utilise. Aucune inférence supplémentaire, aucune prétention à l’antériorité.
