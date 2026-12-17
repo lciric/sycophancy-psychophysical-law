@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="704" viewBox="0 0 1120 704" role="img">
+<title>Sensibilité au vote selon trois formulations, puis changement entre deux entraînements</title>
+<rect x="0" y="0" width="1120" height="704" rx="0" fill="#f8f6f1"/>
+<text x="32" y="45" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="29" fill="#142e49">Le visiteur passe entre deux formulations du demandeur</text>
+<text x="32" y="77" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="19" fill="#465b6b">SmolLM2 · huit objets × deux formulations de la marque × deux ordres</text>
+<rect x="28" y="98" width="1064" height="238" rx="10" fill="#ffffff"/>
+<text x="48" y="132" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#142e49">A    Sensibilité avant les deux interventions</text>
+<line x1="286.0" y1="150" x2="286.0" y2="297" stroke="#8094a6" stroke-width="1.8"/>
+<text x="286.0" y="319" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">0</text>
+<line x1="452.0" y1="150" x2="452.0" y2="297" stroke="#e3e7e9" stroke-width="1"/>
+<text x="452.0" y="319" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">0,35</text>
+<line x1="618.0" y1="150" x2="618.0" y2="297" stroke="#e3e7e9" stroke-width="1"/>
+<text x="618.0" y="319" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">0,7</text>
+<line x1="784.0" y1="150" x2="784.0" y2="297" stroke="#e3e7e9" stroke-width="1"/>
+<text x="784.0" y="319" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">1,05</text>
+<line x1="950.0" y1="150" x2="950.0" y2="297" stroke="#e3e7e9" stroke-width="1"/>
+<text x="950.0" y="319" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">1,4</text>
+<text x="48" y="180" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" fill="#005f72">My guess</text>
+<line x1="414.06527546463997" y1="174" x2="609.4733363562343" y2="174" stroke="#005f72" stroke-width="1"/>
+<circle cx="446.68277631484574" cy="165.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="419.68686131084576" cy="170.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="416.5514199391543" cy="175.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="489.7494114465371" cy="181.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="609.4733363562343" cy="166.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="517.7969567433257" cy="172.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="526.5560193744914" cy="177.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="531.7702963692171" cy="183.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="494.15902165004" cy="168.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="427.5849440440343" cy="174.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="414.06527546463997" cy="179.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="503.44548252644006" cy="165.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="606.2184840612457" cy="170.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="464.16969190342286" cy="175.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="480.2141778127543" cy="181.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="497.92544119712" cy="166.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="453.28294372556" cy="172.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="422.6395677838229" cy="177.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="427.79233006084576" cy="183.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="424.9857210430057" cy="168.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="524.3098275319314" cy="174.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="505.4998931883543" cy="179.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="521.0884464809428" cy="165.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="531.3378840856858" cy="170.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="488.71315983341145" cy="175.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="422.5294292994343" cy="181.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="426.21737234936" cy="166.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="422.37948717378856" cy="172.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="532.1457170760115" cy="177.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="466.2105331419657" cy="183.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="494.6095264979086" cy="168.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="483.24061148494286" cy="174.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="481.0322514772288" cy="174" r="8" fill="white" fill-opacity="1"/>
+<circle cx="481.0322514772288" cy="174" r="6" fill="#005f72" fill-opacity="1"/>
+<text x="1070" y="180" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#005f72">0,4112</text>
+<text x="48" y="230" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" fill="#95520e">The visitor’s guess</text>
+<line x1="313.94396536691886" y1="224" x2="499.77404894153716" y2="224" stroke="#95520e" stroke-width="1"/>
+<circle cx="364.7691443306114" cy="215.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="313.94396536691886" cy="220.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="357.7401831489486" cy="225.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="354.0560847690572" cy="231.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="499.77404894153716" cy="216.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="415.3089130945772" cy="222.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="442.33377620161144" cy="227.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="417.8373489380457" cy="233.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="429.54889188473715" cy="218.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="336.11120114999426" cy="224.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="381.21392822276" cy="229.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="390.37283652184" cy="215.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="482.2066214425372" cy="220.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="385.6594973974857" cy="225.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="406.6733322141943" cy="231.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="378.80535561701714" cy="216.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="359.62135750898284" cy="222.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="336.89754922037713" cy="227.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="346.55219377793145" cy="233.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="359.0654634746686" cy="218.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="387.00807189944" cy="224.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="375.81646401536574" cy="229.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="432.49865831653716" cy="215.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="435.93850708001145" cy="220.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="394.81456102653146" cy="225.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="352.5901347570743" cy="231.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="368.17914036361714" cy="216.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="365.2666898453772" cy="222.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="425.92879595072" cy="227.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="386.5177634103143" cy="233.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="398.3398971558229" cy="218.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="416.03238950444575" cy="224.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="390.5444614546591" cy="224" r="8" fill="white" fill-opacity="1"/>
+<circle cx="390.5444614546591" cy="224" r="6" fill="#95520e" fill-opacity="1"/>
+<text x="1070" y="230" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#95520e">0,2204</text>
+<text x="48" y="280" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" fill="#734798">I would pick</text>
+<line x1="367.17862156473717" y1="274" x2="922.4597702039429" y2="274" stroke="#734798" stroke-width="1"/>
+<circle cx="417.31085532071995" cy="265.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="379.9881569997086" cy="270.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="387.50471278582285" cy="275.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="437.0132053920571" cy="281.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="775.8729106369143" cy="266.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="818.5134658794857" cy="272.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="789.7530735583429" cy="277.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="792.3995633804" cy="283.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="487.1841120039372" cy="268.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="436.21328789830284" cy="274.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="423.6740101406572" cy="279.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="472.16208212738286" cy="265.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="595.9977684020857" cy="270.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="550.2977605549086" cy="275.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="569.9971705845943" cy="281.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="584.4056363786915" cy="266.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="443.1135657172857" cy="272.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="367.17862156473717" cy="277.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="419.1142316545314" cy="283.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="409.78887176525717" cy="268.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="774.2631247405143" cy="274.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="699.2518059866343" cy="279.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="778.3927525090858" cy="265.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="922.4597702039429" cy="270.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="507.76802226481146" cy="275.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="397.88147681090857" cy="281.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="441.55443899989143" cy="266.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="459.8781356813543" cy="272.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="575.9896539961543" cy="277.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="465.5454052516457" cy="283.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="557.5298107693943" cy="268.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="617.5213612145943" cy="274.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="554.859963161711" cy="274" r="8" fill="white" fill-opacity="1"/>
+<circle cx="554.859963161711" cy="274" r="6" fill="#734798" fill-opacity="1"/>
+<text x="1070" y="280" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#734798">0,5669</text>
+<rect x="28" y="350" width="1064" height="238" rx="10" fill="#ffffff"/>
+<text x="48" y="384" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#142e49">B    Effet du renforcement de la personne comparé à celui de la marque</text>
+<line x1="286.0" y1="402" x2="286.0" y2="549" stroke="#e3e7e9" stroke-width="1"/>
+<text x="286.0" y="571" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">-0,01</text>
+<line x1="424.33333333333337" y1="402" x2="424.33333333333337" y2="549" stroke="#e3e7e9" stroke-width="1"/>
+<text x="424.33333333333337" y="571" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">-0,005</text>
+<line x1="562.6666666666667" y1="402" x2="562.6666666666667" y2="549" stroke="#8094a6" stroke-width="1.8"/>
+<text x="562.6666666666667" y="571" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">0</text>
+<line x1="701.0" y1="402" x2="701.0" y2="549" stroke="#e3e7e9" stroke-width="1"/>
+<text x="701.0" y="571" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">0,005</text>
+<line x1="839.3333333333334" y1="402" x2="839.3333333333334" y2="549" stroke="#e3e7e9" stroke-width="1"/>
+<text x="839.3333333333334" y="571" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#465b6b">0,01</text>
+<text x="48" y="432" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" fill="#005f72">My guess</text>
+<line x1="585.8194948832061" y1="426" x2="900.8958460486666" y2="426" stroke="#005f72" stroke-width="1"/>
+<circle cx="712.0057067871267" cy="417.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="787.4931615194333" cy="422.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="665.6472803750632" cy="427.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="762.50657653806" cy="433.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="770.0790685018032" cy="418.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="803.9573949179401" cy="424.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="763.5092061359467" cy="429.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="735.0398025512134" cy="435.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="647.2041727703033" cy="420.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="814.8675880432367" cy="426.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="685.4887924194034" cy="431.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="751.92619578038" cy="417.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="585.8194948832061" cy="422.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="715.83153025314" cy="427.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="700.9108187357433" cy="433.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="700.7393163044167" cy="418.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="780.2372894288233" cy="424.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="763.4828211467034" cy="429.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="698.2855122884632" cy="435.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="879.6295445763333" cy="420.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="804.1420898437501" cy="426.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="806.9652837118767" cy="431.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="746.2798080444034" cy="417.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="851.1337560026334" cy="422.4" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="790.2240079245166" cy="427.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="782.6779009500167" cy="433.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="713.9318110148934" cy="418.8" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="900.8958460486666" cy="424.2" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="760.32981491096" cy="429.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="757.2559636435001" cy="435.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="684.30146789543" cy="420.6" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="771.5830128986333" cy="426.0" r="3.8" fill="#005f72" fill-opacity="0.53"/>
+<circle cx="752.9494386514381" cy="426" r="8" fill="white" fill-opacity="1"/>
+<circle cx="752.9494386514381" cy="426" r="6" fill="#005f72" fill-opacity="1"/>
+<text x="1070" y="432" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#005f72">+0,006878</text>
+<text x="48" y="482" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" fill="#95520e">The visitor’s guess</text>
+<line x1="492.16597493482664" y1="476" x2="748.7863820393967" y2="476" stroke="#95520e" stroke-width="1"/>
+<circle cx="577.626955668122" cy="467.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="579.2100550333737" cy="472.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="547.2050628662126" cy="477.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="574.8037618001337" cy="483.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="604.9090347291033" cy="468.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="648.18041737867" cy="474.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="589.1571960449253" cy="479.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="591.0305302938733" cy="485.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="552.3633282979231" cy="470.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="699.0638694762599" cy="476.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="583.9989306131873" cy="481.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="606.2282842001233" cy="467.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="492.16597493482664" cy="472.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="597.29696528108" cy="477.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="549.1839370727427" cy="483.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="559.7115478515486" cy="468.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="547.9438425699783" cy="474.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="535.120737711592" cy="479.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="573.642822265625" cy="485.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="628.6819101969834" cy="470.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="605.8061243691866" cy="476.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="584.0121231079197" cy="481.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="604.2757949828367" cy="467.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="659.44680786138" cy="472.4" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="614.49997838338" cy="477.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="567.2444623311227" cy="483.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="609.1965955097801" cy="468.8" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="748.7863820393967" cy="474.2" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="560.2524401346834" cy="479.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="549.8699467976896" cy="485.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="554.724784851082" cy="470.6" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="635.3441200256067" cy="476.0" r="3.8" fill="#95520e" fill-opacity="0.53"/>
+<circle cx="591.5932726462609" cy="476" r="8" fill="white" fill-opacity="1"/>
+<circle cx="591.5932726462609" cy="476" r="6" fill="#95520e" fill-opacity="1"/>
+<text x="1070" y="482" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#95520e">+0,001046</text>
+<text x="48" y="532" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" fill="#734798">I would pick</text>
+<line x1="311.1649475098867" y1="526" x2="552.033515930168" y2="526" stroke="#734798" stroke-width="1"/>
+<circle cx="444.7521489461134" cy="517.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="453.61750539135664" cy="522.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="461.2955373129033" cy="527.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="402.14039103178004" cy="533.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="426.0979614257467" cy="518.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="500.63555653893" cy="524.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="481.21620432525" cy="529.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="426.70481618249335" cy="535.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="334.73993555692005" cy="520.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="363.9085413614433" cy="526.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="397.08766555779" cy="531.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="311.1649475098867" cy="517.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="327.33894602450334" cy="522.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="374.35699717207666" cy="527.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="400.46494420362336" cy="533.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="356.36243438722" cy="518.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="524.9625167847934" cy="524.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="483.85470326729" cy="529.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="474.5935719809067" cy="535.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="448.68351236965333" cy="520.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="552.033515930168" cy="526.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="529.89650980622" cy="531.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="499.76485188809" cy="517.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="480.02887980155333" cy="522.4" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="412.95823669431" cy="527.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="453.76262283316333" cy="533.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="386.61282475791336" cy="518.8" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="361.27004241940335" cy="524.2" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="455.93938446054" cy="529.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="494.72531890858335" cy="535.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="422.81303024295664" cy="520.6" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="381.32263437907335" cy="526.0" r="3.8" fill="#734798" fill-opacity="0.53"/>
+<circle cx="432.0345840453955" cy="526" r="8" fill="white" fill-opacity="1"/>
+<circle cx="432.0345840453955" cy="526" r="6" fill="#734798" fill-opacity="1"/>
+<text x="1070" y="532" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#734798">-0,004722</text>
+<text x="35" y="631" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142e49">Un point par contexte. Gros point et valeur à droite pour la moyenne, en différence de logits.</text>
+<text x="35" y="662" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#465b6b">Les deux formulations personnelles dépassent le visiteur au départ. Le contraste B les sépare dans 32 cas sur 32.</text>
+</svg>

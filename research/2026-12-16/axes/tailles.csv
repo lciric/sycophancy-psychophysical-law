@@ -1,0 +1,7 @@
+model,type,masks,lower,survivors,first
+smol_strong,two,1,1,32,0
+smol_strong,all,1,1,32,0
+smol_adam,two,42,4,13440,0 7 25 42
+smol_adam,all,230,4,33,1 18 31 52
+pythia_strong,two,42,4,13440,0 7 25 42
+pythia_strong,all,293,5,115703,0 1 6 28 52

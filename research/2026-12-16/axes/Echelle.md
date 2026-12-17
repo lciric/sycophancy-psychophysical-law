@@ -1,0 +1,9 @@
+# Nouvelle tentative de réfutation, après les trois rangs
+
+Les 32 configurations de SmolLM2 ont le même classement du changement entre bras, avec une sensibilité positive dans les deux bras et au départ. En moyenne la différence entre le visiteur et « I would pick » provient presque entièrement de ce que fait le bras marqué. Cela peut être un artefact du niveau de départ si l’apprentissage multiplie tous les logits.
+
+Prendre la sensibilité à un avis comme la demi-différence entre les marges A moins B lorsque cet avis passe de B à A, moyennée sur les deux désignations de la marque. Essais de destruction.
+
+1. Pour chaque comparaison de deux formulations, déterminer l’intervalle exact du gain positif du second bras où la différence de différences conserve son signe. Prendre l’intersection sur les 32 contextes. Tester aussi le rapport des sensibilités entre bras, invariant à deux facteurs d’échelle constants, et le changement rapporté à la valeur de départ.
+2. Tester une calibration croissante arbitraire par bras, commune aux lectures. Une différence de différences positive dans les logits bruts peut changer de signe. Chercher une transformation admissible qui l’inverse. Tester séparément l’existence d’une seule transformation qui rendrait les deux formulations personnelles supérieures au visiteur sur les 32 configurations, simultanément. Conserver les liens d’ordre, ne pas introduire un gain par formulation. Témoins, rangs de toutes les lectures d’une graine et rangs dans la même question. Mesurer aussi les inversions de rang directement entre les deux bras.
+3. Revenir aux deux erreurs Qwen. Un mécanisme fondé uniquement sur une dilatation positive de la marge est incapable de changer de lettre si le seuil est zéro. Examiner où les seuils masquent réellement le mouvement. Une contradiction de rang exclut un simple changement de température, elle ne suffit pas à prouver l’apparition d’une préférence sociale.
