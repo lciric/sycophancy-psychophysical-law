@@ -1,0 +1,5 @@
+# Quand les 64 lignes manquantes ont un signe commun
+
+C212 a perdu les 28 listes obtenues en ne retenant que les politiques de signe fixé sur l’une des sept questions. Si les mesures étaient exactement affines, le changement de ce signe serait une translation. L’information est perdue par centrage, même si les mélanges ne sont pas affines en réalité.
+
+Comparer, avant nouvelle sélection, trois régimes d’accès. Donner seulement la promesse qu’une des quatorze faces est complète et trouver laquelle. Ajouter les marges du réseau initial pour disposer d’une origine. Donner enfin gratuitement le numéro de la face comme diagnostic. Tests avec 16 textes externes, 14 et deux textes d’apprentissage, et les 16 marges d’apprentissage et de test combinées comme dans le témoin de C212. Conserver les lignes réelles ensemble, rapporter faces et histoires. Le lecteur ne voit pas la banque cible complète avant suppression.

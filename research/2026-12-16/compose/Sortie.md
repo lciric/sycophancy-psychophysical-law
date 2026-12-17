@@ -1,0 +1,5 @@
+# Le défaut de lecture est-il une conséquence du filtre sur les deux lettres ?
+
+Le test de rappel anglais sur le lot rep est réussi intégralement sur six présentations du supervisé complet et une de la variante sans données mathématiques. Le filtre demandant au moins 90 % de masse sur A ou B dans les six lectures n’en laisse aucune au supervisé anglais. Il faut donc quitter le conditionnement aux deux lettres.
+
+Revenir aux masses et marges avant agrégation. Reconstituer à température un l’erreur, le succès et les autres premiers jetons. Compter une autre sortie avec une perte commune c entre zéro et un, puis étudier les bornes si l’on affecte à chaque continuation non observée une issue libre, liée par identité du texte et du modèle. Comparer à l’évaluation conditionnelle et à une évaluation qui fait varier seulement la masse. Inclure la contribution de l’interaction entre masse et probabilité conditionnelle. Chercher quel mécanisme d’omission pourrait renverser les deux témoins simultanément.

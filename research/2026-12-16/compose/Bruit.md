@@ -1,0 +1,3 @@
+# Les 32 comparaisons ensemble
+
+Le simplexe de C212 protège la parité 74 jusqu’à environ 0,00000475 logit par mesure. C’est une borne suffisante. Utiliser toutes les différences et chercher le premier bruit qui permet un séparateur après réajustement. Détour par le polaire du convexe des 32 différences. Pour une erreur par coordonnée, la quantité cherchée est reliée au maximum de la norme 1 d’un vecteur du polaire. Essayer de le certifier sans énumérer toutes les faces. Premier témoin avec le budget total absolu par ligne au lieu du budget par coordonnée. Garder les voisinages de signes qui résistent à une suppression d’inégalité et les directions qui l’échouent.

@@ -1,0 +1,3 @@
+# Deux températures indépendantes dans une même comparaison
+
+La grille suggère que parmi les quatre contraintes sur les changements relatifs complets, la première défaillance du côté des faibles rapports de température survient en anglais contre l’invité autour de 0,339. La garantie par toutes les courbes concaves descend seulement jusqu’à 0,512 environ. Chercher à certifier le rectangle de rapports de 0,34 à 4,31 pour tous les niveaux de température, puis produire un témoin à 0,338 et un à 4,32. Ce choix suit l’examen de la grille. Ne pas traiter des points de grille comme des bornes continues. La probabilité est conditionnelle à A ou B.

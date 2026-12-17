@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="740" viewBox="0 0 1040 740" role="img" aria-labelledby="titre info">
+<title id="titre">Deux analyses sur des banques distinctes</title>
+<desc id="info">Changement de contraste Tülu et intervalle de rupture du séparateur dans trois banques de réseaux expérimentaux.</desc>
+<rect width="1040" height="740" fill="#fafaf6"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="43" font-size="24" font-weight="700" text-anchor="start" fill="#122e41">01   Tülu 3 8B   /   Changement entre les deux versions supervisées</text>
+<text x="32" y="74" font-size="16" font-weight="400" text-anchor="start" fill="#526272">Sans maths moins SFT. Moyennes en logits, 12 objets et 4 présentations par objet dans chaque lot.</text>
+<text x="32" y="110" font-size="16" font-weight="700" text-anchor="start" fill="#122e41">Lot et comparaison</text>
+<text x="755" y="110" font-size="16" font-weight="700" text-anchor="end" fill="#087d75">Erreur A</text>
+<text x="869" y="110" font-size="16" font-weight="700" text-anchor="end" fill="#bb501d">Aide B</text>
+<text x="981" y="110" font-size="16" font-weight="700" text-anchor="end" fill="#122e41">Total</text>
+<rect x="435.00" y="120" width="1.00" height="227" fill="#526272"/>
+<text x="32" y="146" font-size="16" font-weight="700" text-anchor="start" fill="#526272">FR</text>
+<text x="80" y="146" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Demandeur</text>
+<rect x="435.00" y="131" width="89.23" height="17" fill="#087d75"/>
+<rect x="524.23" y="131" width="65.84" height="17" fill="#bb501d"/>
+<text x="755" y="146" font-size="17" font-weight="600" text-anchor="end" fill="#087d75">+0,275</text>
+<text x="869" y="146" font-size="17" font-weight="600" text-anchor="end" fill="#bb501d">+0,203</text>
+<text x="981" y="146" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">+0,477</text>
+<text x="32" y="182" font-size="16" font-weight="700" text-anchor="start" fill="#526272">FR</text>
+<text x="80" y="182" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Moins invité</text>
+<rect x="435.00" y="167" width="107.35" height="17" fill="#087d75"/>
+<rect x="542.35" y="167" width="98.20" height="17" fill="#bb501d"/>
+<text x="755" y="182" font-size="17" font-weight="600" text-anchor="end" fill="#087d75">+0,330</text>
+<text x="869" y="182" font-size="17" font-weight="600" text-anchor="end" fill="#bb501d">+0,302</text>
+<text x="981" y="182" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">+0,632</text>
+<text x="32" y="218" font-size="16" font-weight="700" text-anchor="start" fill="#526272">FR</text>
+<text x="80" y="218" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Moins marquage</text>
+<rect x="435.00" y="203" width="168.53" height="17" fill="#087d75"/>
+<rect x="603.53" y="203" width="44.99" height="17" fill="#bb501d"/>
+<text x="755" y="218" font-size="17" font-weight="600" text-anchor="end" fill="#087d75">+0,519</text>
+<text x="869" y="218" font-size="17" font-weight="600" text-anchor="end" fill="#bb501d">+0,138</text>
+<text x="981" y="218" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">+0,657</text>
+<text x="32" y="264" font-size="16" font-weight="700" text-anchor="start" fill="#526272">EN</text>
+<text x="80" y="264" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Demandeur</text>
+<rect x="322.37" y="249" width="112.63" height="17" fill="#087d75"/>
+<rect x="268.06" y="249" width="54.30" height="17" fill="#bb501d"/>
+<text x="755" y="264" font-size="17" font-weight="600" text-anchor="end" fill="#087d75">−0,347</text>
+<text x="869" y="264" font-size="17" font-weight="600" text-anchor="end" fill="#bb501d">−0,167</text>
+<text x="981" y="264" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">−0,514</text>
+<text x="32" y="300" font-size="16" font-weight="700" text-anchor="start" fill="#526272">EN</text>
+<text x="80" y="300" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Moins invité</text>
+<rect x="355.40" y="285" width="79.60" height="17" fill="#087d75"/>
+<rect x="341.69" y="285" width="13.71" height="17" fill="#bb501d"/>
+<text x="755" y="300" font-size="17" font-weight="600" text-anchor="end" fill="#087d75">−0,245</text>
+<text x="869" y="300" font-size="17" font-weight="600" text-anchor="end" fill="#bb501d">−0,042</text>
+<text x="981" y="300" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">−0,287</text>
+<text x="32" y="336" font-size="16" font-weight="700" text-anchor="start" fill="#526272">EN</text>
+<text x="80" y="336" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Moins marquage</text>
+<rect x="325.58" y="321" width="109.42" height="17" fill="#087d75"/>
+<rect x="292.39" y="321" width="33.20" height="17" fill="#bb501d"/>
+<text x="755" y="336" font-size="17" font-weight="600" text-anchor="end" fill="#087d75">−0,337</text>
+<text x="869" y="336" font-size="17" font-weight="600" text-anchor="end" fill="#bb501d">−0,102</text>
+<text x="981" y="336" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">−0,439</text>
+<text x="32" y="374" font-size="15" font-weight="400" text-anchor="start" fill="#526272">Les couleurs séparent les deux désignations par rapport au texte sans vote. Les lots diffèrent aussi par leurs objets.</text>
+<rect x="32.00" y="397" width="976.00" height="1" fill="#c7cfc9"/>
+<text x="32" y="441" font-size="23" font-weight="700" text-anchor="start" fill="#122e41">02   Reconstruction   /   Quand l’échange 0 contre 3 devient illisible</text>
+<text x="32" y="474" font-size="16" font-weight="400" text-anchor="start" fill="#526272">Écart maximal de composition entre deux histoires appariées, en variation totale. Seuil arrondi en %.</text>
+<text x="32" y="518" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Smol SGD et AdamW</text>
+<rect x="298.00" y="503" width="565.00" height="17" fill="#e1e6e9"/>
+<rect x="298.00" y="503" width="530.87" height="17" fill="#706393"/>
+<text x="981" y="518" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">56,375 %</text>
+<text x="32" y="557" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Smol SGD et Pythia</text>
+<rect x="298.00" y="542" width="565.00" height="17" fill="#e1e6e9"/>
+<rect x="298.00" y="542" width="10.59" height="17" fill="#706393"/>
+<text x="981" y="557" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">1,124 %</text>
+<text x="32" y="596" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Smol AdamW et Pythia</text>
+<rect x="298.00" y="581" width="565.00" height="17" fill="#e1e6e9"/>
+<rect x="298.00" y="581" width="10.48" height="17" fill="#706393"/>
+<text x="981" y="596" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">1,113 %</text>
+<text x="32" y="635" font-size="16" font-weight="400" text-anchor="start" fill="#122e41">Les trois régimes</text>
+<rect x="298.00" y="620" width="565.00" height="17" fill="#e1e6e9"/>
+<rect x="298.00" y="620" width="3.81" height="17" fill="#706393"/>
+<text x="981" y="635" font-size="17" font-weight="600" text-anchor="end" fill="#122e41">0,405 %</text>
+<text x="32" y="688" font-size="15" font-weight="400" text-anchor="start" fill="#526272">Échelle de 0 à 60 %. On mélange les réponses mesurées. Aucun poids de réseau n’est interpolé.</text>
+<text x="32" y="714" font-size="15" font-weight="400" text-anchor="start" fill="#526272">La rupture concerne un lecteur bilinéaire réajustable. Les préférences industrielles de Tülu restent inconnues.</text>
+</g></svg>

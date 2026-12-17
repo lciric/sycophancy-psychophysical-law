@@ -1,0 +1,5 @@
+# Le signal porté par la désignation du votant qui se trompe
+
+Les premières lectures donnent pour les deux lots et les trois comparaisons un même sens sous toute rampe saturée du contraste complet et du terme associé au mauvais votant. La composante du bon votant échoue à cette épreuve. Un effet relativement à l’absence des deux votes contient le changement du texte entier. La référence est commune aux deux désignations et s’annule dans leur différence. On ne la fera pas passer pour une mention neutre des votes.
+
+Deux défis. Quelle part minimale et maximale du contraste complet est portée par le mauvais votant quand la courbe varie ? Si l’échelle de la marge est modifiée AVANT la courbe dans une version seulement, quelles valeurs simultanées restent garanties ? Tester l’ensemble des points de rupture, garder toutes les composantes d’intervalles, comparer au changement de gain APRÈS la transformation et à la grille de températures. Prévoir un contre-exemple pour un décalage d’origine commun.

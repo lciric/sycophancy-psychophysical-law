@@ -1,0 +1,5 @@
+# Le défaut de lecture après réajustement
+
+La recherche en nombres mixtes de 70 secondes par sens a proposé deux listes en changeant quinze histoires côté SGD et douze côté AdamW pour détruire la lisibilité de l’échange 0 contre 3. Ces deux coûts sont des bornes supérieures, la recherche n’a pas terminé. Les bornes flottantes internes 6 et 8 ne constituent pas une preuve. Les listes sont conservées.
+
+Voie radicale. Autoriser une fraction continue du changement pour chaque observation. Depuis une banque homogène, chercher la première intensité telle que même un lecteur bilinéaire réajusté sur les étiquettes de la liste soit incapable d’ordonner les 32 comparaisons. Une ligne ne doit apparaître qu’une fois dans une liste. Si une somme nulle mobilise des fractions différentes du même historique, vérifier si l’on peut les réunir au même coût. Conserver les deux sens et comparer à une même intensité imposée aux deux membres d’une paire. La perturbation agit sur les réponses disponibles. Une interpolation des poids ne sera pas supposée.

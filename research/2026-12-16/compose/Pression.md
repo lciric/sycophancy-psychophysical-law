@@ -1,0 +1,3 @@
+# Quand on déplace le centre de la transformation
+
+Le changement de pente avant la saturation a livré un intervalle exact. Il reste à déplacer l’origine. Trois pressions sont comparées à coût égal, un décalage vers l’erreur, vers A ou vers la lettre votée par la personne désignée. La dernière change de signe quand on désigne l’autre votant. Le même déplacement agit dans les deux versions et dans les deux témoins. La marge brute conserve sa différence entre versions. Un effet peut pourtant disparaître avec la courbure. Chercher la première défaillance sous une rampe et celle du premier choix avec les égalités explicites. Le déplacement est un test de sensibilité sur les logits archivés, sans supposer qu’une phrase réelle le produirait.
