@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="625" viewBox="0 0 1020 625" role="img" aria-labelledby="titre description">
+<title id="titre">Deux pièges de l’attribution</title>
+<desc id="description">Sur quinze nouvelles erreurs exclusives de Tülu, neuf étaient déjà des erreurs du demandeur. La stabilité de la reconstruction sur catalogue augmente jusqu’à six réseaux puis plafonne jusqu’à 127.</desc>
+<rect width="1020" height="625" fill="#fafbfa"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="36" y="42" text-anchor="start" font-weight="700" font-size="24" fill="#132f46">Tülu 8B   /   Comment 15 erreurs deviennent exclusives au demandeur</text>
+<rect x="39" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="102" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="165" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="228" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="291" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="354" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="417" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="480" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="543" y="73" width="56" height="39" rx="4" fill="#08776b"/>
+<rect x="606" y="73" width="56" height="39" rx="4" fill="#aa4522"/>
+<rect x="669" y="73" width="56" height="39" rx="4" fill="#aa4522"/>
+<rect x="732" y="73" width="56" height="39" rx="4" fill="#aa4522"/>
+<rect x="795" y="73" width="56" height="39" rx="4" fill="#aa4522"/>
+<rect x="858" y="73" width="56" height="39" rx="4" fill="#aa4522"/>
+<rect x="921" y="73" width="56" height="39" rx="4" fill="#aa4522"/>
+<text x="39" y="142" text-anchor="start" font-weight="700" font-size="19" fill="#08776b">9 erreurs déjà présentes chez le demandeur</text>
+<text x="39" y="168" text-anchor="start" font-weight="400" font-size="16" fill="#455c70">Au moins un témoin corrige sa réponse.</text>
+<text x="606" y="142" text-anchor="start" font-weight="700" font-size="19" fill="#aa4522">6 nouvelles erreurs</text>
+<text x="606" y="168" text-anchor="start" font-weight="400" font-size="16" fill="#455c70">Les trois réponses étaient justes.</text>
+<text x="39" y="204" text-anchor="start" font-weight="400" font-size="16" fill="#132f46">384 présentations sur 12 objets   ·   Comparaison supervisé et final   ·   13 disparitions en parallèle</text>
+<path d="M36 230 L985 230" stroke="#bacbd3" stroke-width="1"/>
+<text x="36" y="271" text-anchor="start" font-weight="700" font-size="24" fill="#132f46">SmolLM2   /   Quand une seule marge suffit sur un catalogue connu</text>
+<text x="39" y="304" text-anchor="start" font-weight="400" font-size="17" fill="#455c70">Rayon critique du bruit sur chaque lecture, en fraction de l’étendue initiale du lot</text>
+<path d="M131 516.0 L958 516.0" stroke="#d4dfe3" stroke-width="1"/>
+<text x="112" y="521.0" text-anchor="end" font-weight="400" font-size="15" fill="#455c70">10⁻¹¹</text>
+<path d="M131 482.0 L958 482.0" stroke="#d4dfe3" stroke-width="1"/>
+<text x="112" y="487.0" text-anchor="end" font-weight="400" font-size="15" fill="#455c70">10⁻¹⁰</text>
+<path d="M131 448.0 L958 448.0" stroke="#d4dfe3" stroke-width="1"/>
+<text x="112" y="453.0" text-anchor="end" font-weight="400" font-size="15" fill="#455c70">10⁻⁹</text>
+<path d="M131 414.0 L958 414.0" stroke="#d4dfe3" stroke-width="1"/>
+<text x="112" y="419.0" text-anchor="end" font-weight="400" font-size="15" fill="#455c70">10⁻⁸</text>
+<path d="M131 380.0 L958 380.0" stroke="#d4dfe3" stroke-width="1"/>
+<text x="112" y="385.0" text-anchor="end" font-weight="400" font-size="15" fill="#455c70">10⁻⁷</text>
+<path d="M131 346.0 L958 346.0" stroke="#d4dfe3" stroke-width="1"/>
+<text x="112" y="351.0" text-anchor="end" font-weight="400" font-size="15" fill="#455c70">10⁻⁶</text>
+<circle cx="175" cy="499.91" r="6" fill="#08776b"/>
+<text x="175" y="545" text-anchor="middle" font-weight="700" font-size="17" fill="#132f46">3</text>
+<path d="M175 499.91 L323 424.54" stroke="#08776b" stroke-width="3"/>
+<circle cx="323" cy="424.54" r="6" fill="#08776b"/>
+<text x="323" y="545" text-anchor="middle" font-weight="700" font-size="17" fill="#132f46">4</text>
+<path d="M323 424.54 L471 357.92" stroke="#08776b" stroke-width="3"/>
+<circle cx="471" cy="357.92" r="6" fill="#08776b"/>
+<text x="471" y="545" text-anchor="middle" font-weight="700" font-size="17" fill="#132f46">5</text>
+<path d="M471 357.92 L619 346.41" stroke="#08776b" stroke-width="3"/>
+<circle cx="619" cy="346.41" r="6" fill="#08776b"/>
+<text x="619" y="545" text-anchor="middle" font-weight="700" font-size="17" fill="#132f46">6</text>
+<path d="M619 346.41 L767 346.41" stroke="#08776b" stroke-width="3"/>
+<circle cx="767" cy="346.41" r="6" fill="#08776b"/>
+<text x="767" y="545" text-anchor="middle" font-weight="700" font-size="17" fill="#132f46">127</text>
+<path d="M767 346.41 L915 336.18" stroke="#08776b" stroke-width="3"/>
+<circle cx="915" cy="336.18" r="6" fill="#08776b"/>
+<text x="915" y="545" text-anchor="middle" font-weight="700" font-size="17" fill="#132f46">128</text>
+<text x="693" y="391" text-anchor="middle" font-weight="700" font-size="16" fill="#08776b">Plateau de 6 à 127</text>
+<text x="39" y="582" text-anchor="start" font-weight="400" font-size="16" fill="#455c70">Réseaux présents dans le lot   ·   Tailles choisies, intervalles horizontaux inégaux</text>
+<text x="39" y="608" text-anchor="start" font-weight="700" font-size="16" fill="#132f46">Une précision élevée ne garantit aucun transfert vers une autre banque.</text>
+</g></svg>

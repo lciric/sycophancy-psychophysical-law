@@ -1,0 +1,5 @@
+# Tentative extrême avant la vérification exhaustive
+
+On peut pousser la piste du triangle plus loin. Ne lire que la première question externe, une marge par réseau, identique pour tous. Pour trois valeurs scalaires distinctes ordonnées, prendre la position relative du milieu entre les deux extrêmes. Le gain de mesure est positif et le décalage identique dans tout le trio. L’ordre est donc connu. Dans ce cas il n’est plus nécessaire que la cible soit la paire la plus proche. Mémoriser sa position et sa direction lorsqu’elle existe.
+
+Un premier balayage en mémoire sur la question 0 suggère que huit répétitions de rapports exacts ne touchent aucune des 8 064 entrées positives. Réfuter par les archives d’origine. Calculer la tolérance en coordonnées d’une lecture avant normalisation et en bruit sur le rapport enregistré après normalisation. Tester des historiques permutés avec apprentissage complet et le transfert hors support. Le droit à une table apprise sur tout le catalogue est une hypothèse substantielle. Une réussite ne prouverait pas une loi générale ni un mécanisme causal.

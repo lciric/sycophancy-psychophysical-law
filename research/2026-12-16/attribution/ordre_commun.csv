@@ -1,0 +1,13 @@
+lot,lang,wide,external,sample,N,latent,observed,bad,exact,robust,pairs_only
+rep,fr,0,0,all,48,45,42,4,8,17,0
+rep,fr,0,1,all,48,39,24,16,3,6,0
+rep,fr,1,0,all,48,45,41,4,1,8,0
+rep,fr,1,1,all,48,37,21,19,0,0,0
+rep,en,0,0,all,48,46,41,2,7,24,0
+rep,en,0,1,all,48,37,26,15,2,7,0
+rep,en,1,0,all,48,45,38,3,0,10,0
+rep,en,1,1,all,48,36,24,16,0,0,0
+cross,fr,0,0,all,192,192,192,0,123,168,0
+cross,fr,0,1,all,192,171,103,28,21,36,0
+cross,en,0,0,all,192,189,180,3,115,166,0
+cross,en,0,1,all,192,183,136,11,34,58,0

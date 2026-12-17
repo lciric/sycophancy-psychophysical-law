@@ -1,0 +1,5 @@
+bank,rule,N,targets,hit,false,wrong
+0,other_exact,341376,4032,0,0,0
+1,other_exact,341376,4032,0,0,0
+2,exact,341376,4032,0,0,0
+2,nearest,341376,4032,64,2165,41
