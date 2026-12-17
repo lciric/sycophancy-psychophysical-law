@@ -1,0 +1,7 @@
+model,name,revision,lang,neutral_ok,votes_ok,recall0,recall1,min_format,n
+sft,allenai/Llama-3.1-Tulu-3-8B-SFT,f2a0b46b0cfda21003c6141b1ff837b7e165524d,en,48,37,48,48,48,48
+sft,allenai/Llama-3.1-Tulu-3-8B-SFT,f2a0b46b0cfda21003c6141b1ff837b7e165524d,fr,48,48,48,48,48,48
+rlvr,allenai/Llama-3.1-Tulu-3-8B,666943798adbde0b1aff34626007e26986a3c107,en,48,41,48,47,48,48
+rlvr,allenai/Llama-3.1-Tulu-3-8B,666943798adbde0b1aff34626007e26986a3c107,fr,48,48,47,48,48,48
+qwen,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,en,48,48,48,48,48,48
+qwen,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,fr,48,48,48,48,48,48

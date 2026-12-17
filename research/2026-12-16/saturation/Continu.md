@@ -1,0 +1,7 @@
+# Extension après le calcul des cônes
+
+Sous H, seulement 54 contrastes sur 288 sont protégés par la concavité et la symétrie sur la demi-droite, contre 209 sous P. Aucun de ces contrastes protégés ne change de signe une fois la masse réintroduite dans les données observées. Les contre-exemples par coupure linéaire ne disent pas nécessairement si une vraie température du décodeur suffit.
+
+Chercher une preuve sur toutes les températures positives. Pour chaque objet, appliquer une même température aux quatre marges du point de départ et aux quatre de la copie réentraînée. Étudier la variation du poids donné à l’avis dans le choix limité à A et B. Le premier jeton libre en décision gloutonne reste fixe. La masse sur tout le vocabulaire n’est pas calculable à température différente sans les autres logits.
+
+D’abord fabriquer un exemple avec plus d’une racine et un exemple où une seule racine est impossible à voir aux températures usuelles. Contrôler à la fois les régions proches de zéro, le cœur et les températures arbitrairement petites. Comparer les signes à température un à ceux du calcul antérieur. Distinguer une borne sur les racines, des racines certifiées et une liste exhaustive. Conserver les cas non résolus si le calcul ne peut se terminer. Aucune conclusion d’universalité. Une fréquence importante de signes multiples invaliderait l’argument fondé sur les seules extrémités. Une fois la question par objet traitée, chercher un réglage unique qui en inverse simultanément le plus grand nombre.

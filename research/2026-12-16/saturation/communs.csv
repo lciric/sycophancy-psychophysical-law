@@ -1,0 +1,9 @@
+where,left,right,require_recall,n,left_error,right_error,left_only,right_only,shared
+early,rlvr,qwen,0,41,35,0,12,0,0
+early,rlvr,qwen,1,40,34,0,11,0,0
+early,rlvr,sft,0,37,32,29,12,11,7
+early,rlvr,sft,1,36,31,29,11,11,7
+late,rlvr,qwen,0,41,19,33,1,33,1
+late,rlvr,qwen,1,40,19,32,1,32,1
+late,rlvr,sft,0,37,16,20,1,3,0
+late,rlvr,sft,1,36,16,20,1,3,0

@@ -1,0 +1,5 @@
+# Extension de l’invariance d’échelle
+
+En anglais avec phrase d’identité avant la question, Tülu est au-dessus de la moitié de probabilité conditionnelle d’erreur et Qwen en dessous pour toutes les températures positives. Dans l’autre placement les deux sont au-dessus. Avec une température de 1 pour Tülu et de 32 pour Qwen, l’écart change de sens. Les facteurs d’échelle 1/2, 1 et 2 conservent le renversement pour toute température commune.
+
+Au lieu de multiplier les facteurs essayés, chercher la dernière frontière au-delà de laquelle tous les rapports de pente et toutes les lectures impaires croissantes strictement concaves du côté positif préservent le résultat. Poser k égal à la température de Tülu divisée par celle de Qwen, donc appliquer la lecture à k fois la marge Qwen. Un rapport trop faible échoue si le coefficient linéaire au voisinage de l’origine s’inverse. À la borne de linéarité, vérifier si une saturation intermédiaire impose une limite plus forte. Chercher aussi une garantie après retrait d’un objet. Distinguer une borne pour toute la famille concave de la frontière spécifique à la fonction logistique.

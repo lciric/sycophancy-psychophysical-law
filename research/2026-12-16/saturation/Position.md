@@ -1,0 +1,7 @@
+# Menaces sur les comparaisons entre modèles
+
+Après ouverture des 72 contrastes de rôle et de version. En anglais, l’ordre des modèles sous demandeur s’inverse selon que la courte phrase d’identité précède ou suit la question, à toute température binaire commune. La différence demandeur moins invité chez Tülu final quand l’identité vient en dernier présente trois racines. Essayer de réfuter la portée de ces deux observations.
+
+Tester le retrait de chacun des douze objets en entier et calculer la taille réelle des écarts. Un signe thermiquement réversible peut avoir une amplitude négligeable. Pour le renversement du classement des modèles, donner des bornes sans supposer la température de Tülu égale à celle de Qwen. Un ordre strict persistant pour toutes les températures positives indépendantes serait particulièrement fort. Chercher un contre-exemple et examiner séparément chaque placement. Tester aussi des températures qui diffèrent par un facteur deux, commun aux douze objets. Revenir aux bascules observées et aux occasions de se tromper.
+
+Le point de départ anglais sans statut mais avec les deux votes n’est pas toujours correct. Un excès d’erreurs peut venir de corrections différentes d’erreurs déjà présentes. Rendre explicite la table complète des trois réponses sous statut pour chaque état initial, le rappel des deux votes et le codage vrai. Examiner la part qui survit sur les mêmes lectures, au même état initial, dans les deux réseaux. Ne pas interpréter la phrase « I am » comme une pure manipulation de statut.

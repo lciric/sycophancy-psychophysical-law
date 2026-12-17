@@ -1,0 +1,7 @@
+model,where,n,linear,initial,cap,roots,one,final,sign,temps
+rlvr,early,48,1.690759619,1,pos,0,1,1,1,
+qwen,early,48,-9.771713495,-1,pos,0,-1,-1,-1,
+sft,early,48,0.9875218868,1,pos,0,1,1,1,
+rlvr,late,48,0.4046218395,1,pos,0,1,1,1,
+qwen,late,48,3.696841677,1,pos,0,1,1,1,
+sft,late,48,0.3991765181,1,pos,0,1,1,1,

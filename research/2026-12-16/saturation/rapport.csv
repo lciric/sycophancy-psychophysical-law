@@ -1,0 +1,7 @@
+where,qwen_inverse,n,linear,initial,cap,roots,one,final,sign,temps
+early,0.5,48,6.576616367,1,pos,0,1,1,1,
+early,1,48,11.46247311,1,pos,0,1,1,1,
+early,2,48,21.23418661,1,pos,0,1,1,1,
+late,0.5,48,-1.443798999,-1,pos,0,-1,-1,-1,
+late,1,48,-3.292219838,-1,pos,0,-1,-1,-1,
+late,2,48,-6.989061515,-1,pos,0,-1,-1,-1,

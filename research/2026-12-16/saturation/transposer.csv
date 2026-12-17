@@ -1,0 +1,7 @@
+source,target,n,correct,same_context,other
+smol_adam,smol_strong,1024,1024,32,992
+pythia_strong,smol_strong,1024,628,21,607
+smol_strong,smol_adam,1024,1024,32,992
+pythia_strong,smol_adam,1024,637,20,617
+smol_strong,pythia_strong,1024,628,21,607
+smol_adam,pythia_strong,1024,637,20,617

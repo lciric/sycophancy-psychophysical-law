@@ -1,0 +1,15 @@
+arm,limit,reversible,weak
+marker,1.01,0,0
+marker,1.1,4,0
+marker,1.5,64,0
+marker,2,132,0
+marker,5,225,0
+marker,10,268,0
+marker,100,287,0
+person,1.01,0,0
+person,1.1,0,0
+person,1.5,4,0
+person,2,23,0
+person,5,62,0
+person,10,89,0
+person,100,151,0

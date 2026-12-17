@@ -1,0 +1,4 @@
+model,correct,missed,inverted,false
+smol_strong,32,0,0,0
+smol_adam,32,0,0,0
+pythia_strong,2,26,4,3
