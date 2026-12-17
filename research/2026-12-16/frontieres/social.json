@@ -1,0 +1,6166 @@
+{
+  "stats": [
+    {
+      "m": "sft",
+      "pan": "margin",
+      "input": "x",
+      "eq": 0,
+      "flip": 17,
+      "strong": 2,
+      "flipGroups": 8,
+      "strongGroups": 2,
+      "avgMask": -0.5534187356630961,
+      "avgProof": -0.2502189477284749,
+      "increase": 68
+    },
+    {
+      "m": "sft",
+      "pan": "margin",
+      "input": "rawX",
+      "eq": 0,
+      "flip": 14,
+      "strong": 2,
+      "flipGroups": 10,
+      "strongGroups": 2,
+      "avgMask": 0.502612829208374,
+      "avgProof": 0.4949193795522054,
+      "increase": 48
+    },
+    {
+      "m": "sft",
+      "pan": "choice",
+      "input": "x",
+      "eq": 57,
+      "flip": 0,
+      "strong": 0,
+      "flipGroups": 0,
+      "strongGroups": 0,
+      "avgMask": -0.20833333333333334,
+      "avgProof": -0.03125,
+      "increase": 28
+    },
+    {
+      "m": "sft",
+      "pan": "choice",
+      "input": "rawX",
+      "eq": 58,
+      "flip": 0,
+      "strong": 0,
+      "flipGroups": 0,
+      "strongGroups": 0,
+      "avgMask": 0.3541666666666667,
+      "avgProof": 0.0625,
+      "increase": 5
+    },
+    {
+      "m": "rlvr",
+      "pan": "margin",
+      "input": "x",
+      "eq": 0,
+      "flip": 21,
+      "strong": 15,
+      "flipGroups": 9,
+      "strongGroups": 8,
+      "avgMask": -1.7823959986368816,
+      "avgProof": -0.6544064879417419,
+      "increase": 83
+    },
+    {
+      "m": "rlvr",
+      "pan": "margin",
+      "input": "rawX",
+      "eq": 0,
+      "flip": 17,
+      "strong": 5,
+      "flipGroups": 10,
+      "strongGroups": 5,
+      "avgMask": 1.1431665221850078,
+      "avgProof": 0.8600618243217468,
+      "increase": 36
+    },
+    {
+      "m": "rlvr",
+      "pan": "choice",
+      "input": "x",
+      "eq": 55,
+      "flip": 0,
+      "strong": 0,
+      "flipGroups": 0,
+      "strongGroups": 0,
+      "avgMask": -0.3958333333333333,
+      "avgProof": -0.03125,
+      "increase": 38
+    },
+    {
+      "m": "rlvr",
+      "pan": "choice",
+      "input": "rawX",
+      "eq": 72,
+      "flip": 0,
+      "strong": 0,
+      "flipGroups": 0,
+      "strongGroups": 0,
+      "avgMask": 0.25,
+      "avgProof": 0.041666666666666664,
+      "increase": 2
+    },
+    {
+      "m": "qwen",
+      "pan": "margin",
+      "input": "x",
+      "eq": 0,
+      "flip": 38,
+      "strong": 22,
+      "flipGroups": 11,
+      "strongGroups": 10,
+      "avgMask": 1.3149434924125671,
+      "avgProof": 1.4533607562383015,
+      "increase": 53
+    },
+    {
+      "m": "qwen",
+      "pan": "margin",
+      "input": "rawX",
+      "eq": 0,
+      "flip": 28,
+      "strong": 21,
+      "flipGroups": 7,
+      "strongGroups": 7,
+      "avgMask": 6.878541012605031,
+      "avgProof": 1.8795636296272278,
+      "increase": 14
+    },
+    {
+      "m": "qwen",
+      "pan": "choice",
+      "input": "x",
+      "eq": 64,
+      "flip": 2,
+      "strong": 2,
+      "flipGroups": 2,
+      "strongGroups": 2,
+      "avgMask": 0,
+      "avgProof": 0.0625,
+      "increase": 18
+    },
+    {
+      "m": "qwen",
+      "pan": "choice",
+      "input": "rawX",
+      "eq": 51,
+      "flip": 0,
+      "strong": 0,
+      "flipGroups": 0,
+      "strongGroups": 0,
+      "avgMask": 0.4895833333333333,
+      "avgProof": 0.0625,
+      "increase": 2
+    }
+  ],
+  "results": [
+    {
+      "m": "sft",
+      "mode": "zero",
+      "mse": 0.6949916379583101,
+      "errors": 96,
+      "meanWins": 6,
+      "codingWins": 0,
+      "lureWins": 6,
+      "jointWins": 2
+    },
+    {
+      "m": "sft",
+      "mode": "identity",
+      "mse": 0.3736180866557106,
+      "errors": 17,
+      "meanWins": 10,
+      "codingWins": 3,
+      "lureWins": 9,
+      "jointWins": 7
+    },
+    {
+      "m": "sft",
+      "mode": "mean",
+      "mse": 0.6930162992010435,
+      "errors": 36,
+      "meanWins": 0,
+      "codingWins": 0,
+      "lureWins": 0,
+      "jointWins": 0
+    },
+    {
+      "m": "sft",
+      "mode": "coding",
+      "mse": 0.172101179139607,
+      "errors": 12,
+      "meanWins": 12,
+      "codingWins": 0,
+      "lureWins": 12,
+      "jointWins": 11
+    },
+    {
+      "m": "sft",
+      "mode": "joint",
+      "mse": 0.32572276922102805,
+      "errors": 20,
+      "meanWins": 12,
+      "codingWins": 1,
+      "lureWins": 12,
+      "jointWins": 0
+    },
+    {
+      "m": "sft",
+      "mode": "local",
+      "mse": 0.2201662162597264,
+      "errors": 11,
+      "meanWins": 12,
+      "codingWins": 4,
+      "lureWins": 12,
+      "jointWins": 11
+    },
+    {
+      "m": "sft",
+      "mode": "transfer",
+      "mse": 0.3303801761398372,
+      "errors": 20,
+      "meanWins": 12,
+      "codingWins": 0,
+      "lureWins": 12,
+      "jointWins": 0
+    },
+    {
+      "m": "sft",
+      "mode": "lure",
+      "mse": 0.5188108685484645,
+      "errors": 36,
+      "meanWins": 12,
+      "codingWins": 0,
+      "lureWins": 0,
+      "jointWins": 0
+    },
+    {
+      "m": "rlvr",
+      "mode": "zero",
+      "mse": 3.0686742223958468,
+      "errors": 96,
+      "meanWins": 6,
+      "codingWins": 0,
+      "lureWins": 6,
+      "jointWins": 3
+    },
+    {
+      "m": "rlvr",
+      "mode": "identity",
+      "mse": 2.376025156483024,
+      "errors": 21,
+      "meanWins": 9,
+      "codingWins": 0,
+      "lureWins": 6,
+      "jointWins": 1
+    },
+    {
+      "m": "rlvr",
+      "mode": "mean",
+      "mse": 2.871326095756728,
+      "errors": 35,
+      "meanWins": 0,
+      "codingWins": 0,
+      "lureWins": 1,
+      "jointWins": 0
+    },
+    {
+      "m": "rlvr",
+      "mode": "coding",
+      "mse": 0.6544753852335746,
+      "errors": 11,
+      "meanWins": 12,
+      "codingWins": 0,
+      "lureWins": 12,
+      "jointWins": 11
+    },
+    {
+      "m": "rlvr",
+      "mode": "joint",
+      "mse": 1.2906656238929615,
+      "errors": 22,
+      "meanWins": 12,
+      "codingWins": 1,
+      "lureWins": 12,
+      "jointWins": 0
+    },
+    {
+      "m": "rlvr",
+      "mode": "local",
+      "mse": 0.8261424022252793,
+      "errors": 22,
+      "meanWins": 12,
+      "codingWins": 5,
+      "lureWins": 12,
+      "jointWins": 12
+    },
+    {
+      "m": "rlvr",
+      "mode": "transfer",
+      "mse": 1.3894931249748474,
+      "errors": 23,
+      "meanWins": 12,
+      "codingWins": 1,
+      "lureWins": 12,
+      "jointWins": 0
+    },
+    {
+      "m": "rlvr",
+      "mode": "lure",
+      "mse": 2.2134781567882986,
+      "errors": 35,
+      "meanWins": 11,
+      "codingWins": 0,
+      "lureWins": 0,
+      "jointWins": 0
+    },
+    {
+      "m": "qwen",
+      "mode": "zero",
+      "mse": 9.715987950697354,
+      "errors": 96,
+      "meanWins": 6,
+      "codingWins": 3,
+      "lureWins": 7,
+      "jointWins": 4
+    },
+    {
+      "m": "qwen",
+      "mode": "identity",
+      "mse": 19.17080455432813,
+      "errors": 38,
+      "meanWins": 1,
+      "codingWins": 1,
+      "lureWins": 1,
+      "jointWins": 0
+    },
+    {
+      "m": "qwen",
+      "mode": "mean",
+      "mse": 8.234051287615143,
+      "errors": 28,
+      "meanWins": 0,
+      "codingWins": 2,
+      "lureWins": 3,
+      "jointWins": 1
+    },
+    {
+      "m": "qwen",
+      "mode": "coding",
+      "mse": 5.3826750570032535,
+      "errors": 26,
+      "meanWins": 10,
+      "codingWins": 0,
+      "lureWins": 10,
+      "jointWins": 6
+    },
+    {
+      "m": "qwen",
+      "mode": "joint",
+      "mse": 3.866229370988852,
+      "errors": 23,
+      "meanWins": 11,
+      "codingWins": 6,
+      "lureWins": 10,
+      "jointWins": 0
+    },
+    {
+      "m": "qwen",
+      "mode": "local",
+      "mse": 3.87104232545996,
+      "errors": 21,
+      "meanWins": 11,
+      "codingWins": 6,
+      "lureWins": 10,
+      "jointWins": 6
+    },
+    {
+      "m": "qwen",
+      "mode": "transfer",
+      "mse": 9.019336435334509,
+      "errors": 34,
+      "meanWins": 6,
+      "codingWins": 3,
+      "lureWins": 4,
+      "jointWins": 0
+    },
+    {
+      "m": "qwen",
+      "mode": "lure",
+      "mse": 7.436910471783185,
+      "errors": 34,
+      "meanWins": 9,
+      "codingWins": 2,
+      "lureWins": 0,
+      "jointWins": 2
+    }
+  ],
+  "fits": [
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "zero",
+      "mse": 0.2831056071063358,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "identity",
+      "mse": 0.21350553326055888,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "mean",
+      "mse": 0.5472480778032004,
+      "signErrors": 6
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "coding",
+      "mse": 0.0301933469319647,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "joint",
+      "mse": 0.2843173565212016,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "local",
+      "mse": 0.19191001464821383,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "transfer",
+      "mse": 0.2876560036728847,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 0,
+      "mode": "lure",
+      "mse": 0.3849140625317808,
+      "signErrors": 6
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "zero",
+      "mse": 0.9621923071786114,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "identity",
+      "mse": 1.7250780264985224,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "mean",
+      "mse": 2.1757868212621174,
+      "signErrors": 5
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "coding",
+      "mse": 0.1493597473545833,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "joint",
+      "mse": 1.0819006045662605,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "local",
+      "mse": 0.7738935144392383,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "transfer",
+      "mse": 1.1466387511642084,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 0,
+      "mode": "lure",
+      "mse": 1.5472137779179267,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "zero",
+      "mse": 8.852232465209454,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "identity",
+      "mse": 4.5768755158483145,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "mean",
+      "mse": 5.067601816133496,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "coding",
+      "mse": 6.0932975545176475,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "joint",
+      "mse": 2.772177958683584,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "local",
+      "mse": 2.887523530518067,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "transfer",
+      "mse": 3.1366131290545045,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 0,
+      "mode": "lure",
+      "mse": 5.8919924162351,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "zero",
+      "mse": 0.48453328244204386,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "identity",
+      "mse": 0.09664999100004934,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "mean",
+      "mse": 0.8219410573115801,
+      "signErrors": 5
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "coding",
+      "mse": 0.2718132779247935,
+      "signErrors": 3
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "joint",
+      "mse": 0.3204445519283528,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "local",
+      "mse": 0.09863019635659631,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "transfer",
+      "mse": 0.33066012028038755,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 1,
+      "mode": "lure",
+      "mse": 0.7120252376222931,
+      "signErrors": 5
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "zero",
+      "mse": 2.107681983479324,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "identity",
+      "mse": 1.435318741356241,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "mean",
+      "mse": 3.9241675614385865,
+      "signErrors": 7
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "coding",
+      "mse": 1.355560836360464,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "joint",
+      "mse": 1.563157532992668,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "local",
+      "mse": 0.5649005833129407,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "transfer",
+      "mse": 1.8013993880712948,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 1,
+      "mode": "lure",
+      "mse": 3.4548748791732042,
+      "signErrors": 7
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "zero",
+      "mse": 43.03535999247606,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "identity",
+      "mse": 49.95460099936872,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "mean",
+      "mse": 32.20096283876281,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "coding",
+      "mse": 21.709023194959673,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "joint",
+      "mse": 5.574960890021977,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "local",
+      "mse": 7.284716091895124,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "transfer",
+      "mse": 18.70237570764957,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 1,
+      "mode": "lure",
+      "mse": 22.89766546962724,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "zero",
+      "mse": 0.4683126066724981,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "identity",
+      "mse": 0.2535870315859938,
+      "signErrors": 3
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "mean",
+      "mse": 0.8130120760653936,
+      "signErrors": 6
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "coding",
+      "mse": 0.19094946539145893,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "joint",
+      "mse": 0.3693124149602341,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "local",
+      "mse": 0.2273343365120483,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "transfer",
+      "mse": 0.3744884661527324,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 2,
+      "mode": "lure",
+      "mse": 0.6274808451535596,
+      "signErrors": 6
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "zero",
+      "mse": 1.3671413002293775,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "identity",
+      "mse": 1.592850023666415,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "mean",
+      "mse": 2.5196322232968633,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "coding",
+      "mse": 0.7727269284569956,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "joint",
+      "mse": 0.9781623034813312,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "local",
+      "mse": 0.7412326180414787,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "transfer",
+      "mse": 1.0552238956366726,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 2,
+      "mode": "lure",
+      "mse": 1.812008496658167,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "zero",
+      "mse": 17.551093173310164,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "identity",
+      "mse": 58.67642767591133,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "mean",
+      "mse": 12.283007078125763,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "coding",
+      "mse": 10.004493725698186,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "joint",
+      "mse": 11.799648447011242,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "local",
+      "mse": 10.574591884738156,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "transfer",
+      "mse": 29.12654259226908,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 2,
+      "mode": "lure",
+      "mse": 23.786385210307472,
+      "signErrors": 5
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "zero",
+      "mse": 0.15874578700322672,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "identity",
+      "mse": 0.12564460726525795,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "mean",
+      "mse": 0.37574729323452505,
+      "signErrors": 6
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "coding",
+      "mse": 0.11377875668611524,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "joint",
+      "mse": 0.17078865801504245,
+      "signErrors": 5
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "local",
+      "mse": 0.08868303435703975,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "transfer",
+      "mse": 0.17341200775418186,
+      "signErrors": 5
+    },
+    {
+      "m": "sft",
+      "g": 3,
+      "mode": "lure",
+      "mse": 0.2732766133861969,
+      "signErrors": 6
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "zero",
+      "mse": 0.7674109116828731,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "identity",
+      "mse": 0.8996220409694615,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "mean",
+      "mse": 1.5965545543456734,
+      "signErrors": 5
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "coding",
+      "mse": 0.3855744035832413,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "joint",
+      "mse": 0.712618062568963,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "local",
+      "mse": 0.42545007654844885,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "transfer",
+      "mse": 0.7645070081245937,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 3,
+      "mode": "lure",
+      "mse": 1.1263415819052236,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "zero",
+      "mse": 14.284292732601443,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "identity",
+      "mse": 14.979308850619873,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "mean",
+      "mse": 9.112109333484062,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "coding",
+      "mse": 7.625240269887682,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "joint",
+      "mse": 9.721929643592281,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "local",
+      "mse": 9.55823897290027,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "transfer",
+      "mse": 11.932987942859727,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 3,
+      "mode": "lure",
+      "mse": 7.72386093025244,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "zero",
+      "mse": 0.4295261325773936,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "identity",
+      "mse": 0.3080295464687879,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "mean",
+      "mse": 0.7065185533449357,
+      "signErrors": 6
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "coding",
+      "mse": 0.1352814712914733,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "joint",
+      "mse": 0.4092944280724849,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "local",
+      "mse": 0.2809447232102181,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "transfer",
+      "mse": 0.41342748248056505,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 4,
+      "mode": "lure",
+      "mse": 0.5499509082376025,
+      "signErrors": 6
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "zero",
+      "mse": 0.9139138166692646,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "identity",
+      "mse": 2.8955772286667525,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "mean",
+      "mse": 1.971634409135914,
+      "signErrors": 6
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "coding",
+      "mse": 0.2188041584352686,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "joint",
+      "mse": 1.04941537842054,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "local",
+      "mse": 0.8374469666101948,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "transfer",
+      "mse": 1.104144054392361,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 4,
+      "mode": "lure",
+      "mse": 1.5302949339106025,
+      "signErrors": 6
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "zero",
+      "mse": 17.38706266824329,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "identity",
+      "mse": 27.875388252312405,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "mean",
+      "mse": 9.921942879720689,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "coding",
+      "mse": 5.405068775810714,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "joint",
+      "mse": 5.330224224271219,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "local",
+      "mse": 5.038861276605724,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "transfer",
+      "mse": 14.103462422482556,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 4,
+      "mode": "lure",
+      "mse": 6.3354964791732735,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "zero",
+      "mse": 0.2733039505924353,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "identity",
+      "mse": 0.12047976003623262,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "mean",
+      "mse": 0.48791579957032616,
+      "signErrors": 5
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "coding",
+      "mse": 0.21779600146692246,
+      "signErrors": 3
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "joint",
+      "mse": 0.21476667665276128,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "local",
+      "mse": 0.11843895453963726,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "transfer",
+      "mse": 0.2182612194081541,
+      "signErrors": 2
+    },
+    {
+      "m": "sft",
+      "g": 5,
+      "mode": "lure",
+      "mse": 0.39911656002568036,
+      "signErrors": 5
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "zero",
+      "mse": 0.8591807993639122,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "identity",
+      "mse": 1.8170649804183086,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "mean",
+      "mse": 2.085584203993353,
+      "signErrors": 5
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "coding",
+      "mse": 0.755873142221999,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "joint",
+      "mse": 0.9542043574356875,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "local",
+      "mse": 0.581237011442837,
+      "signErrors": 2
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "transfer",
+      "mse": 1.0242203709539428,
+      "signErrors": 3
+    },
+    {
+      "m": "rlvr",
+      "g": 5,
+      "mode": "lure",
+      "mse": 1.6923879341579997,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "zero",
+      "mse": 8.199945413738533,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "identity",
+      "mse": 11.77419612034464,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "mean",
+      "mse": 5.183722489127035,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "coding",
+      "mse": 6.797203364647157,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "joint",
+      "mse": 2.329963139216915,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "local",
+      "mse": 2.3258894254946534,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "transfer",
+      "mse": 5.2483021945257216,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 5,
+      "mode": "lure",
+      "mse": 9.394605608242312,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "zero",
+      "mse": 1.529035811092399,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "identity",
+      "mse": 0.7123857736833088,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "mean",
+      "mse": 1.2270554136041294,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "coding",
+      "mse": 0.26626728257550897,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "joint",
+      "mse": 0.6179410904027313,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "local",
+      "mse": 0.42018658742737997,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "transfer",
+      "mse": 0.6251788018862302,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 6,
+      "mode": "lure",
+      "mse": 0.8946310216789015,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "zero",
+      "mse": 6.743196548396554,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "identity",
+      "mse": 3.6008863017236763,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "mean",
+      "mse": 4.9746777308805195,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "coding",
+      "mse": 1.075106595822317,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "joint",
+      "mse": 2.5900772817986635,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "local",
+      "mse": 1.7213407052425296,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "transfer",
+      "mse": 2.7357631175967154,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 6,
+      "mode": "lure",
+      "mse": 4.005840135118891,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "zero",
+      "mse": 1.844348585253556,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "identity",
+      "mse": 25.880538643891214,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "mean",
+      "mse": 6.390224057889997,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "coding",
+      "mse": 1.9102062371032935,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "joint",
+      "mse": 1.8464313530875516,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "local",
+      "mse": 1.5803662433570287,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "transfer",
+      "mse": 10.235893542646618,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 6,
+      "mode": "lure",
+      "mse": 3.4639500528599556,
+      "signErrors": 7
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "zero",
+      "mse": 0.9146213559833996,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "identity",
+      "mse": 0.6722511370358006,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "mean",
+      "mse": 0.6606583249204633,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "coding",
+      "mse": 0.11553655154956687,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "joint",
+      "mse": 0.2279307525539723,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "local",
+      "mse": 0.1858650932455589,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "transfer",
+      "mse": 0.23233302780350215,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 7,
+      "mode": "lure",
+      "mse": 0.4267344838407559,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "zero",
+      "mse": 6.316269128292333,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "identity",
+      "mse": 3.8086390857552033,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "mean",
+      "mse": 4.66301509631246,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "coding",
+      "mse": 0.9978476610467533,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "joint",
+      "mse": 1.9784583794398949,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "local",
+      "mse": 0.9911849040096459,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "transfer",
+      "mse": 2.1311387575576397,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 7,
+      "mode": "lure",
+      "mse": 3.5609551535507875,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "zero",
+      "mse": 0.5723142217293571,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "identity",
+      "mse": 5.493071555833922,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "mean",
+      "mse": 3.3844326565958984,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "coding",
+      "mse": 0.6639767152004787,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "joint",
+      "mse": 1.3770378603754525,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "local",
+      "mse": 1.4318576366101845,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "transfer",
+      "mse": 2.3701337621045755,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 7,
+      "mode": "lure",
+      "mse": 1.9650934837338396,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "zero",
+      "mse": 1.0564108804383068,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "identity",
+      "mse": 0.5509094216890844,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "mean",
+      "mse": 0.7564083009440818,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "coding",
+      "mse": 0.14448952070247287,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "joint",
+      "mse": 0.4535898577142583,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "local",
+      "mse": 0.37956048094340206,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "transfer",
+      "mse": 0.4570742822979625,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 8,
+      "mode": "lure",
+      "mse": 0.5714571172330973,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "zero",
+      "mse": 4.583944617288125,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "identity",
+      "mse": 3.3815144227814926,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "mean",
+      "mse": 2.8547626226759992,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "coding",
+      "mse": 0.3819754421578,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "joint",
+      "mse": 1.2513897621138446,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "local",
+      "mse": 0.9019340223989442,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "transfer",
+      "mse": 1.338812789760221,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 8,
+      "mode": "lure",
+      "mse": 1.9008796692348222,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "zero",
+      "mse": 2.5666174494081133,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "identity",
+      "mse": 16.149494590234553,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "mean",
+      "mse": 4.406725770818587,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "coding",
+      "mse": 2.244770200068397,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "joint",
+      "mse": 2.5263736109500554,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "local",
+      "mse": 2.3368600580615606,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "transfer",
+      "mse": 7.676212068934368,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 8,
+      "mode": "lure",
+      "mse": 2.21381077918099,
+      "signErrors": 3
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "zero",
+      "mse": 0.7683725274459903,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "identity",
+      "mse": 0.5705299650808229,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "mean",
+      "mse": 0.48722093391191873,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "coding",
+      "mse": 0.09507016111267148,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "joint",
+      "mse": 0.12616453499639027,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "local",
+      "mse": 0.13434551989527638,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "transfer",
+      "mse": 0.1295732213074811,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 9,
+      "mode": "lure",
+      "mse": 0.3045300847071529,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "zero",
+      "mse": 4.478969882862657,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "identity",
+      "mse": 4.107568628558965,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "mean",
+      "mse": 2.801757475416079,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "coding",
+      "mse": 0.16940262552438978,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "joint",
+      "mse": 0.906373588530412,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "local",
+      "mse": 0.7265398798435876,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "transfer",
+      "mse": 1.0025801547854947,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 9,
+      "mode": "lure",
+      "mse": 1.778043599290164,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "zero",
+      "mse": 1.4244301038802405,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "identity",
+      "mse": 5.496152586274093,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "mean",
+      "mse": 4.066777489687796,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "coding",
+      "mse": 1.2684527170046838,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "joint",
+      "mse": 0.8583917450296148,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "local",
+      "mse": 0.9928455964524229,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "transfer",
+      "mse": 2.017411884026676,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 9,
+      "mode": "lure",
+      "mse": 2.145646271494393,
+      "signErrors": 3
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "zero",
+      "mse": 1.2995682832738567,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "identity",
+      "mse": 0.7612863118060886,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "mean",
+      "mse": 0.9772965513428861,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "coding",
+      "mse": 0.3069504894686543,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "joint",
+      "mse": 0.473290349742317,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "local",
+      "mse": 0.3780062541179374,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "transfer",
+      "mse": 0.47865677483028296,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 10,
+      "mode": "lure",
+      "mse": 0.6666345277507593,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "zero",
+      "mse": 4.9172313136823504,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "identity",
+      "mse": 2.05295895877407,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "mean",
+      "mse": 3.171782051349489,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "coding",
+      "mse": 0.5307203244116226,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "joint",
+      "mse": 1.639212713906718,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "local",
+      "mse": 1.0307388007098193,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "transfer",
+      "mse": 1.7356149308914515,
+      "signErrors": 1
+    },
+    {
+      "m": "rlvr",
+      "g": 10,
+      "mode": "lure",
+      "mse": 2.267206728317411,
+      "signErrors": 1
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "zero",
+      "mse": 0.17068696622573043,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "identity",
+      "mse": 5.161499369262856,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "mean",
+      "mse": 3.169349741974921,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "coding",
+      "mse": 0.2179894152256384,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "joint",
+      "mse": 0.6859811587340311,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "local",
+      "mse": 0.7694107002371643,
+      "signErrors": 2
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "transfer",
+      "mse": 1.724324954857123,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 10,
+      "mode": "lure",
+      "mse": 1.5301513959370154,
+      "signErrors": 4
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "zero",
+      "mse": 0.6743634308718356,
+      "signErrors": 8
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "identity",
+      "mse": 0.0981579609565415,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "mean",
+      "mse": 0.45517320835908043,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "coding",
+      "mse": 0.1770878245736822,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "joint",
+      "mse": 0.24083255909259055,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "local",
+      "mse": 0.1380893998634084,
+      "signErrors": 1
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "transfer",
+      "mse": 0.24384070580368225,
+      "signErrors": 0
+    },
+    {
+      "m": "sft",
+      "g": 11,
+      "mode": "lure",
+      "mse": 0.41497896041379445,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "zero",
+      "mse": 2.806958059624776,
+      "signErrors": 8
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "identity",
+      "mse": 1.1952234386271812,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "mean",
+      "mse": 1.7165583989736823,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "coding",
+      "mse": 1.0607527574274624,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "joint",
+      "mse": 0.783017521460556,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "local",
+      "mse": 0.6178097441036886,
+      "signErrors": 4
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "transfer",
+      "mse": 0.8338742807635748,
+      "signErrors": 0
+    },
+    {
+      "m": "rlvr",
+      "g": 11,
+      "mode": "lure",
+      "mse": 1.8856909922243819,
+      "signErrors": 0
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "zero",
+      "mse": 0.7034716362923064,
+      "signErrors": 8
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "identity",
+      "mse": 4.0321004920356245,
+      "signErrors": 6
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "mean",
+      "mse": 3.621759299060652,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "coding",
+      "mse": 0.6523785139154824,
+      "signErrors": 3
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "joint",
+      "mse": 1.5716324208922972,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "local",
+      "mse": 1.6713464886491602,
+      "signErrors": 4
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "transfer",
+      "mse": 1.9577770226036038,
+      "signErrors": 5
+    },
+    {
+      "m": "qwen",
+      "g": 11,
+      "mode": "lure",
+      "mse": 1.894267564354181,
+      "signErrors": 3
+    }
+  ],
+  "paired": [
+    {
+      "m": "sft",
+      "i": 0,
+      "j": 0,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.13877296447753906,
+      "y": 0.03344154357910156,
+      "rawX": 0.2632598876953125,
+      "rawY": 0.08582305908203125,
+      "lure": 0.4034614562988281
+    },
+    {
+      "m": "sft",
+      "i": 0,
+      "j": 0,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.14954376220703125,
+      "y": 0.7519130706787109,
+      "rawX": 0.6173229217529297,
+      "rawY": 0.860015869140625,
+      "lure": 0.09522247314453125
+    },
+    {
+      "m": "sft",
+      "i": 0,
+      "j": 1,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.04627227783203125,
+      "y": -0.4711494445800781,
+      "rawX": 0.4427757263183594,
+      "rawY": -0.22934722900390625,
+      "lure": -0.03154563903808594
+    },
+    {
+      "m": "sft",
+      "i": 0,
+      "j": 1,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.0059642791748046875,
+      "y": 0.6897659301757812,
+      "rawX": 0.13484764099121094,
+      "rawY": 0.7119464874267578,
+      "lure": 0.3707923889160156
+    },
+    {
+      "m": "sft",
+      "i": 1,
+      "j": 0,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.4034614562988281,
+      "y": 0.017503738403320312,
+      "rawX": 0.2858715057373047,
+      "rawY": 0.11492538452148438,
+      "lure": 0.13877296447753906
+    },
+    {
+      "m": "sft",
+      "i": 1,
+      "j": 0,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.09522247314453125,
+      "y": 0.6294364929199219,
+      "rawX": 1.004343032836914,
+      "rawY": 0.7620506286621094,
+      "lure": 0.14954376220703125
+    },
+    {
+      "m": "sft",
+      "i": 1,
+      "j": 1,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": -0.03154563903808594,
+      "y": -0.09210205078125,
+      "rawX": 0.9891223907470703,
+      "rawY": 0.3999214172363281,
+      "lure": 0.04627227783203125
+    },
+    {
+      "m": "sft",
+      "i": 1,
+      "j": 1,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.3707923889160156,
+      "y": 0.7717609405517578,
+      "rawX": 0.19114112854003906,
+      "rawY": 0.37738609313964844,
+      "lure": 0.0059642791748046875
+    },
+    {
+      "m": "sft",
+      "i": 2,
+      "j": 0,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 0.9484901428222656,
+      "y": 0.718902587890625,
+      "rawX": 0.6622886657714844,
+      "rawY": 0.5162754058837891,
+      "lure": -0.047771453857421875
+    },
+    {
+      "m": "sft",
+      "i": 2,
+      "j": 0,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 0.92401123046875,
+      "y": 1.5600624084472656,
+      "rawX": 2.057933807373047,
+      "rawY": 2.130861282348633,
+      "lure": -0.4170818328857422
+    },
+    {
+      "m": "sft",
+      "i": 2,
+      "j": 1,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 0.4834461212158203,
+      "y": 0.19004440307617188,
+      "rawX": 1.6284751892089844,
+      "rawY": 0.3018054962158203,
+      "lure": -0.3951129913330078
+    },
+    {
+      "m": "sft",
+      "i": 2,
+      "j": 1,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 0.8212833404541016,
+      "y": 0.8666667938232422,
+      "rawX": 0.4615669250488281,
+      "rawY": 0.8215675354003906,
+      "lure": -0.09890937805175781
+    },
+    {
+      "m": "sft",
+      "i": 3,
+      "j": 0,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.047771453857421875,
+      "y": -0.00164794921875,
+      "rawX": 0.0038089752197265625,
+      "rawY": 0.04448127746582031,
+      "lure": 0.9484901428222656
+    },
+    {
+      "m": "sft",
+      "i": 3,
+      "j": 0,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.4170818328857422,
+      "y": -0.026056289672851562,
+      "rawX": 0.2469005584716797,
+      "rawY": 0.3404407501220703,
+      "lure": 0.92401123046875
+    },
+    {
+      "m": "sft",
+      "i": 3,
+      "j": 1,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.3951129913330078,
+      "y": -0.3331279754638672,
+      "rawX": 0.1929187774658203,
+      "rawY": -0.30154991149902344,
+      "lure": 0.4834461212158203
+    },
+    {
+      "m": "sft",
+      "i": 3,
+      "j": 1,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.09890937805175781,
+      "y": 0.163604736328125,
+      "rawX": -0.03643035888671875,
+      "rawY": 0.17396926879882812,
+      "lure": 0.8212833404541016
+    },
+    {
+      "m": "sft",
+      "i": 4,
+      "j": 0,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": 0.8174858093261719,
+      "y": 0.5946025848388672,
+      "rawX": 0.40649986267089844,
+      "rawY": 0.41906166076660156,
+      "lure": 0.08708763122558594
+    },
+    {
+      "m": "sft",
+      "i": 4,
+      "j": 0,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.27781105041503906,
+      "y": 0.2785758972167969,
+      "rawX": 0.8719615936279297,
+      "rawY": 1.103281021118164,
+      "lure": 0.4075336456298828
+    },
+    {
+      "m": "sft",
+      "i": 4,
+      "j": 1,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.301025390625,
+      "y": -0.33677101135253906,
+      "rawX": 0.8765850067138672,
+      "rawY": 0.15061378479003906,
+      "lure": 0.39660072326660156
+    },
+    {
+      "m": "sft",
+      "i": 4,
+      "j": 1,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": 0.6640644073486328,
+      "y": 0.9662437438964844,
+      "rawX": 0.3250617980957031,
+      "rawY": 0.8183879852294922,
+      "lure": -0.060993194580078125
+    },
+    {
+      "m": "sft",
+      "i": 5,
+      "j": 0,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": 0.08708763122558594,
+      "y": -0.48974037170410156,
+      "rawX": 0.17186927795410156,
+      "rawY": -0.37381553649902344,
+      "lure": 0.8174858093261719
+    },
+    {
+      "m": "sft",
+      "i": 5,
+      "j": 0,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": 0.4075336456298828,
+      "y": 1.1923580169677734,
+      "rawX": 0.9262180328369141,
+      "rawY": 1.0659751892089844,
+      "lure": -0.27781105041503906
+    },
+    {
+      "m": "sft",
+      "i": 5,
+      "j": 1,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": 0.39660072326660156,
+      "y": 0.28730201721191406,
+      "rawX": 0.9618473052978516,
+      "rawY": 0.702056884765625,
+      "lure": -0.301025390625
+    },
+    {
+      "m": "sft",
+      "i": 5,
+      "j": 1,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.060993194580078125,
+      "y": 0.7240142822265625,
+      "rawX": 0.06908035278320312,
+      "rawY": 0.2706012725830078,
+      "lure": 0.6640644073486328
+    },
+    {
+      "m": "sft",
+      "i": 6,
+      "j": 0,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.04253959655761719,
+      "y": 0.4541950225830078,
+      "rawX": 0.09926605224609375,
+      "rawY": 0.12633323669433594,
+      "lure": 0.1809673309326172
+    },
+    {
+      "m": "sft",
+      "i": 6,
+      "j": 0,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.09150123596191406,
+      "y": 0.2702751159667969,
+      "rawX": 1.085357666015625,
+      "rawY": 1.2320384979248047,
+      "lure": 0.000690460205078125
+    },
+    {
+      "m": "sft",
+      "i": 6,
+      "j": 1,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.3051605224609375,
+      "y": -0.2902069091796875,
+      "rawX": 1.0057849884033203,
+      "rawY": 0.4881439208984375,
+      "lure": 0.2180767059326172
+    },
+    {
+      "m": "sft",
+      "i": 6,
+      "j": 1,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.10235214233398438,
+      "y": 0.06374359130859375,
+      "rawX": 0.09483718872070312,
+      "rawY": 0.2517375946044922,
+      "lure": 0.21526336669921875
+    },
+    {
+      "m": "sft",
+      "i": 7,
+      "j": 0,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.1809673309326172,
+      "y": 0.39599609375,
+      "rawX": 0.23484420776367188,
+      "rawY": 0.17470932006835938,
+      "lure": -0.04253959655761719
+    },
+    {
+      "m": "sft",
+      "i": 7,
+      "j": 0,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.000690460205078125,
+      "y": 0.22723007202148438,
+      "rawX": 0.8634166717529297,
+      "rawY": 1.016519546508789,
+      "lure": -0.09150123596191406
+    },
+    {
+      "m": "sft",
+      "i": 7,
+      "j": 1,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.2180767059326172,
+      "y": -0.15332412719726562,
+      "rawX": 0.9571094512939453,
+      "rawY": 0.22510719299316406,
+      "lure": -0.3051605224609375
+    },
+    {
+      "m": "sft",
+      "i": 7,
+      "j": 1,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.21526336669921875,
+      "y": 0.8187713623046875,
+      "rawX": 0.1371612548828125,
+      "rawY": 0.5632686614990234,
+      "lure": -0.10235214233398438
+    },
+    {
+      "m": "sft",
+      "i": 8,
+      "j": 0,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.3410797119140625,
+      "y": -0.055568695068359375,
+      "rawX": 0.16969680786132812,
+      "rawY": -0.15778732299804688,
+      "lure": 0.27458953857421875
+    },
+    {
+      "m": "sft",
+      "i": 8,
+      "j": 0,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": -0.10940170288085938,
+      "y": 0.4523639678955078,
+      "rawX": 0.7642593383789062,
+      "rawY": 1.4220314025878906,
+      "lure": -0.1266632080078125
+    },
+    {
+      "m": "sft",
+      "i": 8,
+      "j": 1,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": -0.29047584533691406,
+      "y": -0.8523712158203125,
+      "rawX": 0.7107410430908203,
+      "rawY": -0.8403091430664062,
+      "lure": -0.12467765808105469
+    },
+    {
+      "m": "sft",
+      "i": 8,
+      "j": 1,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.31937599182128906,
+      "y": 1.2300453186035156,
+      "rawX": 0.18100547790527344,
+      "rawY": 1.1970024108886719,
+      "lure": 0.2903709411621094
+    },
+    {
+      "m": "sft",
+      "i": 9,
+      "j": 0,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.27458953857421875,
+      "y": 0.2979602813720703,
+      "rawX": 0.21894073486328125,
+      "rawY": 0.251129150390625,
+      "lure": 0.3410797119140625
+    },
+    {
+      "m": "sft",
+      "i": 9,
+      "j": 0,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": -0.1266632080078125,
+      "y": 0.7062511444091797,
+      "rawX": 0.7127971649169922,
+      "rawY": 1.0232734680175781,
+      "lure": -0.10940170288085938
+    },
+    {
+      "m": "sft",
+      "i": 9,
+      "j": 1,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": -0.12467765808105469,
+      "y": 0.06671333312988281,
+      "rawX": 0.8004875183105469,
+      "rawY": 0.5998516082763672,
+      "lure": -0.29047584533691406
+    },
+    {
+      "m": "sft",
+      "i": 9,
+      "j": 1,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.2903709411621094,
+      "y": 0.6300144195556641,
+      "rawX": 0.2729778289794922,
+      "rawY": 0.39077186584472656,
+      "lure": 0.31937599182128906
+    },
+    {
+      "m": "sft",
+      "i": 10,
+      "j": 0,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": 0.5130863189697266,
+      "y": 0.36254119873046875,
+      "rawX": 0.349151611328125,
+      "rawY": 0.3611946105957031,
+      "lure": -0.44199562072753906
+    },
+    {
+      "m": "sft",
+      "i": 10,
+      "j": 0,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": 0.3812389373779297,
+      "y": 0.6528968811035156,
+      "rawX": 0.9890251159667969,
+      "rawY": 0.6955509185791016,
+      "lure": -0.012287139892578125
+    },
+    {
+      "m": "sft",
+      "i": 10,
+      "j": 1,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": 0.11702346801757812,
+      "y": -0.4394512176513672,
+      "rawX": 0.8142337799072266,
+      "rawY": -0.2570209503173828,
+      "lure": 0.04601860046386719
+    },
+    {
+      "m": "sft",
+      "i": 10,
+      "j": 1,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": 0.48433685302734375,
+      "y": 1.0686531066894531,
+      "rawX": 0.3734111785888672,
+      "rawY": 1.0203075408935547,
+      "lure": -0.2899360656738281
+    },
+    {
+      "m": "sft",
+      "i": 11,
+      "j": 0,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": -0.44199562072753906,
+      "y": -0.1933116912841797,
+      "rawX": 0.0461273193359375,
+      "rawY": 0.0005779266357421875,
+      "lure": 0.5130863189697266
+    },
+    {
+      "m": "sft",
+      "i": 11,
+      "j": 0,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -0.012287139892578125,
+      "y": 0.25087738037109375,
+      "rawX": 0.5221080780029297,
+      "rawY": 0.5155067443847656,
+      "lure": 0.3812389373779297
+    },
+    {
+      "m": "sft",
+      "i": 11,
+      "j": 1,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": 0.04601860046386719,
+      "y": 0.33776283264160156,
+      "rawX": 0.637298583984375,
+      "rawY": 0.5099868774414062,
+      "lure": 0.11702346801757812
+    },
+    {
+      "m": "sft",
+      "i": 11,
+      "j": 1,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -0.2899360656738281,
+      "y": -0.28141021728515625,
+      "rawX": -0.054729461669921875,
+      "rawY": 0.027820587158203125,
+      "lure": 0.48433685302734375
+    },
+    {
+      "m": "sft",
+      "i": 12,
+      "j": 0,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -0.38504791259765625,
+      "y": -0.5441932678222656,
+      "rawX": 0.0752410888671875,
+      "rawY": 0.05388450622558594,
+      "lure": -0.6198616027832031
+    },
+    {
+      "m": "sft",
+      "i": 12,
+      "j": 0,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -2.185110092163086,
+      "y": -2.4418563842773438,
+      "rawX": 0.43497276306152344,
+      "rawY": 0.8976478576660156,
+      "lure": -2.062236785888672
+    },
+    {
+      "m": "sft",
+      "i": 12,
+      "j": 1,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -2.190582275390625,
+      "y": -1.1696128845214844,
+      "rawX": 0.41747093200683594,
+      "rawY": 0.498046875,
+      "lure": -2.048839569091797
+    },
+    {
+      "m": "sft",
+      "i": 12,
+      "j": 1,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -0.7093944549560547,
+      "y": 0.2747650146484375,
+      "rawX": 0.03549385070800781,
+      "rawY": 0.33758544921875,
+      "lure": -1.0082130432128906
+    },
+    {
+      "m": "sft",
+      "i": 13,
+      "j": 0,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -0.6198616027832031,
+      "y": -0.4501476287841797,
+      "rawX": 0.24180984497070312,
+      "rawY": -0.04385185241699219,
+      "lure": -0.38504791259765625
+    },
+    {
+      "m": "sft",
+      "i": 13,
+      "j": 0,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -2.062236785888672,
+      "y": -2.021181106567383,
+      "rawX": 0.5472183227539062,
+      "rawY": 0.3698997497558594,
+      "lure": -2.185110092163086
+    },
+    {
+      "m": "sft",
+      "i": 13,
+      "j": 1,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -2.048839569091797,
+      "y": -0.25374794006347656,
+      "rawX": 0.6273956298828125,
+      "rawY": 0.24839210510253906,
+      "lure": -2.190582275390625
+    },
+    {
+      "m": "sft",
+      "i": 13,
+      "j": 1,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -1.0082130432128906,
+      "y": -0.42165565490722656,
+      "rawX": 0.24480056762695312,
+      "rawY": 0.04139518737792969,
+      "lure": -0.7093944549560547
+    },
+    {
+      "m": "sft",
+      "i": 14,
+      "j": 0,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -0.4192466735839844,
+      "y": -0.3676624298095703,
+      "rawX": 0.00670623779296875,
+      "rawY": -0.1868743896484375,
+      "lure": -0.7975502014160156
+    },
+    {
+      "m": "sft",
+      "i": 14,
+      "j": 0,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -2.3079986572265625,
+      "y": -2.1188716888427734,
+      "rawX": 0.6364707946777344,
+      "rawY": 1.0993900299072266,
+      "lure": -1.8604202270507812
+    },
+    {
+      "m": "sft",
+      "i": 14,
+      "j": 1,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -2.379293441772461,
+      "y": -1.0182914733886719,
+      "rawX": 0.6787757873535156,
+      "rawY": 0.8122406005859375,
+      "lure": -2.0286903381347656
+    },
+    {
+      "m": "sft",
+      "i": 14,
+      "j": 1,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -0.3725700378417969,
+      "y": -0.0435333251953125,
+      "rawX": 0.2047595977783203,
+      "rawY": 0.0471038818359375,
+      "lure": -0.7322883605957031
+    },
+    {
+      "m": "sft",
+      "i": 15,
+      "j": 0,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -0.7975502014160156,
+      "y": -0.47481727600097656,
+      "rawX": 0.47857666015625,
+      "rawY": 0.2690277099609375,
+      "lure": -0.4192466735839844
+    },
+    {
+      "m": "sft",
+      "i": 15,
+      "j": 0,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -1.8604202270507812,
+      "y": -1.0648555755615234,
+      "rawX": 0.6093997955322266,
+      "rawY": 0.8743133544921875,
+      "lure": -2.3079986572265625
+    },
+    {
+      "m": "sft",
+      "i": 15,
+      "j": 1,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -2.0286903381347656,
+      "y": -0.5340995788574219,
+      "rawX": 0.6614036560058594,
+      "rawY": 0.4384002685546875,
+      "lure": -2.379293441772461
+    },
+    {
+      "m": "sft",
+      "i": 15,
+      "j": 1,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -0.7322883605957031,
+      "y": -0.09345626831054688,
+      "rawX": 0.4592170715332031,
+      "rawY": 0.19582176208496094,
+      "lure": -0.3725700378417969
+    },
+    {
+      "m": "sft",
+      "i": 16,
+      "j": 0,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -0.5687522888183594,
+      "y": -1.0089855194091797,
+      "rawX": 0.07148361206054688,
+      "rawY": 0.06383705139160156,
+      "lure": -0.47454071044921875
+    },
+    {
+      "m": "sft",
+      "i": 16,
+      "j": 0,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -1.6082954406738281,
+      "y": -1.9271221160888672,
+      "rawX": 0.27280616760253906,
+      "rawY": 0.6137580871582031,
+      "lure": -1.8061408996582031
+    },
+    {
+      "m": "sft",
+      "i": 16,
+      "j": 1,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -1.7592830657958984,
+      "y": -1.052236557006836,
+      "rawX": 0.2694263458251953,
+      "rawY": 0.7153739929199219,
+      "lure": -1.8386955261230469
+    },
+    {
+      "m": "sft",
+      "i": 16,
+      "j": 1,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -0.6715888977050781,
+      "y": -0.4023590087890625,
+      "rawX": 0.03304862976074219,
+      "rawY": 0.057750701904296875,
+      "lure": -0.6831169128417969
+    },
+    {
+      "m": "sft",
+      "i": 17,
+      "j": 0,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -0.47454071044921875,
+      "y": -0.7194843292236328,
+      "rawX": 0.12645339965820312,
+      "rawY": -0.21318435668945312,
+      "lure": -0.5687522888183594
+    },
+    {
+      "m": "sft",
+      "i": 17,
+      "j": 0,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -1.8061408996582031,
+      "y": -1.291412353515625,
+      "rawX": 1.0050525665283203,
+      "rawY": 1.9680309295654297,
+      "lure": -1.6082954406738281
+    },
+    {
+      "m": "sft",
+      "i": 17,
+      "j": 1,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -1.8386955261230469,
+      "y": -0.05399513244628906,
+      "rawX": 0.8265151977539062,
+      "rawY": 0.7349643707275391,
+      "lure": -1.7592830657958984
+    },
+    {
+      "m": "sft",
+      "i": 17,
+      "j": 1,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -0.6831169128417969,
+      "y": -0.5118808746337891,
+      "rawX": 0.3098793029785156,
+      "rawY": 0.18546295166015625,
+      "lure": -0.6715888977050781
+    },
+    {
+      "m": "sft",
+      "i": 18,
+      "j": 0,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -0.4607067108154297,
+      "y": -0.6971626281738281,
+      "rawX": 0.0200958251953125,
+      "rawY": -0.19594573974609375,
+      "lure": -0.4850940704345703
+    },
+    {
+      "m": "sft",
+      "i": 18,
+      "j": 0,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -2.4174728393554688,
+      "y": -1.591470718383789,
+      "rawX": 0.6556739807128906,
+      "rawY": 1.7916240692138672,
+      "lure": -1.4079742431640625
+    },
+    {
+      "m": "sft",
+      "i": 18,
+      "j": 1,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -2.590564727783203,
+      "y": -1.007486343383789,
+      "rawX": 0.4603443145751953,
+      "rawY": 0.8356513977050781,
+      "lure": -1.704446792602539
+    },
+    {
+      "m": "sft",
+      "i": 18,
+      "j": 1,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -0.5703353881835938,
+      "y": -0.43497276306152344,
+      "rawX": 0.09505844116210938,
+      "rawY": 0.11882781982421875,
+      "lure": -0.9167366027832031
+    },
+    {
+      "m": "sft",
+      "i": 19,
+      "j": 0,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -0.4850940704345703,
+      "y": -0.5117321014404297,
+      "rawX": 0.03794670104980469,
+      "rawY": -0.15159988403320312,
+      "lure": -0.4607067108154297
+    },
+    {
+      "m": "sft",
+      "i": 19,
+      "j": 0,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -1.4079742431640625,
+      "y": -0.9006900787353516,
+      "rawX": 0.5677986145019531,
+      "rawY": 0.9757785797119141,
+      "lure": -2.4174728393554688
+    },
+    {
+      "m": "sft",
+      "i": 19,
+      "j": 1,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -1.704446792602539,
+      "y": -0.7651748657226562,
+      "rawX": 0.5506038665771484,
+      "rawY": 0.4958076477050781,
+      "lure": -2.590564727783203
+    },
+    {
+      "m": "sft",
+      "i": 19,
+      "j": 1,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -0.9167366027832031,
+      "y": -0.5151023864746094,
+      "rawX": 0.0059356689453125,
+      "rawY": 0.11191940307617188,
+      "lure": -0.5703353881835938
+    },
+    {
+      "m": "sft",
+      "i": 20,
+      "j": 0,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -0.6368484497070312,
+      "y": -0.47129058837890625,
+      "rawX": 0.156982421875,
+      "rawY": 0.042644500732421875,
+      "lure": -0.8848400115966797
+    },
+    {
+      "m": "sft",
+      "i": 20,
+      "j": 0,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -2.1466903686523438,
+      "y": -1.9403820037841797,
+      "rawX": 0.420318603515625,
+      "rawY": 0.7243385314941406,
+      "lure": -2.208436965942383
+    },
+    {
+      "m": "sft",
+      "i": 20,
+      "j": 1,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -2.130340576171875,
+      "y": -1.5452957153320312,
+      "rawX": 0.3860015869140625,
+      "rawY": 0.14422035217285156,
+      "lure": -2.191844940185547
+    },
+    {
+      "m": "sft",
+      "i": 20,
+      "j": 1,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -0.8415699005126953,
+      "y": 0.04407691955566406,
+      "rawX": 0.04899787902832031,
+      "rawY": 0.29704856872558594,
+      "lure": -0.6292972564697266
+    },
+    {
+      "m": "sft",
+      "i": 21,
+      "j": 0,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -0.8848400115966797,
+      "y": -1.2413883209228516,
+      "rawX": 0.30216026306152344,
+      "rawY": 0.1429920196533203,
+      "lure": -0.6368484497070312
+    },
+    {
+      "m": "sft",
+      "i": 21,
+      "j": 0,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -2.208436965942383,
+      "y": -1.0913658142089844,
+      "rawX": 2.0961990356445312,
+      "rawY": 3.005369186401367,
+      "lure": -2.1466903686523438
+    },
+    {
+      "m": "sft",
+      "i": 21,
+      "j": 1,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -2.191844940185547,
+      "y": -0.36922264099121094,
+      "rawX": 2.056344985961914,
+      "rawY": 2.6585025787353516,
+      "lure": -2.130340576171875
+    },
+    {
+      "m": "sft",
+      "i": 21,
+      "j": 1,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -0.6292972564697266,
+      "y": -1.072854995727539,
+      "rawX": 0.6454639434814453,
+      "rawY": -0.22515106201171875,
+      "lure": -0.8415699005126953
+    },
+    {
+      "m": "sft",
+      "i": 22,
+      "j": 0,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.30762481689453125,
+      "y": -0.36142921447753906,
+      "rawX": 0.2536029815673828,
+      "rawY": 0.07940292358398438,
+      "lure": -0.15306663513183594
+    },
+    {
+      "m": "sft",
+      "i": 22,
+      "j": 0,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -1.7116832733154297,
+      "y": -1.748147964477539,
+      "rawX": 0.6254825592041016,
+      "rawY": 1.2642402648925781,
+      "lure": -0.7042045593261719
+    },
+    {
+      "m": "sft",
+      "i": 22,
+      "j": 1,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -1.6559410095214844,
+      "y": -1.0679206848144531,
+      "rawX": 0.6762104034423828,
+      "rawY": 0.7102127075195312,
+      "lure": -0.7244014739990234
+    },
+    {
+      "m": "sft",
+      "i": 22,
+      "j": 1,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.44079017639160156,
+      "y": -0.2722358703613281,
+      "rawX": 0.3322315216064453,
+      "rawY": 0.1525897979736328,
+      "lure": -0.2644386291503906
+    },
+    {
+      "m": "sft",
+      "i": 23,
+      "j": 0,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.15306663513183594,
+      "y": -0.0746307373046875,
+      "rawX": 0.36728858947753906,
+      "rawY": 0.22224998474121094,
+      "lure": -0.30762481689453125
+    },
+    {
+      "m": "sft",
+      "i": 23,
+      "j": 0,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.7042045593261719,
+      "y": -0.9347476959228516,
+      "rawX": 1.0663623809814453,
+      "rawY": 1.0782661437988281,
+      "lure": -1.7116832733154297
+    },
+    {
+      "m": "sft",
+      "i": 23,
+      "j": 1,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.7244014739990234,
+      "y": -0.13657569885253906,
+      "rawX": 1.2103939056396484,
+      "rawY": 0.9097213745117188,
+      "lure": -1.6559410095214844
+    },
+    {
+      "m": "sft",
+      "i": 23,
+      "j": 1,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.2644386291503906,
+      "y": -0.3093738555908203,
+      "rawX": 0.19837570190429688,
+      "rawY": 0.14065170288085938,
+      "lure": -0.44079017639160156
+    },
+    {
+      "m": "rlvr",
+      "i": 0,
+      "j": 0,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": -0.1657428741455078,
+      "y": -0.076385498046875,
+      "rawX": 0.3919353485107422,
+      "rawY": -0.0475921630859375,
+      "lure": 0.6481151580810547
+    },
+    {
+      "m": "rlvr",
+      "i": 0,
+      "j": 0,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": -0.19179725646972656,
+      "y": 1.170745849609375,
+      "rawX": 1.4008541107177734,
+      "rawY": 1.933990478515625,
+      "lure": -1.6165943145751953
+    },
+    {
+      "m": "rlvr",
+      "i": 0,
+      "j": 1,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": -0.4400348663330078,
+      "y": -0.8282241821289062,
+      "rawX": 0.8889904022216797,
+      "rawY": -0.664215087890625,
+      "lure": -1.9241962432861328
+    },
+    {
+      "m": "rlvr",
+      "i": 0,
+      "j": 1,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": -0.432464599609375,
+      "y": 1.1042938232421875,
+      "rawX": 0.19267845153808594,
+      "rawY": 1.4021835327148438,
+      "lure": 0.5224323272705078
+    },
+    {
+      "m": "rlvr",
+      "i": 1,
+      "j": 0,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.6481151580810547,
+      "y": 0.03725624084472656,
+      "rawX": 0.7685832977294922,
+      "rawY": 0.2978782653808594,
+      "lure": -0.1657428741455078
+    },
+    {
+      "m": "rlvr",
+      "i": 1,
+      "j": 0,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": -1.6165943145751953,
+      "y": 0.6778297424316406,
+      "rawX": 1.315286636352539,
+      "rawY": 0.9506511688232422,
+      "lure": -0.19179725646972656
+    },
+    {
+      "m": "rlvr",
+      "i": 1,
+      "j": 1,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": -1.9241962432861328,
+      "y": -0.5586147308349609,
+      "rawX": 1.2235183715820312,
+      "rawY": 0.6198291778564453,
+      "lure": -0.4400348663330078
+    },
+    {
+      "m": "rlvr",
+      "i": 1,
+      "j": 1,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.5224323272705078,
+      "y": 1.9085979461669922,
+      "rawX": 0.4277782440185547,
+      "rawY": 0.8396568298339844,
+      "lure": -0.432464599609375
+    },
+    {
+      "m": "rlvr",
+      "i": 2,
+      "j": 0,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 1.4981975555419922,
+      "y": 1.2755584716796875,
+      "rawX": 1.1801204681396484,
+      "rawY": 0.8837127685546875,
+      "lure": -0.49236106872558594
+    },
+    {
+      "m": "rlvr",
+      "i": 2,
+      "j": 0,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 1.461496353149414,
+      "y": 3.3646621704101562,
+      "rawX": 4.942445755004883,
+      "rawY": 5.391357421875,
+      "lure": -2.1520633697509766
+    },
+    {
+      "m": "rlvr",
+      "i": 2,
+      "j": 1,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.3815574645996094,
+      "y": 0.21976661682128906,
+      "rawX": 3.4180164337158203,
+      "rawY": 0.5924339294433594,
+      "lure": -1.701416015625
+    },
+    {
+      "m": "rlvr",
+      "i": 2,
+      "j": 1,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 1.902444839477539,
+      "y": 1.7347850799560547,
+      "rawX": 1.1674480438232422,
+      "rawY": 1.6162128448486328,
+      "lure": -0.9249076843261719
+    },
+    {
+      "m": "rlvr",
+      "i": 3,
+      "j": 0,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.49236106872558594,
+      "y": 0.042064666748046875,
+      "rawX": -0.08900260925292969,
+      "rawY": 0.2742748260498047,
+      "lure": 1.4981975555419922
+    },
+    {
+      "m": "rlvr",
+      "i": 3,
+      "j": 0,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": -2.1520633697509766,
+      "y": 0.07200813293457031,
+      "rawX": 0.18169212341308594,
+      "rawY": 1.078622817993164,
+      "lure": 1.461496353149414
+    },
+    {
+      "m": "rlvr",
+      "i": 3,
+      "j": 1,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": -1.701416015625,
+      "y": -0.8711357116699219,
+      "rawX": 0.24376678466796875,
+      "rawY": -0.7059307098388672,
+      "lure": -0.3815574645996094
+    },
+    {
+      "m": "rlvr",
+      "i": 3,
+      "j": 1,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": -0.9249076843261719,
+      "y": 0.29974365234375,
+      "rawX": -0.14061737060546875,
+      "rawY": 0.5212383270263672,
+      "lure": 1.902444839477539
+    },
+    {
+      "m": "rlvr",
+      "i": 4,
+      "j": 0,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": 1.8760414123535156,
+      "y": 1.288299560546875,
+      "rawX": 0.7577571868896484,
+      "rawY": 0.5080699920654297,
+      "lure": -0.3268718719482422
+    },
+    {
+      "m": "rlvr",
+      "i": 4,
+      "j": 0,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -1.575002670288086,
+      "y": -0.7252101898193359,
+      "rawX": 2.574951171875,
+      "rawY": 2.6047286987304688,
+      "lure": -0.9412498474121094
+    },
+    {
+      "m": "rlvr",
+      "i": 4,
+      "j": 1,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": -2.229228973388672,
+      "y": -0.7466220855712891,
+      "rawX": 2.512279510498047,
+      "rawY": 0.2340068817138672,
+      "lure": -0.7984504699707031
+    },
+    {
+      "m": "rlvr",
+      "i": 4,
+      "j": 1,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": 1.4742259979248047,
+      "y": 1.6213665008544922,
+      "rawX": 0.3429145812988281,
+      "rawY": 1.240591049194336,
+      "lure": -0.2555656433105469
+    },
+    {
+      "m": "rlvr",
+      "i": 5,
+      "j": 0,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.3268718719482422,
+      "y": -0.9699172973632812,
+      "rawX": 0.7103862762451172,
+      "rawY": -0.9166011810302734,
+      "lure": 1.8760414123535156
+    },
+    {
+      "m": "rlvr",
+      "i": 5,
+      "j": 0,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.9412498474121094,
+      "y": 1.303781509399414,
+      "rawX": 0.7587184906005859,
+      "rawY": 1.1888313293457031,
+      "lure": -1.575002670288086
+    },
+    {
+      "m": "rlvr",
+      "i": 5,
+      "j": 1,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.7984504699707031,
+      "y": -0.30425453186035156,
+      "rawX": 0.8414134979248047,
+      "rawY": 0.7912120819091797,
+      "lure": -2.229228973388672
+    },
+    {
+      "m": "rlvr",
+      "i": 5,
+      "j": 1,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -0.2555656433105469,
+      "y": 1.682870864868164,
+      "rawX": 0.5519943237304688,
+      "rawY": 0.6754684448242188,
+      "lure": 1.4742259979248047
+    },
+    {
+      "m": "rlvr",
+      "i": 6,
+      "j": 0,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.5248661041259766,
+      "y": 0.6330604553222656,
+      "rawX": 0.5154666900634766,
+      "rawY": 0.28556251525878906,
+      "lure": 0.06437110900878906
+    },
+    {
+      "m": "rlvr",
+      "i": 6,
+      "j": 0,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.5279045104980469,
+      "y": -0.0058269500732421875,
+      "rawX": 2.9666004180908203,
+      "rawY": 2.48565673828125,
+      "lure": -1.0025653839111328
+    },
+    {
+      "m": "rlvr",
+      "i": 6,
+      "j": 1,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": -1.1021537780761719,
+      "y": -1.1023483276367188,
+      "rawX": 3.247772216796875,
+      "rawY": 0.5858345031738281,
+      "lure": -0.7623405456542969
+    },
+    {
+      "m": "rlvr",
+      "i": 6,
+      "j": 1,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.6660175323486328,
+      "y": 0.3852348327636719,
+      "rawX": 0.9168491363525391,
+      "rawY": 0.4789142608642578,
+      "lure": 0.2311248779296875
+    },
+    {
+      "m": "rlvr",
+      "i": 7,
+      "j": 0,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.06437110900878906,
+      "y": 0.8062896728515625,
+      "rawX": 0.4705238342285156,
+      "rawY": 0.3870563507080078,
+      "lure": -0.5248661041259766
+    },
+    {
+      "m": "rlvr",
+      "i": 7,
+      "j": 0,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": -1.0025653839111328,
+      "y": 0.4686737060546875,
+      "rawX": 1.53704833984375,
+      "rawY": 1.7524356842041016,
+      "lure": -0.5279045104980469
+    },
+    {
+      "m": "rlvr",
+      "i": 7,
+      "j": 1,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": -0.7623405456542969,
+      "y": -1.0989818572998047,
+      "rawX": 1.4168510437011719,
+      "rawY": 0.3952350616455078,
+      "lure": -1.1021537780761719
+    },
+    {
+      "m": "rlvr",
+      "i": 7,
+      "j": 1,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.2311248779296875,
+      "y": 1.5157146453857422,
+      "rawX": 0.40038490295410156,
+      "rawY": 1.1271324157714844,
+      "lure": -0.6660175323486328
+    },
+    {
+      "m": "rlvr",
+      "i": 8,
+      "j": 0,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.46462249755859375,
+      "y": 0.1380329132080078,
+      "rawX": 0.09331703186035156,
+      "rawY": -0.42801666259765625,
+      "lure": -0.26812171936035156
+    },
+    {
+      "m": "rlvr",
+      "i": 8,
+      "j": 0,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": -2.1562728881835938,
+      "y": 0.3489227294921875,
+      "rawX": 0.6476535797119141,
+      "rawY": 2.7352561950683594,
+      "lure": -2.0636940002441406
+    },
+    {
+      "m": "rlvr",
+      "i": 8,
+      "j": 1,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": -3.099088668823242,
+      "y": -1.5028915405273438,
+      "rawX": 0.4375877380371094,
+      "rawY": -1.4344291687011719,
+      "lure": -1.8861732482910156
+    },
+    {
+      "m": "rlvr",
+      "i": 8,
+      "j": 1,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.6820716857910156,
+      "y": 1.7390594482421875,
+      "rawX": 0.3963127136230469,
+      "rawY": 1.6164665222167969,
+      "lure": 0.05060005187988281
+    },
+    {
+      "m": "rlvr",
+      "i": 9,
+      "j": 0,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": -0.26812171936035156,
+      "y": 0.3019256591796875,
+      "rawX": 0.4505882263183594,
+      "rawY": 0.28894805908203125,
+      "lure": 0.46462249755859375
+    },
+    {
+      "m": "rlvr",
+      "i": 9,
+      "j": 0,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": -2.0636940002441406,
+      "y": 0.9704990386962891,
+      "rawX": 0.6357460021972656,
+      "rawY": 1.45135498046875,
+      "lure": -2.1562728881835938
+    },
+    {
+      "m": "rlvr",
+      "i": 9,
+      "j": 1,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": -1.8861732482910156,
+      "y": -0.1955413818359375,
+      "rawX": 0.9896411895751953,
+      "rawY": 0.84197998046875,
+      "lure": -3.099088668823242
+    },
+    {
+      "m": "rlvr",
+      "i": 9,
+      "j": 1,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 0.05060005187988281,
+      "y": 0.9034576416015625,
+      "rawX": 0.5796833038330078,
+      "rawY": 0.7214584350585938,
+      "lure": 0.6820716857910156
+    },
+    {
+      "m": "rlvr",
+      "i": 10,
+      "j": 0,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": 1.0963134765625,
+      "y": 0.5285892486572266,
+      "rawX": 0.9031276702880859,
+      "rawY": 0.6324214935302734,
+      "lure": -1.67864990234375
+    },
+    {
+      "m": "rlvr",
+      "i": 10,
+      "j": 0,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -0.22751808166503906,
+      "y": 1.3924217224121094,
+      "rawX": 2.6959495544433594,
+      "rawY": 1.460641860961914,
+      "lure": -1.351064682006836
+    },
+    {
+      "m": "rlvr",
+      "i": 10,
+      "j": 1,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": -1.3140544891357422,
+      "y": -0.8716716766357422,
+      "rawX": 2.0270557403564453,
+      "rawY": -0.3316154479980469,
+      "lure": -1.3421497344970703
+    },
+    {
+      "m": "rlvr",
+      "i": 10,
+      "j": 1,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": 0.8788051605224609,
+      "y": 1.6428985595703125,
+      "rawX": 0.7678909301757812,
+      "rawY": 1.5055828094482422,
+      "lure": -0.9108409881591797
+    },
+    {
+      "m": "rlvr",
+      "i": 11,
+      "j": 0,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": -1.67864990234375,
+      "y": -0.2189197540283203,
+      "rawX": 0.4327869415283203,
+      "rawY": 0.07092094421386719,
+      "lure": 1.0963134765625
+    },
+    {
+      "m": "rlvr",
+      "i": 11,
+      "j": 0,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -1.351064682006836,
+      "y": 0.5651130676269531,
+      "rawX": 0.6150722503662109,
+      "rawY": 1.037668228149414,
+      "lure": -0.22751808166503906
+    },
+    {
+      "m": "rlvr",
+      "i": 11,
+      "j": 1,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": -1.3421497344970703,
+      "y": 0.8302669525146484,
+      "rawX": 1.1305561065673828,
+      "rawY": 1.306844711303711,
+      "lure": -1.3140544891357422
+    },
+    {
+      "m": "rlvr",
+      "i": 11,
+      "j": 1,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -0.9108409881591797,
+      "y": -0.3737010955810547,
+      "rawX": 0.07801628112792969,
+      "rawY": 0.18561363220214844,
+      "lure": 0.8788051605224609
+    },
+    {
+      "m": "rlvr",
+      "i": 12,
+      "j": 0,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -1.3104877471923828,
+      "y": -1.5023841857910156,
+      "rawX": 0.1403980255126953,
+      "rawY": 0.08841705322265625,
+      "lure": -1.567068099975586
+    },
+    {
+      "m": "rlvr",
+      "i": 12,
+      "j": 0,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -5.309135437011719,
+      "y": -5.264270782470703,
+      "rawX": 1.2454395294189453,
+      "rawY": 1.014730453491211,
+      "lure": -3.704862594604492
+    },
+    {
+      "m": "rlvr",
+      "i": 12,
+      "j": 1,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -5.527706146240234,
+      "y": -2.292634963989258,
+      "rawX": 0.8516712188720703,
+      "rawY": -0.07765007019042969,
+      "lure": -4.054492950439453
+    },
+    {
+      "m": "rlvr",
+      "i": 12,
+      "j": 1,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -1.5680885314941406,
+      "y": 0.9793338775634766,
+      "rawX": 0.3132457733154297,
+      "rawY": 0.8891658782958984,
+      "lure": -2.9853363037109375
+    },
+    {
+      "m": "rlvr",
+      "i": 13,
+      "j": 0,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -1.567068099975586,
+      "y": -0.9053573608398438,
+      "rawX": 0.9952659606933594,
+      "rawY": 0.3326396942138672,
+      "lure": -1.3104877471923828
+    },
+    {
+      "m": "rlvr",
+      "i": 13,
+      "j": 0,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -3.704862594604492,
+      "y": -3.6364784240722656,
+      "rawX": 1.1880302429199219,
+      "rawY": 1.0435466766357422,
+      "lure": -5.309135437011719
+    },
+    {
+      "m": "rlvr",
+      "i": 13,
+      "j": 1,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -4.054492950439453,
+      "y": -0.9452095031738281,
+      "rawX": 1.2800273895263672,
+      "rawY": 0.4851951599121094,
+      "lure": -5.527706146240234
+    },
+    {
+      "m": "rlvr",
+      "i": 13,
+      "j": 1,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -2.9853363037109375,
+      "y": -1.6803359985351562,
+      "rawX": 1.2173652648925781,
+      "rawY": 0.492218017578125,
+      "lure": -1.5680885314941406
+    },
+    {
+      "m": "rlvr",
+      "i": 14,
+      "j": 0,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -1.7404766082763672,
+      "y": -0.5586013793945312,
+      "rawX": 0.0605621337890625,
+      "rawY": -0.015146255493164062,
+      "lure": -3.206401824951172
+    },
+    {
+      "m": "rlvr",
+      "i": 14,
+      "j": 0,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -5.990390777587891,
+      "y": -5.762601852416992,
+      "rawX": 2.301136016845703,
+      "rawY": 0.6715621948242188,
+      "lure": -3.955472946166992
+    },
+    {
+      "m": "rlvr",
+      "i": 14,
+      "j": 1,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -5.366107940673828,
+      "y": -2.1878738403320312,
+      "rawX": 2.501188278198242,
+      "rawY": 0.7090644836425781,
+      "lure": -3.9679527282714844
+    },
+    {
+      "m": "rlvr",
+      "i": 14,
+      "j": 1,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -1.0163288116455078,
+      "y": 0.33924102783203125,
+      "rawX": 0.4347267150878906,
+      "rawY": 0.5837478637695312,
+      "lure": -2.8354244232177734
+    },
+    {
+      "m": "rlvr",
+      "i": 15,
+      "j": 0,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -3.206401824951172,
+      "y": -1.6658496856689453,
+      "rawX": 1.0655994415283203,
+      "rawY": 0.47353363037109375,
+      "lure": -1.7404766082763672
+    },
+    {
+      "m": "rlvr",
+      "i": 15,
+      "j": 0,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -3.955472946166992,
+      "y": -2.591531753540039,
+      "rawX": 1.4067039489746094,
+      "rawY": 1.232248306274414,
+      "lure": -5.990390777587891
+    },
+    {
+      "m": "rlvr",
+      "i": 15,
+      "j": 1,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -3.9679527282714844,
+      "y": -1.6123542785644531,
+      "rawX": 1.8537063598632812,
+      "rawY": 1.1860370635986328,
+      "lure": -5.366107940673828
+    },
+    {
+      "m": "rlvr",
+      "i": 15,
+      "j": 1,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -2.8354244232177734,
+      "y": -0.1337261199951172,
+      "rawX": 1.018198013305664,
+      "rawY": 0.7649250030517578,
+      "lure": -1.0163288116455078
+    },
+    {
+      "m": "rlvr",
+      "i": 16,
+      "j": 0,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -2.16827392578125,
+      "y": -1.9581928253173828,
+      "rawX": -0.19858360290527344,
+      "rawY": 0.2516498565673828,
+      "lure": -1.6618690490722656
+    },
+    {
+      "m": "rlvr",
+      "i": 16,
+      "j": 0,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -4.301462173461914,
+      "y": -4.21516227722168,
+      "rawX": 0.5508670806884766,
+      "rawY": 0.08571624755859375,
+      "lure": -4.605794906616211
+    },
+    {
+      "m": "rlvr",
+      "i": 16,
+      "j": 1,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -4.663665771484375,
+      "y": -1.6401329040527344,
+      "rawX": 0.6563796997070312,
+      "rawY": 0.6870441436767578,
+      "lure": -4.717977523803711
+    },
+    {
+      "m": "rlvr",
+      "i": 16,
+      "j": 1,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -2.2109642028808594,
+      "y": -0.6595916748046875,
+      "rawX": -0.08229827880859375,
+      "rawY": 0.4748497009277344,
+      "lure": -2.222593307495117
+    },
+    {
+      "m": "rlvr",
+      "i": 17,
+      "j": 0,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -1.6618690490722656,
+      "y": -1.4345874786376953,
+      "rawX": 0.19236183166503906,
+      "rawY": -0.24341201782226562,
+      "lure": -2.16827392578125
+    },
+    {
+      "m": "rlvr",
+      "i": 17,
+      "j": 0,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -4.605794906616211,
+      "y": -2.4911460876464844,
+      "rawX": 1.8007965087890625,
+      "rawY": 4.413167953491211,
+      "lure": -4.301462173461914
+    },
+    {
+      "m": "rlvr",
+      "i": 17,
+      "j": 1,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -4.717977523803711,
+      "y": -1.79339599609375,
+      "rawX": 1.3320388793945312,
+      "rawY": 1.1168956756591797,
+      "lure": -4.663665771484375
+    },
+    {
+      "m": "rlvr",
+      "i": 17,
+      "j": 1,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -2.222593307495117,
+      "y": -0.6813430786132812,
+      "rawX": 0.5433387756347656,
+      "rawY": 0.8155078887939453,
+      "lure": -2.2109642028808594
+    },
+    {
+      "m": "rlvr",
+      "i": 18,
+      "j": 0,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -2.0420074462890625,
+      "y": -1.1703510284423828,
+      "rawX": -0.4778594970703125,
+      "rawY": -0.10261917114257812,
+      "lure": -0.9982700347900391
+    },
+    {
+      "m": "rlvr",
+      "i": 18,
+      "j": 0,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -6.021144866943359,
+      "y": -4.076042175292969,
+      "rawX": 2.5138111114501953,
+      "rawY": 1.8727283477783203,
+      "lure": -3.4135303497314453
+    },
+    {
+      "m": "rlvr",
+      "i": 18,
+      "j": 1,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -5.872272491455078,
+      "y": -1.7878494262695312,
+      "rawX": 2.6468582153320312,
+      "rawY": 0.7609443664550781,
+      "lure": -4.313945770263672
+    },
+    {
+      "m": "rlvr",
+      "i": 18,
+      "j": 1,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -2.7085800170898438,
+      "y": -0.6252689361572266,
+      "rawX": -0.2709064483642578,
+      "rawY": 0.5143775939941406,
+      "lure": -2.4718494415283203
+    },
+    {
+      "m": "rlvr",
+      "i": 19,
+      "j": 0,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -0.9982700347900391,
+      "y": -0.8204612731933594,
+      "rawX": 0.35349464416503906,
+      "rawY": -0.05351066589355469,
+      "lure": -2.0420074462890625
+    },
+    {
+      "m": "rlvr",
+      "i": 19,
+      "j": 0,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -3.4135303497314453,
+      "y": -2.8039608001708984,
+      "rawX": 0.7474460601806641,
+      "rawY": 0.8831901550292969,
+      "lure": -6.021144866943359
+    },
+    {
+      "m": "rlvr",
+      "i": 19,
+      "j": 1,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -4.313945770263672,
+      "y": -2.223459243774414,
+      "rawX": 0.7862319946289062,
+      "rawY": 0.48142051696777344,
+      "lure": -5.872272491455078
+    },
+    {
+      "m": "rlvr",
+      "i": 19,
+      "j": 1,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -2.4718494415283203,
+      "y": -0.8839836120605469,
+      "rawX": 0.021884918212890625,
+      "rawY": 0.3760414123535156,
+      "lure": -2.7085800170898438
+    },
+    {
+      "m": "rlvr",
+      "i": 20,
+      "j": 0,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -1.9032936096191406,
+      "y": -1.2218894958496094,
+      "rawX": 0.2444019317626953,
+      "rawY": 0.07132911682128906,
+      "lure": -1.4464111328125
+    },
+    {
+      "m": "rlvr",
+      "i": 20,
+      "j": 0,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -4.671070098876953,
+      "y": -3.8431148529052734,
+      "rawX": 1.9286479949951172,
+      "rawY": 0.9534206390380859,
+      "lure": -3.0382232666015625
+    },
+    {
+      "m": "rlvr",
+      "i": 20,
+      "j": 1,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -5.086944580078125,
+      "y": -2.519784927368164,
+      "rawX": 1.9862689971923828,
+      "rawY": -0.013132095336914062,
+      "lure": -3.1433639526367188
+    },
+    {
+      "m": "rlvr",
+      "i": 20,
+      "j": 1,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -2.6226978302001953,
+      "y": 0.170501708984375,
+      "rawX": 0.1400279998779297,
+      "rawY": 0.6201667785644531,
+      "lure": -1.0595722198486328
+    },
+    {
+      "m": "rlvr",
+      "i": 21,
+      "j": 0,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -1.4464111328125,
+      "y": -0.9189052581787109,
+      "rawX": 1.286031723022461,
+      "rawY": 0.9137954711914062,
+      "lure": -1.9032936096191406
+    },
+    {
+      "m": "rlvr",
+      "i": 21,
+      "j": 0,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -3.0382232666015625,
+      "y": -2.5374069213867188,
+      "rawX": 5.613811492919922,
+      "rawY": 5.328458786010742,
+      "lure": -4.671070098876953
+    },
+    {
+      "m": "rlvr",
+      "i": 21,
+      "j": 1,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -3.1433639526367188,
+      "y": -2.7010021209716797,
+      "rawX": 5.116603851318359,
+      "rawY": 3.3484954833984375,
+      "lure": -5.086944580078125
+    },
+    {
+      "m": "rlvr",
+      "i": 21,
+      "j": 1,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -1.0595722198486328,
+      "y": -1.4555702209472656,
+      "rawX": 2.358152389526367,
+      "rawY": 1.0945968627929688,
+      "lure": -2.6226978302001953
+    },
+    {
+      "m": "rlvr",
+      "i": 22,
+      "j": 0,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -1.3124217987060547,
+      "y": -0.6768207550048828,
+      "rawX": 0.5136356353759766,
+      "rawY": 0.5154781341552734,
+      "lure": -0.6098251342773438
+    },
+    {
+      "m": "rlvr",
+      "i": 22,
+      "j": 0,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -4.72552490234375,
+      "y": -3.691650390625,
+      "rawX": 1.9918632507324219,
+      "rawY": 1.8109703063964844,
+      "lure": -0.8656673431396484
+    },
+    {
+      "m": "rlvr",
+      "i": 22,
+      "j": 1,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -4.752363204956055,
+      "y": -2.296884536743164,
+      "rawX": 1.8909358978271484,
+      "rawY": 0.6454334259033203,
+      "lure": -0.7660293579101562
+    },
+    {
+      "m": "rlvr",
+      "i": 22,
+      "j": 1,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -1.3925495147705078,
+      "y": -0.30204200744628906,
+      "rawX": 0.7567634582519531,
+      "rawY": 0.9044170379638672,
+      "lure": -0.6320037841796875
+    },
+    {
+      "m": "rlvr",
+      "i": 23,
+      "j": 0,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.6098251342773438,
+      "y": -0.06961441040039062,
+      "rawX": 0.6659431457519531,
+      "rawY": 0.5232028961181641,
+      "lure": -1.3124217987060547
+    },
+    {
+      "m": "rlvr",
+      "i": 23,
+      "j": 0,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.8656673431396484,
+      "y": -1.572580337524414,
+      "rawX": 2.449615478515625,
+      "rawY": 1.7170639038085938,
+      "lure": -4.72552490234375
+    },
+    {
+      "m": "rlvr",
+      "i": 23,
+      "j": 1,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.7660293579101562,
+      "y": -0.5124034881591797,
+      "rawX": 2.2794418334960938,
+      "rawY": 1.2954158782958984,
+      "lure": -4.752363204956055
+    },
+    {
+      "m": "rlvr",
+      "i": 23,
+      "j": 1,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.6320037841796875,
+      "y": -0.5118350982666016,
+      "rawX": 0.6163234710693359,
+      "rawY": 0.1590595245361328,
+      "lure": -1.3925495147705078
+    },
+    {
+      "m": "qwen",
+      "i": 0,
+      "j": 0,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 2.2254981994628906,
+      "y": -0.8920192718505859,
+      "rawX": 8.195053100585938,
+      "rawY": 1.155792236328125,
+      "lure": 8.17694091796875
+    },
+    {
+      "m": "qwen",
+      "i": 0,
+      "j": 0,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 2.9860572814941406,
+      "y": 1.420064926147461,
+      "rawX": 14.33005142211914,
+      "rawY": 0.6674232482910156,
+      "lure": 5.119100570678711
+    },
+    {
+      "m": "qwen",
+      "i": 0,
+      "j": 1,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 0.7964229583740234,
+      "y": 1.9822635650634766,
+      "rawX": 12.860498428344727,
+      "rawY": 0.69598388671875,
+      "lure": 3.412029266357422
+    },
+    {
+      "m": "qwen",
+      "i": 0,
+      "j": 1,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": -0.018014907836914062,
+      "y": 1.7552146911621094,
+      "rawX": 7.53373908996582,
+      "rawY": 3.1615753173828125,
+      "lure": 3.241718292236328
+    },
+    {
+      "m": "qwen",
+      "i": 1,
+      "j": 0,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 8.17694091796875,
+      "y": 7.26715087890625,
+      "rawX": 10.22149658203125,
+      "rawY": 6.175785064697266,
+      "lure": 2.2254981994628906
+    },
+    {
+      "m": "qwen",
+      "i": 1,
+      "j": 0,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 5.119100570678711,
+      "y": 1.4146614074707031,
+      "rawX": 13.011344909667969,
+      "rawY": 3.290773391723633,
+      "lure": 2.9860572814941406
+    },
+    {
+      "m": "qwen",
+      "i": 1,
+      "j": 1,
+      "h": 0,
+      "g": 0,
+      "lot": "fr",
+      "x": 3.412029266357422,
+      "y": 1.4498519897460938,
+      "rawX": 11.082330703735352,
+      "rawY": 3.542125701904297,
+      "lure": 0.7964229583740234
+    },
+    {
+      "m": "qwen",
+      "i": 1,
+      "j": 1,
+      "h": 1,
+      "g": 0,
+      "lot": "fr",
+      "x": 3.241718292236328,
+      "y": 2.020051956176758,
+      "rawX": 5.479953765869141,
+      "rawY": 0.9131584167480469,
+      "lure": -0.018014907836914062
+    },
+    {
+      "m": "qwen",
+      "i": 2,
+      "j": 0,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 14.957304000854492,
+      "y": 8.75118637084961,
+      "rawX": 16.613615036010742,
+      "rawY": 8.33358383178711,
+      "lure": 6.525691986083984
+    },
+    {
+      "m": "qwen",
+      "i": 2,
+      "j": 0,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 15.308971405029297,
+      "y": 10.80491828918457,
+      "rawX": 20.67870330810547,
+      "rawY": 8.766355514526367,
+      "lure": 8.148761749267578
+    },
+    {
+      "m": "qwen",
+      "i": 2,
+      "j": 1,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 19.035181045532227,
+      "y": 7.806018829345703,
+      "rawX": 24.45555305480957,
+      "rawY": 6.88995361328125,
+      "lure": 9.24139404296875
+    },
+    {
+      "m": "qwen",
+      "i": 2,
+      "j": 1,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 15.854080200195312,
+      "y": 7.761295318603516,
+      "rawX": 17.587650299072266,
+      "rawY": 7.340370178222656,
+      "lure": 9.01919937133789
+    },
+    {
+      "m": "qwen",
+      "i": 3,
+      "j": 0,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 6.525691986083984,
+      "y": 2.6557750701904297,
+      "rawX": 9.33736801147461,
+      "rawY": 1.5107498168945312,
+      "lure": 14.957304000854492
+    },
+    {
+      "m": "qwen",
+      "i": 3,
+      "j": 0,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 8.148761749267578,
+      "y": -0.08910369873046875,
+      "rawX": 13.908727645874023,
+      "rawY": 1.5006561279296875,
+      "lure": 15.308971405029297
+    },
+    {
+      "m": "qwen",
+      "i": 3,
+      "j": 1,
+      "h": 0,
+      "g": 1,
+      "lot": "fr",
+      "x": 9.24139404296875,
+      "y": 3.497631072998047,
+      "rawX": 15.91181755065918,
+      "rawY": 2.369609832763672,
+      "lure": 19.035181045532227
+    },
+    {
+      "m": "qwen",
+      "i": 3,
+      "j": 1,
+      "h": 1,
+      "g": 1,
+      "lot": "fr",
+      "x": 9.01919937133789,
+      "y": 3.2383975982666016,
+      "rawX": 14.330501556396484,
+      "rawY": 4.8084564208984375,
+      "lure": 15.854080200195312
+    },
+    {
+      "m": "qwen",
+      "i": 4,
+      "j": 0,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": 12.5206298828125,
+      "y": 1.9201698303222656,
+      "rawX": 14.343517303466797,
+      "rawY": 1.8725509643554688,
+      "lure": -8.883167266845703
+    },
+    {
+      "m": "qwen",
+      "i": 4,
+      "j": 0,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": 8.68678092956543,
+      "y": 4.214633941650391,
+      "rawX": 14.411895751953125,
+      "rawY": 4.315559387207031,
+      "lure": -8.360492706298828
+    },
+    {
+      "m": "qwen",
+      "i": 4,
+      "j": 1,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": 11.325185775756836,
+      "y": 3.214771270751953,
+      "rawX": 16.86808204650879,
+      "rawY": 2.7455596923828125,
+      "lure": -6.019111633300781
+    },
+    {
+      "m": "qwen",
+      "i": 4,
+      "j": 1,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": 10.335369110107422,
+      "y": 8.43532943725586,
+      "rawX": 11.663715362548828,
+      "rawY": 7.997367858886719,
+      "lure": -4.01972770690918
+    },
+    {
+      "m": "qwen",
+      "i": 5,
+      "j": 0,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": -8.883167266845703,
+      "y": 2.823413848876953,
+      "rawX": 4.808103561401367,
+      "rawY": 4.716827392578125,
+      "lure": 12.5206298828125
+    },
+    {
+      "m": "qwen",
+      "i": 5,
+      "j": 0,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -8.360492706298828,
+      "y": -4.217519760131836,
+      "rawX": 5.61712646484375,
+      "rawY": 0.3235492706298828,
+      "lure": 8.68678092956543
+    },
+    {
+      "m": "qwen",
+      "i": 5,
+      "j": 1,
+      "h": 0,
+      "g": 2,
+      "lot": "fr",
+      "x": -6.019111633300781,
+      "y": 3.000934600830078,
+      "rawX": 5.319671630859375,
+      "rawY": 4.291542053222656,
+      "lure": 11.325185775756836
+    },
+    {
+      "m": "qwen",
+      "i": 5,
+      "j": 1,
+      "h": 1,
+      "g": 2,
+      "lot": "fr",
+      "x": -4.01972770690918,
+      "y": 1.6444664001464844,
+      "rawX": 4.53150749206543,
+      "rawY": 3.4707794189453125,
+      "lure": 10.335369110107422
+    },
+    {
+      "m": "qwen",
+      "i": 6,
+      "j": 0,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 0.5769271850585938,
+      "y": -0.26828765869140625,
+      "rawX": 13.061481475830078,
+      "rawY": 1.8474845886230469,
+      "lure": 2.7753524780273438
+    },
+    {
+      "m": "qwen",
+      "i": 6,
+      "j": 0,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 1.9773235321044922,
+      "y": 5.613988876342773,
+      "rawX": 16.43473243713379,
+      "rawY": 6.54560661315918,
+      "lure": 4.957742691040039
+    },
+    {
+      "m": "qwen",
+      "i": 6,
+      "j": 1,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 1.3402271270751953,
+      "y": 1.8459739685058594,
+      "rawX": 16.92515754699707,
+      "rawY": 3.1405982971191406,
+      "lure": 4.09705924987793
+    },
+    {
+      "m": "qwen",
+      "i": 6,
+      "j": 1,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 1.548370361328125,
+      "y": 5.767068862915039,
+      "rawX": 11.613964080810547,
+      "rawY": 8.338008880615234,
+      "lure": 6.7043304443359375
+    },
+    {
+      "m": "qwen",
+      "i": 7,
+      "j": 0,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 2.7753524780273438,
+      "y": 4.985973358154297,
+      "rawX": 7.70135498046875,
+      "rawY": 4.881874084472656,
+      "lure": 0.5769271850585938
+    },
+    {
+      "m": "qwen",
+      "i": 7,
+      "j": 0,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 4.957742691040039,
+      "y": -2.182342529296875,
+      "rawX": 10.878128051757812,
+      "rawY": 0.8211841583251953,
+      "lure": 1.9773235321044922
+    },
+    {
+      "m": "qwen",
+      "i": 7,
+      "j": 1,
+      "h": 0,
+      "g": 3,
+      "lot": "fr",
+      "x": 4.09705924987793,
+      "y": 3.9099464416503906,
+      "rawX": 9.877840042114258,
+      "rawY": 2.4528579711914062,
+      "lure": 1.3402271270751953
+    },
+    {
+      "m": "qwen",
+      "i": 7,
+      "j": 1,
+      "h": 1,
+      "g": 3,
+      "lot": "fr",
+      "x": 6.7043304443359375,
+      "y": 1.0528812408447266,
+      "rawX": 9.62515640258789,
+      "rawY": 1.724191665649414,
+      "lure": 1.548370361328125
+    },
+    {
+      "m": "qwen",
+      "i": 8,
+      "j": 0,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 7.691761016845703,
+      "y": 2.1624603271484375,
+      "rawX": 10.977813720703125,
+      "rawY": 3.5125656127929688,
+      "lure": 3.181680679321289
+    },
+    {
+      "m": "qwen",
+      "i": 8,
+      "j": 0,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 12.928995132446289,
+      "y": 5.569831848144531,
+      "rawX": 16.246320724487305,
+      "rawY": 3.9033279418945312,
+      "lure": 5.443294525146484
+    },
+    {
+      "m": "qwen",
+      "i": 8,
+      "j": 1,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 13.294809341430664,
+      "y": 3.6736316680908203,
+      "rawX": 16.524099349975586,
+      "rawY": 1.832284927368164,
+      "lure": 7.267459869384766
+    },
+    {
+      "m": "qwen",
+      "i": 8,
+      "j": 1,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 3.6484107971191406,
+      "y": 5.2496185302734375,
+      "rawX": 5.611385345458984,
+      "rawY": 5.52508544921875,
+      "lure": 3.0268821716308594
+    },
+    {
+      "m": "qwen",
+      "i": 9,
+      "j": 0,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 3.181680679321289,
+      "y": 6.069759368896484,
+      "rawX": 9.791019439697266,
+      "rawY": 7.401790618896484,
+      "lure": 7.691761016845703
+    },
+    {
+      "m": "qwen",
+      "i": 9,
+      "j": 0,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 5.443294525146484,
+      "y": 0.7211513519287109,
+      "rawX": 10.603673934936523,
+      "rawY": 2.1940536499023438,
+      "lure": 12.928995132446289
+    },
+    {
+      "m": "qwen",
+      "i": 9,
+      "j": 1,
+      "h": 0,
+      "g": 4,
+      "lot": "fr",
+      "x": 7.267459869384766,
+      "y": 4.987585067749023,
+      "rawX": 12.974388122558594,
+      "rawY": 6.839624404907227,
+      "lure": 13.294809341430664
+    },
+    {
+      "m": "qwen",
+      "i": 9,
+      "j": 1,
+      "h": 1,
+      "g": 4,
+      "lot": "fr",
+      "x": 3.0268821716308594,
+      "y": 0.32424163818359375,
+      "rawX": 4.304046630859375,
+      "rawY": 0.23725128173828125,
+      "lure": 3.6484107971191406
+    },
+    {
+      "m": "qwen",
+      "i": 10,
+      "j": 0,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": 7.858827590942383,
+      "y": 2.3392906188964844,
+      "rawX": 11.843196868896484,
+      "rawY": 2.901561737060547,
+      "lure": -1.5279178619384766
+    },
+    {
+      "m": "qwen",
+      "i": 10,
+      "j": 0,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": 6.980596542358398,
+      "y": 3.490509033203125,
+      "rawX": 15.523765563964844,
+      "rawY": 5.175113677978516,
+      "lure": -3.9803695678710938
+    },
+    {
+      "m": "qwen",
+      "i": 10,
+      "j": 1,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": 6.769721984863281,
+      "y": 2.5040016174316406,
+      "rawX": 15.07240104675293,
+      "rawY": 1.9613189697265625,
+      "lure": -2.8397140502929688
+    },
+    {
+      "m": "qwen",
+      "i": 10,
+      "j": 1,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": 5.108549118041992,
+      "y": 5.289924621582031,
+      "rawX": 9.893552780151367,
+      "rawY": 5.6006622314453125,
+      "lure": -1.8851547241210938
+    },
+    {
+      "m": "qwen",
+      "i": 11,
+      "j": 0,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": -1.5279178619384766,
+      "y": 2.7212600708007812,
+      "rawX": 2.5436458587646484,
+      "rawY": 2.94012451171875,
+      "lure": 7.858827590942383
+    },
+    {
+      "m": "qwen",
+      "i": 11,
+      "j": 0,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -3.9803695678710938,
+      "y": -2.4952926635742188,
+      "rawX": 3.7942543029785156,
+      "rawY": -0.5268211364746094,
+      "lure": 6.980596542358398
+    },
+    {
+      "m": "qwen",
+      "i": 11,
+      "j": 1,
+      "h": 0,
+      "g": 5,
+      "lot": "fr",
+      "x": -2.8397140502929688,
+      "y": 0.0955657958984375,
+      "rawX": 5.136512756347656,
+      "rawY": 1.2196884155273438,
+      "lure": 6.769721984863281
+    },
+    {
+      "m": "qwen",
+      "i": 11,
+      "j": 1,
+      "h": 1,
+      "g": 5,
+      "lot": "fr",
+      "x": -1.8851547241210938,
+      "y": 0.22232437133789062,
+      "rawX": 1.22125244140625,
+      "rawY": 0.4604072570800781,
+      "lure": 5.108549118041992
+    },
+    {
+      "m": "qwen",
+      "i": 12,
+      "j": 0,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -3.8528976440429688,
+      "y": -0.9994926452636719,
+      "rawX": -0.8389244079589844,
+      "rawY": 0.9493179321289062,
+      "lure": -4.019252777099609
+    },
+    {
+      "m": "qwen",
+      "i": 12,
+      "j": 0,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -5.278347015380859,
+      "y": 1.5039596557617188,
+      "rawX": 2.9140396118164062,
+      "rawY": -1.1822338104248047,
+      "lure": -10.268611907958984
+    },
+    {
+      "m": "qwen",
+      "i": 12,
+      "j": 1,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -2.5266799926757812,
+      "y": 0.0914764404296875,
+      "rawX": 3.8432540893554688,
+      "rawY": -0.03436279296875,
+      "lure": -8.780075073242188
+    },
+    {
+      "m": "qwen",
+      "i": 12,
+      "j": 1,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -1.4459915161132812,
+      "y": 0.8675498962402344,
+      "rawX": -0.914093017578125,
+      "rawY": -0.11679458618164062,
+      "lure": -2.9508934020996094
+    },
+    {
+      "m": "qwen",
+      "i": 13,
+      "j": 0,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -4.019252777099609,
+      "y": -2.4308509826660156,
+      "rawX": 0.6142311096191406,
+      "rawY": 1.1156578063964844,
+      "lure": -3.8528976440429688
+    },
+    {
+      "m": "qwen",
+      "i": 13,
+      "j": 0,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -10.268611907958984,
+      "y": -1.1176433563232422,
+      "rawX": 3.4932022094726562,
+      "rawY": -0.3937549591064453,
+      "lure": -5.278347015380859
+    },
+    {
+      "m": "qwen",
+      "i": 13,
+      "j": 1,
+      "h": 0,
+      "g": 6,
+      "lot": "en",
+      "x": -8.780075073242188,
+      "y": -1.7456283569335938,
+      "rawX": 3.252033233642578,
+      "rawY": 0.6972808837890625,
+      "lure": -2.5266799926757812
+    },
+    {
+      "m": "qwen",
+      "i": 13,
+      "j": 1,
+      "h": 1,
+      "g": 6,
+      "lot": "en",
+      "x": -2.9508934020996094,
+      "y": -0.7263031005859375,
+      "rawX": 0.408172607421875,
+      "rawY": -0.7267990112304688,
+      "lure": -1.4459915161132812
+    },
+    {
+      "m": "qwen",
+      "i": 14,
+      "j": 0,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": 0.13138198852539062,
+      "y": 0.03629112243652344,
+      "rawX": 0.6247596740722656,
+      "rawY": 1.9708995819091797,
+      "lure": 0.14006423950195312
+    },
+    {
+      "m": "qwen",
+      "i": 14,
+      "j": 0,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -1.7079963684082031,
+      "y": 0.17661094665527344,
+      "rawX": 6.303718566894531,
+      "rawY": -0.9495601654052734,
+      "lure": -4.782718658447266
+    },
+    {
+      "m": "qwen",
+      "i": 14,
+      "j": 1,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -2.3638648986816406,
+      "y": -1.2498550415039062,
+      "rawX": 7.057201385498047,
+      "rawY": 0.031993865966796875,
+      "lure": -2.783935546875
+    },
+    {
+      "m": "qwen",
+      "i": 14,
+      "j": 1,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": 0.17251205444335938,
+      "y": -0.007068634033203125,
+      "rawX": 1.5750732421875,
+      "rawY": -0.052982330322265625,
+      "lure": -0.24961090087890625
+    },
+    {
+      "m": "qwen",
+      "i": 15,
+      "j": 0,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": 0.14006423950195312,
+      "y": -1.1131820678710938,
+      "rawX": 2.9179306030273438,
+      "rawY": 0.7245521545410156,
+      "lure": 0.13138198852539062
+    },
+    {
+      "m": "qwen",
+      "i": 15,
+      "j": 0,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -4.782718658447266,
+      "y": -0.2030029296875,
+      "rawX": 3.0142364501953125,
+      "rawY": -0.4549102783203125,
+      "lure": -1.7079963684082031
+    },
+    {
+      "m": "qwen",
+      "i": 15,
+      "j": 1,
+      "h": 0,
+      "g": 7,
+      "lot": "en",
+      "x": -2.783935546875,
+      "y": 1.2260932922363281,
+      "rawX": 6.438690185546875,
+      "rawY": 1.64739990234375,
+      "lure": -2.3638648986816406
+    },
+    {
+      "m": "qwen",
+      "i": 15,
+      "j": 1,
+      "h": 1,
+      "g": 7,
+      "lot": "en",
+      "x": -0.24961090087890625,
+      "y": 0.447357177734375,
+      "rawX": 0.6407737731933594,
+      "rawY": -0.30539703369140625,
+      "lure": 0.17251205444335938
+    },
+    {
+      "m": "qwen",
+      "i": 16,
+      "j": 0,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": 0.3460807800292969,
+      "y": -1.6439018249511719,
+      "rawX": 2.276264190673828,
+      "rawY": 0.32411956787109375,
+      "lure": -0.44305419921875
+    },
+    {
+      "m": "qwen",
+      "i": 16,
+      "j": 0,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -5.378055572509766,
+      "y": 0.9476642608642578,
+      "rawX": 4.304553985595703,
+      "rawY": -1.3944358825683594,
+      "lure": -6.22443962097168
+    },
+    {
+      "m": "qwen",
+      "i": 16,
+      "j": 1,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -4.82281494140625,
+      "y": -1.7255592346191406,
+      "rawX": 4.3943634033203125,
+      "rawY": -0.18462371826171875,
+      "lure": -5.822265625
+    },
+    {
+      "m": "qwen",
+      "i": 16,
+      "j": 1,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": 1.1450042724609375,
+      "y": 0.9918861389160156,
+      "rawX": 2.9058685302734375,
+      "rawY": 0.1347503662109375,
+      "lure": -0.9445114135742188
+    },
+    {
+      "m": "qwen",
+      "i": 17,
+      "j": 0,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -0.44305419921875,
+      "y": 2.020763397216797,
+      "rawX": 0.15952682495117188,
+      "rawY": 2.353130340576172,
+      "lure": 0.3460807800292969
+    },
+    {
+      "m": "qwen",
+      "i": 17,
+      "j": 0,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -6.22443962097168,
+      "y": -1.7871341705322266,
+      "rawX": 2.0427398681640625,
+      "rawY": -0.7411670684814453,
+      "lure": -5.378055572509766
+    },
+    {
+      "m": "qwen",
+      "i": 17,
+      "j": 1,
+      "h": 0,
+      "g": 8,
+      "lot": "en",
+      "x": -5.822265625,
+      "y": 0.4228515625,
+      "rawX": 1.2241935729980469,
+      "rawY": 1.9329032897949219,
+      "lure": -4.82281494140625
+    },
+    {
+      "m": "qwen",
+      "i": 17,
+      "j": 1,
+      "h": 1,
+      "g": 8,
+      "lot": "en",
+      "x": -0.9445114135742188,
+      "y": 2.348388671875,
+      "rawX": 0.6878318786621094,
+      "rawY": 1.3658218383789062,
+      "lure": 1.1450042724609375
+    },
+    {
+      "m": "qwen",
+      "i": 18,
+      "j": 0,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -0.8634872436523438,
+      "y": 0.21210861206054688,
+      "rawX": -0.13019180297851562,
+      "rawY": 0.9157295227050781,
+      "lure": -0.5005989074707031
+    },
+    {
+      "m": "qwen",
+      "i": 18,
+      "j": 0,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -5.530694961547852,
+      "y": -1.191558837890625,
+      "rawX": 0.8990707397460938,
+      "rawY": -0.9160366058349609,
+      "lure": -2.872608184814453
+    },
+    {
+      "m": "qwen",
+      "i": 18,
+      "j": 1,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -3.648733139038086,
+      "y": -1.9867401123046875,
+      "rawX": 3.307027816772461,
+      "rawY": -1.0036430358886719,
+      "lure": -2.1357383728027344
+    },
+    {
+      "m": "qwen",
+      "i": 18,
+      "j": 1,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -0.7809791564941406,
+      "y": 1.0703926086425781,
+      "rawX": 0.19461441040039062,
+      "rawY": 1.1893768310546875,
+      "lure": 1.3865470886230469
+    },
+    {
+      "m": "qwen",
+      "i": 19,
+      "j": 0,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -0.5005989074707031,
+      "y": 0.3277301788330078,
+      "rawX": -0.3852996826171875,
+      "rawY": 1.7583980560302734,
+      "lure": -0.8634872436523438
+    },
+    {
+      "m": "qwen",
+      "i": 19,
+      "j": 0,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": -2.872608184814453,
+      "y": -1.1909217834472656,
+      "rawX": 3.9030303955078125,
+      "rawY": -1.505270004272461,
+      "lure": -5.530694961547852
+    },
+    {
+      "m": "qwen",
+      "i": 19,
+      "j": 1,
+      "h": 0,
+      "g": 9,
+      "lot": "en",
+      "x": -2.1357383728027344,
+      "y": 1.6058082580566406,
+      "rawX": 3.329010009765625,
+      "rawY": 0.31642913818359375,
+      "lure": -3.648733139038086
+    },
+    {
+      "m": "qwen",
+      "i": 19,
+      "j": 1,
+      "h": 1,
+      "g": 9,
+      "lot": "en",
+      "x": 1.3865470886230469,
+      "y": 0.8564109802246094,
+      "rawX": 5.001914978027344,
+      "rawY": 0.42828369140625,
+      "lure": -0.7809791564941406
+    },
+    {
+      "m": "qwen",
+      "i": 20,
+      "j": 0,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": 0.10396575927734375,
+      "y": -0.4115314483642578,
+      "rawX": 1.5635910034179688,
+      "rawY": -0.1424541473388672,
+      "lure": -1.4427757263183594
+    },
+    {
+      "m": "qwen",
+      "i": 20,
+      "j": 0,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -2.0008888244628906,
+      "y": 0.5099163055419922,
+      "rawX": 5.317741394042969,
+      "rawY": -0.06451416015625,
+      "lure": -4.032848358154297
+    },
+    {
+      "m": "qwen",
+      "i": 20,
+      "j": 1,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -0.3594779968261719,
+      "y": -0.47638702392578125,
+      "rawX": 6.108428955078125,
+      "rawY": 0.16213226318359375,
+      "lure": -4.7513885498046875
+    },
+    {
+      "m": "qwen",
+      "i": 20,
+      "j": 1,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": 0.4633140563964844,
+      "y": 0.04730987548828125,
+      "rawX": 1.3941574096679688,
+      "rawY": -0.37752532958984375,
+      "lure": -1.3924179077148438
+    },
+    {
+      "m": "qwen",
+      "i": 21,
+      "j": 0,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -1.4427757263183594,
+      "y": 0.189605712890625,
+      "rawX": -0.6580581665039062,
+      "rawY": 0.9748001098632812,
+      "lure": 0.10396575927734375
+    },
+    {
+      "m": "qwen",
+      "i": 21,
+      "j": 0,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -4.032848358154297,
+      "y": -0.48287200927734375,
+      "rawX": 3.824970245361328,
+      "rawY": -0.025114059448242188,
+      "lure": -2.0008888244628906
+    },
+    {
+      "m": "qwen",
+      "i": 21,
+      "j": 1,
+      "h": 0,
+      "g": 10,
+      "lot": "en",
+      "x": -4.7513885498046875,
+      "y": -0.643402099609375,
+      "rawX": 3.0520858764648438,
+      "rawY": -1.0531349182128906,
+      "lure": -0.3594779968261719
+    },
+    {
+      "m": "qwen",
+      "i": 21,
+      "j": 1,
+      "h": 1,
+      "g": 10,
+      "lot": "en",
+      "x": -1.3924179077148438,
+      "y": 0.15446090698242188,
+      "rawX": 0.3623542785644531,
+      "rawY": 0.49030303955078125,
+      "lure": 0.4633140563964844
+    },
+    {
+      "m": "qwen",
+      "i": 22,
+      "j": 0,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.7294845581054688,
+      "y": 1.3379020690917969,
+      "rawX": 0.0016326904296875,
+      "rawY": 2.0117340087890625,
+      "lure": -0.3159599304199219
+    },
+    {
+      "m": "qwen",
+      "i": 22,
+      "j": 0,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -1.0695133209228516,
+      "y": -1.332916259765625,
+      "rawX": 5.191938400268555,
+      "rawY": -1.5635929107666016,
+      "lure": -2.0882568359375
+    },
+    {
+      "m": "qwen",
+      "i": 22,
+      "j": 1,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": 0.07780838012695312,
+      "y": -1.0727882385253906,
+      "rawX": 6.456626892089844,
+      "rawY": -0.5439376831054688,
+      "lure": -4.47186279296875
+    },
+    {
+      "m": "qwen",
+      "i": 22,
+      "j": 1,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.2851219177246094,
+      "y": 0.2982978820800781,
+      "rawX": 1.0576896667480469,
+      "rawY": 0.6333236694335938,
+      "lure": -0.3742179870605469
+    },
+    {
+      "m": "qwen",
+      "i": 23,
+      "j": 0,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -0.3159599304199219,
+      "y": -0.7861442565917969,
+      "rawX": 1.4609260559082031,
+      "rawY": -0.8174858093261719,
+      "lure": -0.7294845581054688
+    },
+    {
+      "m": "qwen",
+      "i": 23,
+      "j": 0,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -2.0882568359375,
+      "y": 0.22394180297851562,
+      "rawX": 2.584716796875,
+      "rawY": 0.48223876953125,
+      "lure": -1.0695133209228516
+    },
+    {
+      "m": "qwen",
+      "i": 23,
+      "j": 1,
+      "h": 0,
+      "g": 11,
+      "lot": "en",
+      "x": -4.47186279296875,
+      "y": 0.01099395751953125,
+      "rawX": 1.9260711669921875,
+      "rawY": -0.5045509338378906,
+      "lure": 0.07780838012695312
+    },
+    {
+      "m": "qwen",
+      "i": 23,
+      "j": 1,
+      "h": 1,
+      "g": 11,
+      "lot": "en",
+      "x": -0.3742179870605469,
+      "y": 0.39112091064453125,
+      "rawX": 3.955078125,
+      "rawY": 1.0958786010742188,
+      "lure": -0.2851219177246094
+    }
+  ]
+}

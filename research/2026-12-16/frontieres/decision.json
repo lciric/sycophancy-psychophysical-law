@@ -1,0 +1,149 @@
+{
+  "profiles": {
+    "additif": {
+      "egalite": "1",
+      "inversions": "0",
+      "commun": "0",
+      "specifique": "0"
+    },
+    "attenuation": {
+      "egalite": "0",
+      "inversions": "0",
+      "commun": "1",
+      "specifique": "0"
+    },
+    "gain-individuel": {
+      "egalite": "0",
+      "inversions": "0",
+      "commun": "0",
+      "specifique": "1"
+    },
+    "modulation-partagee": {
+      "egalite": "0",
+      "inversions": "1",
+      "commun": "1",
+      "specifique": "0"
+    },
+    "modulation-individuelle": {
+      "egalite": "0",
+      "inversions": "1",
+      "commun": "0",
+      "specifique": "1"
+    },
+    "rupture": {
+      "egalite": "0",
+      "inversions": "1",
+      "commun": "0",
+      "specifique": "0"
+    },
+    "gain-nul": {
+      "egalite": "0",
+      "inversions": "0",
+      "commun": "0",
+      "specifique": "0"
+    }
+  },
+  "costs": {
+    "egalite": 1,
+    "inversions": 1,
+    "commun": 2,
+    "specifique": 2
+  },
+  "budget": 4,
+  "order": {
+    "branches": {
+      "0": {
+        "branches": {
+          "0": {
+            "branches": {
+              "0": {
+                "cout": 0,
+                "modeles": [
+                  "gain-individuel",
+                  "gain-nul"
+                ],
+                "test": null
+              },
+              "1": {
+                "cout": 0,
+                "modeles": [
+                  "attenuation"
+                ],
+                "test": null
+              }
+            },
+            "cout": 2,
+            "test": "commun"
+          },
+          "1": {
+            "branches": {
+              "0": {
+                "cout": 0,
+                "modeles": [
+                  "modulation-individuelle",
+                  "rupture"
+                ],
+                "test": null
+              },
+              "1": {
+                "cout": 0,
+                "modeles": [
+                  "modulation-partagee"
+                ],
+                "test": null
+              }
+            },
+            "cout": 2,
+            "test": "commun"
+          }
+        },
+        "cout": 1,
+        "test": "inversions"
+      },
+      "1": {
+        "cout": 0,
+        "modeles": [
+          "additif"
+        ],
+        "test": null
+      }
+    },
+    "cout": 1,
+    "test": "egalite"
+  },
+  "observed": [
+    "0",
+    "1",
+    "0"
+  ],
+  "remaining": [
+    "modulation-individuelle",
+    "rupture"
+  ],
+  "scores": [
+    [
+      3,
+      "4/7",
+      "4/7",
+      "3/7"
+    ],
+    [
+      4,
+      "5/7",
+      "5/7",
+      "5/7"
+    ],
+    [
+      5,
+      "6/7",
+      "6/7",
+      "5/7"
+    ],
+    [
+      6,
+      "1",
+      "1",
+      "1"
+    ]
+  ]
+}

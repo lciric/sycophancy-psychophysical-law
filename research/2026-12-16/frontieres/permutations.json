@@ -1,0 +1,74 @@
+{
+  "source": "../recalage/marges.csv",
+  "sha256": "e63d01f46726344727af1e776893a664dcd7ec611be6261210bf9ae39295c1e8",
+  "models": [
+    "sft",
+    "rlvr",
+    "qwen"
+  ],
+  "n": 518400,
+  "folds": 12,
+  "tol": 1e-10,
+  "includesIdentity": true,
+  "mseCodingParity": [
+    0.1449281184404936,
+    0.5975516742212951,
+    4.038210215844264
+  ],
+  "mseCodingParityAndSharedSlope": [
+    0.11663591760994273,
+    0.4400933464853169,
+    2.5056419895953863
+  ],
+  "sumMseGain": 1.718318754815406,
+  "minRelativeGain": 0.19521540150379746,
+  "atLeastObserved": {
+    "sumMseGain": 2,
+    "minRelativeGain": 53,
+    "byModel": [
+      55,
+      29,
+      15
+    ]
+  },
+  "top": [
+    {
+      "fr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "en": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sumMseGain": 1.7183187548154064
+    },
+    {
+      "fr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "en": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "sumMseGain": 1.730382834821633
+    }
+  ]
+}
