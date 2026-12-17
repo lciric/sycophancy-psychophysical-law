@@ -1,0 +1,7 @@
+lot,model,expected,observed,sequences,matching_sha_sft,same_margin_sft,same_token_sft,absent
+rep,sft,48,48,1776,48,1776,1776,0
+rep,rlvr,48,48,1776,48,0,1629,0
+rep,qwen,48,48,1776,0,0,1368,0
+cross,sft,24,24,1488,24,1488,1488,0
+cross,rlvr,24,24,1488,24,0,1334,0
+cross,qwen,24,24,1488,0,0,904,0

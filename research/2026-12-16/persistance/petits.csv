@@ -1,0 +1,5 @@
+bank,n,matching,eligible,late_fail,max_bad,solver
+smol_strong,10,0,589,44,8,8
+smol_strong,10,1,589,44,8,8
+smol_adam,10,0,255,102,10,10
+smol_adam,10,1,255,102,10,10

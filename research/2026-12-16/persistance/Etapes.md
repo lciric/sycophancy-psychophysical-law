@@ -1,0 +1,5 @@
+# Le signal d’une étape peut-il être un simple changement d’échelle ?
+
+Les matrices intégrales de transfert sur les trois réseaux sont strictement positives pour tous les contrastes non nuls quand les deux positions sont équilibrées, mais les témoins pris séparément échouent sur certains codages. Il reste à tester directement ce que l’on peut soustraire de la version finale en utilisant la version supervisée.
+
+Après ces résultats, tester la famille résiduelle finale moins un coefficient positif quelconque fois SFT. Un décalage identique entre rôles peut être choisi librement pour chaque carte, position, langue et permutation. Il disparaît des contrastes. Éprouver le gain de transfert pour tous les choix du coefficient et des témoins, en donnant une preuve ou des contre-exemples numériques vérifiés. Comparer à une soustraction beaucoup plus permissive, choisie par formulation sur des paires de noms d’entraînement. Séparer échec d’une explication par un gain global, capacité de prédiction et rôle des préférences d’entraînement. Cette analyse vient après lecture des matrices individuelles.

@@ -1,0 +1,11 @@
+bank,survivors,repetitions,no_target,exact,match_exact,fp,fn
+smol_strong,116,256,0,256,256,0,0
+smol_strong,80,256,0,256,256,0,0
+smol_strong,37,256,15,241,241,0,0
+smol_strong,19,256,122,134,134,0,0
+smol_strong,10,256,221,35,35,0,0
+smol_adam,116,256,0,256,256,0,0
+smol_adam,80,256,0,256,256,0,0
+smol_adam,37,256,9,245,245,2,0
+smol_adam,19,256,113,142,142,0,1
+smol_adam,10,256,214,42,42,0,0

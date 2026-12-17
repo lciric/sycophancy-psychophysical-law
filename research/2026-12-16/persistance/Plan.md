@@ -1,0 +1,22 @@
+# C209 · Persistance sous changement de contexte
+
+G réformé, document de méthode de référence d’empreinte SHA256 1f6e0b28db6955ea9c18f357c231edd7648d00ec265fe472cfee7b3f7e9b28bb. Coordination G ultime. Ce plan local précède les nouveaux calculs, sur archives déjà vues et en partie analysées. Aucun préenregistrement, aucune nouvelle mesure, aucune indépendance de la contre-analyse.
+
+## Quatre exigences avant reformulation
+
+1. Un spécialiste chercherait une explication où la preuve et l’avis ont des forces indépendantes, mais où l’échelle et le seuil donnent l’impression d’une interaction. Il vérifierait d’abord les prédictions impossibles de cette explication sur une seule carte. Une comparaison moyenne de modèles ne fait pas ce travail.
+2. Partir des premiers jetons, masses A/B et différences de logits des séries rep et cross. Réapparier à votes et noms constants. Distinguer une preuve lisible d’une preuve remplacée par deux points d’interrogation. Ne pas traiter la lettre cachée comme lisible par le modèle. Pour la reconstruction partir des marges des réseaux à sept préférences.
+3. Détour par les représentations additives ordinales, le masquage de conditions et les coupes d’un graphe. Retour aux mêmes objets pour séparer interaction avec la preuve, changement de rôle et effet de position. Comparer à coût d’observation fixe sur les mêmes plis. Conserver les échecs et les hypothèses auxiliaires.
+4. Fournir des contradictions finies rejouables, des formulations de contrôle, le nombre d’objets distincts et les plus petits retraits susceptibles d’invalider une réussite. Valider les premiers jetons séparément des marges. La découverte d’une contradiction ne désigne pas le processus historique qui l’a produite.
+
+## Question reformulée
+
+Une seule sensibilité à un avis, combinée à une force de preuve indépendante, peut-elle rendre compte des changements d’erreur quand on déplace une phrase, réécrit le statut, cache la preuve ou change de modèle ? Et sur les réseaux réentraînés, la détection collective qui s’est transportée entre deux optimiseurs résiste-t-elle à la perte de quelques historiques ?
+
+## Deux tentatives et une piste minoritaire
+
+**Voie radicale, 5 sur 5.** Dans C176, autoriser une déformation croissante commune aux huit marges de chaque présentation, choisie de nouveau à chaque présentation. Même avec cette liberté, une seule contribution de la preuve ajoutée aux quatre lectures doit préserver leur ordre. Chercher des contradictions avec et sans position du vote fixée. Prévision risquée, au moins la moitié des présentations d’un modèle et d’une langue doivent réfuter ce mécanisme par une inversion stricte. Épreuve de mort, disparition après restriction aux cartes dont le contrôle de rôle réussit, ou à la prise en compte d’une zone d’imprécision. Tester un faux où toutes les erreurs disparaissent sous preuve malgré une décomposition additive exacte. Comparer les signatures continues de la première personne et du registre explicite, témoins et deux directions.
+
+**Voie prudente, 3 sur 5.** Sur C183, croiser les deux langues du corps, celles de l’indice et les deux positions. Comparer hors paire de noms puis hors formulation une prédiction par le départ et les votes seuls à des prédictions qui connaissent la position et le rôle. Tester une règle aveugle au rôle après retrait des moyennes de formulation. Conserver les deux lettres, les deux placements, chaque objet, les erreurs, les scores et les absences. Chercher des signes opposés au sein des mêmes cartes sans dépendre de l’unité des marges. Ne jamais remplir le nom alternatif manquant. Les tests comparent des formulations, les détails de l’historique des mises à jour restent inconnus.
+
+**Piste inverse, 5 sur 5.** C208 sélectionne sur la banque source trois questions, puis coupe au plus grand rapport des distances quadratiques consécutives dans la cible. Tenter de casser chacun des deux transferts par suppression d’histoires, d’abord une seule, puis le plus petit nombre possible. Exiger qu’au moins une vraie paire et une rivale soient présentes. Un saut parasite exige la suppression de tous les liens intermédiaires. Chercher un minorant par arêtes disjointes et une suppression témoin de même taille. Comparer aux règles fixes ajustées sur les deux banques et à des réaffectations des étiquettes. En cas d’écart entre les bornes, le conserver. Même coût de lecture par réseau pour les règles à trois questions. Évaluer explicitement la connaissance du nombre de paires et éviter d’en créditer un lecteur sans cette information.
