@@ -1,0 +1,4 @@
+model,N,baseline,best,null_best,null_median,as_good
+smol_strong,255,108,27,78,114,0
+smol_adam,255,408,127,239,402,0
+pythia_strong,255,106,95,79,100,83

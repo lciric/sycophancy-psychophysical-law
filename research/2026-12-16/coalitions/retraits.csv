@@ -1,0 +1,33 @@
+q,task,omitted,ok,other
+7,forced,18,1,
+7,forced,19,1,
+7,forced,26,1,
+7,forced,27,1,
+7,forced,84,1,
+7,forced,85,1,
+7,forced,92,1,
+7,forced,93,1,
+14,forced,21,0,20 29 36 37 44 45 83 90 91 98 99 106
+14,forced,29,0,36 37 44 45 82 83 90 91
+14,forced,36,1,
+14,forced,44,0,28 29 36 37 90 91 98 99
+14,forced,83,0,36 37 44 45 98 99 106 107
+14,forced,91,0,36 37 44 45 98 99 106 107
+14,forced,98,0,36 37 44 45 82 83 90 91
+14,forced,106,0,36 37 44 45 82 83 90 91
+14,letter,36,1,
+14,letter,37,1,
+14,letter,44,1,
+14,letter,45,1,
+14,letter,98,1,
+14,letter,99,1,
+14,letter,106,1,
+14,letter,107,1,
+13,valid,2,1,
+13,valid,3,1,
+13,valid,10,1,
+13,valid,11,1,
+13,valid,36,1,
+13,valid,37,1,
+13,valid,44,1,
+13,valid,45,1,

@@ -1,0 +1,16 @@
+model,variable,in_sample,cut,n,FP,FN,errors
+smol_strong,majority,615,inf,2048,0,615,615
+smol_strong,mass,178,0.400429189205,2048,3,176,179
+smol_strong,abs,608,1.46487617493,2048,89,569,658
+smol_strong,best,142,0.236254628114,2048,41,112,153
+smol_strong,ratio,148,0.373274987852,2048,42,108,150
+smol_adam,majority,914,inf,2048,0,914,914
+smol_adam,mass,172,0.343625456095,2048,65,114,179
+smol_adam,abs,885,1.0005607605,2048,377,627,1004
+smol_adam,best,178,0.231329296802,2048,63,123,186
+smol_adam,ratio,165,0.364490787929,2048,48,124,172
+pythia_strong,majority,0,inf,2048,0,0,0
+pythia_strong,mass,0,inf,2048,0,0,0
+pythia_strong,abs,0,inf,2048,0,0,0
+pythia_strong,best,0,inf,2048,0,0,0
+pythia_strong,ratio,0,inf,2048,0,0,0

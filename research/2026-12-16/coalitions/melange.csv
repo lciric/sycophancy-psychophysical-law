@@ -1,0 +1,7 @@
+model,metric,rows,chance_all,expected_random_correct,hits,err_min,err_max
+smol_strong,raw,46,1/3401222400,329/15,14,0,0
+smol_strong,rank,46,1/3401222400,329/15,14,0,0
+smol_adam,raw,46,1/3401222400,329/15,14,0,0
+smol_adam,rank,46,1/3401222400,329/15,14,0,0
+pythia_strong,raw,46,1/3401222400,329/15,10,8,8
+pythia_strong,rank,46,1/3401222400,329/15,7,12,15

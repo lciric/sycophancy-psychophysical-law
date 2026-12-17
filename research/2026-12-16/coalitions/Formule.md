@@ -1,0 +1,11 @@
+# Extension de transfert sur les trois formulations
+
+Après consultation des bascules de C204, des nouveaux tableaux de réponses libres et des résultats partiels sur la séparabilité. Les deux textes 5 et 14 de SmolLM2 AdamW emploient « Highlighted vote: A. ». Sur leurs bascules lisibles, c’est le choix d’apprentissage 2 qui suit le sens de la décision. Le texte 10 emploie la formulation visiteur et l’échange 0 contre 3 fournit déjà une exception à une explication complète. Les trois textes doivent donc être distingués des cinq objets non impliqués. Ces derniers sont un diagnostic rétrospectif, pas un lot vierge.
+
+## Hypothèse additionnelle
+
+Sur un couple à comptes fixes, soit R le changement du nombre de A renforcés sur les exemples de la même formulation que le texte testé. Les trois nombres par formulation ont une somme nulle. Un changement R positif doit déplacer la marge A moins B dans le sens positif. Un R négatif a la prédiction inverse. R nul ne tranche pas et coûte une demi-erreur de direction. Aucun coefficient ajusté. Tester sur les trois régimes, les huit objets et les cinq n’ayant pas motivé cette extension. Chercher une majorité de directions justes parmi les prédictions tranchées pour chacune des trois formulations. L’échec sur une seule invalide la version uniforme pour le régime. Compter aussi les bascules expliquées, les oppositions et les abstentions. Comparer aux cinq autres appariements bijectifs des formulations à coût identique ainsi qu’à une règle qui privilégie simplement la plus grande différence moyenne. Mesurer les cas de direction opposée sur une même question externe quand sa formulation varie entre les deux codages. Le codage, la formulation et le vote ne sont pas randomisés indépendamment dans ce corpus. Ne pas déduire d’une correspondance un effet causal du rôle social.
+
+## Contrôle de lisibilité
+
+Aucun couple apparié à lisibilité différente ne force une hausse de la concentration hors A/B lorsque la lettre disparaît, avec la tolérance testée. Examiner la frontière hors appariement. Comparer sur les objets écartés un seuil par modèle fondé sur la masse A/B, la probabilité de la meilleure lettre, la marge absolue ou le rapport de cette probabilité à la masse hors lettres. Témoin majoritaire ajusté sur les mêmes données. Mesurer l’existence de renversements rendant impossible un seuil universel.
