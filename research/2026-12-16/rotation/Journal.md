@@ -1,0 +1,5 @@
+# Journal des écarts
+
+Le premier calcul double précision a passé le test au départ, avec un écart maximal de 0,000620 logit. Le critère de 0,01 au dernier pas est manqué, écart maximal 0,020592. Les trois gains après quatre pas ordinaires, un quadruple pas et seize quarts sont respectivement +0,714, −1,434 et −3,157. La prédiction conjointe de stabilité à la subdivision échoue sur ce moteur. L’essai NumPy simple précision s’est arrêté avant le calcul des pas à cause de l’écart initial de 0,001092. Conserver ces deux limites. Les dérivées ont été confrontées à des quotients symétriques en double précision.
+
+Le premier lancement du croisement s’est arrêté sur la même condition de précision. Le mode diagnostic permet ensuite de consigner tous les résultats et le verdict négatif sans changer la tolérance. Ce calcul est une étude de sensibilité. Un nouveau contrôle utilise PyTorch 2.8.0 et Transformers 4.57.6 avec les mêmes identifiants de jetons, les mêmes poids, le même taux et un seul fil CPU. Les données de départ ne sont pas retouchées pour reproduire des valeurs cibles. Le moteur historique utilisait neuf fils.
