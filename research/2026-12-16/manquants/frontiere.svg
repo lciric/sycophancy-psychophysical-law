@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-labelledby="titre info">
+<title id="titre">SmolLM2   /   Quand les réseaux ne changent pas ensemble</title><desc id="info">Le premier bruit critique du lecteur polaire décroît jusqu’à zéro vers 4,5 pour cent de dispersion.</desc>
+<rect width="100%" height="100%" fill="#f7f8f6"/><g font-family="DejaVu Sans, sans-serif">
+<text x="31" y="43" text-anchor="start" fill="#102f46" font-size="25" font-weight="700">SmolLM2   /   Quand les réseaux ne changent pas ensemble</text>
+<text x="31" y="77" text-anchor="start" fill="#536979" font-size="18" font-weight="400">Bruit critique sur les marges cibles, pour chaque table polaire source arrondie</text>
+<path d="M100 385.0 L640 385.0" stroke="#c8d1d2" stroke-width="1"/>
+<text x="85" y="390.0" text-anchor="end" fill="#536979" font-size="16" font-weight="400">0</text>
+<path d="M100 327.0 L640 327.0" stroke="#c8d1d2" stroke-width="1"/>
+<text x="85" y="332.0" text-anchor="end" fill="#536979" font-size="16" font-weight="400">1</text>
+<path d="M100 269.0 L640 269.0" stroke="#c8d1d2" stroke-width="1"/>
+<text x="85" y="274.0" text-anchor="end" fill="#536979" font-size="16" font-weight="400">2</text>
+<path d="M100 211.00000000000003 L640 211.00000000000003" stroke="#c8d1d2" stroke-width="1"/>
+<text x="85" y="216.00000000000003" text-anchor="end" fill="#536979" font-size="16" font-weight="400">3</text>
+<path d="M100 153.0 L640 153.0" stroke="#c8d1d2" stroke-width="1"/>
+<text x="85" y="158.0" text-anchor="end" fill="#536979" font-size="16" font-weight="400">4</text>
+<text x="36" y="117" text-anchor="start" fill="#536979" font-size="15" font-weight="400">× 10⁻⁴ logit</text>
+<path d="M100.0 385 L100.0 392" stroke="#536979" stroke-width="1"/>
+<text x="100.0" y="414" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">0</text>
+<path d="M208.0 385 L208.0 392" stroke="#536979" stroke-width="1"/>
+<text x="208.0" y="414" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">1</text>
+<path d="M316.0 385 L316.0 392" stroke="#536979" stroke-width="1"/>
+<text x="316.0" y="414" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">2</text>
+<path d="M424.0 385 L424.0 392" stroke="#536979" stroke-width="1"/>
+<text x="424.0" y="414" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">3</text>
+<path d="M532.0 385 L532.0 392" stroke="#536979" stroke-width="1"/>
+<text x="532.0" y="414" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">4</text>
+<path d="M640.0 385 L640.0 392" stroke="#536979" stroke-width="1"/>
+<text x="640.0" y="414" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">5</text>
+<path d="M100 385 L640 385" stroke="#102f46" stroke-width="1"/>
+<text x="370" y="449" text-anchor="middle" fill="#102f46" font-size="17" font-weight="400">Dispersion maximale des intensités (%)</text>
+<path d="M100.0 143.726 L184.299 143.972" stroke="#087d74" stroke-width="3"/>
+<path d="M184.299 143.972 L221.312 162.314" stroke="#087d74" stroke-width="3"/>
+<path d="M221.312 162.314 L335.25 218.775" stroke="#087d74" stroke-width="3"/>
+<path d="M335.25 218.775 L588.807 385.0" stroke="#087d74" stroke-width="3"/>
+<circle cx="100.0" cy="143.726" r="4" fill="#087d74"/>
+<circle cx="184.299" cy="143.972" r="4" fill="#087d74"/>
+<circle cx="221.312" cy="162.314" r="4" fill="#087d74"/>
+<circle cx="335.25" cy="218.775" r="4" fill="#087d74"/>
+<circle cx="588.807" cy="385.0" r="4" fill="#087d74"/>
+<text x="694" y="156" text-anchor="start" fill="#087d74" font-size="18" font-weight="700">Source SGD</text>
+<text x="694" y="183" text-anchor="start" fill="#087d74" font-size="17" font-weight="400">Collision à 4,526 %</text>
+<path d="M100.0 143.929 L224.508 171.622" stroke="#ac4252" stroke-width="3"/>
+<path d="M224.508 171.622 L247.646 184.358" stroke="#ac4252" stroke-width="3"/>
+<path d="M247.646 184.358 L415.479 276.735" stroke="#ac4252" stroke-width="3"/>
+<path d="M415.479 276.735 L597.244 385.0" stroke="#ac4252" stroke-width="3"/>
+<circle cx="100.0" cy="143.929" r="4" fill="#ac4252"/>
+<circle cx="224.508" cy="171.622" r="4" fill="#ac4252"/>
+<circle cx="247.646" cy="184.358" r="4" fill="#ac4252"/>
+<circle cx="415.479" cy="276.735" r="4" fill="#ac4252"/>
+<circle cx="597.244" cy="385.0" r="4" fill="#ac4252"/>
+<text x="694" y="230" text-anchor="start" fill="#ac4252" font-size="18" font-weight="700">Source AdamW</text>
+<text x="694" y="257" text-anchor="start" fill="#ac4252" font-size="17" font-weight="400">Collision à 4,6041 %</text>
+<text x="694" y="318" text-anchor="start" fill="#102f46" font-size="18" font-weight="700">Une seule ligne peut suffire.</text>
+<text x="694" y="351" text-anchor="start" fill="#102f46" font-size="17" font-weight="400">À intensité commune, le</text>
+<text x="694" y="377" text-anchor="start" fill="#102f46" font-size="17" font-weight="400">classement reste correct.</text>
+<text x="31" y="503" text-anchor="start" fill="#536979" font-size="16" font-weight="400">Interpolation des mesures enregistrées entre deux régimes. Les poids intermédiaires ne sont pas observés.</text>
+</g></svg>

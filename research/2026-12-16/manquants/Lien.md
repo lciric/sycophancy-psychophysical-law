@@ -1,0 +1,3 @@
+# Le renversement résiste-t-il à tout choix de température ?
+
+L’effet moyen passe du positif au négatif entre lots pour les deux témoins et les cinq températures regardées. Commencer par une exigence plus forte. Pour chaque comparaison, décomposer toute courbe de réponse symétrique, non décroissante et concave à droite de zéro en sommes de rampes saturées sur le support fini. Tester toutes les cassures sans choisir la plus favorable. Si une telle courbe inverse la conclusion, restreindre le test aux probabilités conditionnelles logistiques à toute température positive commune. Contrôler les douze suppressions d’objets et les six suppressions de paires de noms séparément dans chaque langue. Ne pas confondre probabilité conditionnelle et loi des premiers jetons libres.

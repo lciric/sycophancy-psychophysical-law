@@ -1,0 +1,7 @@
+# Retirer la ligne litigieuse de sa propre calibration
+
+Le panneau 14 + 2 questions stratégiques laisse quatre erreurs sur 128 listes vers AdamW avec l’inverse par moindres carrés, toutes des erreurs d’orientation. Le panneau des 16 marges externes est plus difficile. Le premier transport lui-même est parfois erroné sur les autres choix.
+
+Règle à éprouver. Après la première régression, ne retenir pour apprendre l’orientation que les paires dont les deux membres ont été inférés. L’orphelin, c’est-à-dire la ligne pour laquelle le partenaire est absent, est ainsi exclu de son propre étalonnage. Régresser le signe sur les deux membres de chaque paire, ou corriger les mesures par les deux extrémités, en utilisant le même code dans les deux sens. Comparer à l’utilisation de tous les groupes inférés. Tester aussi les 16 marges enrichies de la masse, les deux derniers textes remplacés et le bloc complet des questions d’apprentissage. Aucun identifiant réel de la cible. L’orientation fausse d’une paire complète reste une possibilité.
+
+La prédiction ambitieuse est la récupération parfaite sur les deux banques SmolLM2 après chaque retrait isolé, sans étiquette individuelle ni table cible. Si elle échoue avec les 16 marges externes, indiquer l’information supplémentaire ayant permis un succès, sans réécrire cette cible.

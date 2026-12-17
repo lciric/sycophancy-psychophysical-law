@@ -1,0 +1,5 @@
+# Le premier transport échoue
+
+Après retrait de chaque ligne, la régression affine des 16 marges sur les 16 colonnes de la source appariée ramène les listes justes de 110 et 89 à zéro dans les deux sens. Les erreurs sont souvent des orphelins mal orientés avec la correction de norme. La régression directe perd aussi des contrastes plus forts.
+
+Essayer la régression inverse et comparer les bases (marges brutes, facteurs supposés, facteurs au degré deux). Trois points d’intervention. Estimer les lignes absentes avant de refaire un appariement complet, prédire directement les signes depuis les marges, changer la métrique avant régression. L’idée centrale est de rendre une erreur peu coûteuse dans une direction de grande variation et de faire compter les directions stables. Un gain qui passe par le choix du meilleur sens après coup ne constituerait pas une règle utilisable. Garder la même règle dans les deux sens et essayer à coût égal sans ajustement des étiquettes.

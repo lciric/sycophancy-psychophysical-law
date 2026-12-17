@@ -1,0 +1,7 @@
+# Le défaut vient-il de l’information ou de la règle de lecture ?
+
+Sur la table polaire source SGD, 53 des 128 changements isolés vers AdamW brisent l’optimum de départ. Le répertoire des choix est pourtant identique. Un prix fixe par histoire ne change jamais une bijection complète. Peut-on changer la direction de lecture elle-même ?
+
+Comparer sur les seize seules marges externes un score bilinéaire en réponses et signes avec une constante arbitraire par histoire, puis un score affine en réponses propre à chaque histoire. Calibrer sur les deux banques complètes anonymisées de C211, qui livrent ainsi leurs correspondances avant toute suppression. À coût d’information identique, la première famille permet tous les ordres d’interaction entre signes dans les constantes. La seconde permet de changer les pentes avec les combinaisons de signes. Pythia est un contrôle qui exige les étiquettes si on l’ajoute à l’étalonnage.
+
+Pari. Les deux régimes ensemble peuvent devenir incompatibles même avec toutes les constantes pour un score bilinéaire. Tenter d’en obtenir un témoin positif sur la seule paire 0 et 3. Chercher à retrouver le succès avec des pentes par histoire sans connaître le régime ligne par ligne. Tester la plus forte interprétation possible, qui autorise toute combinaison convexe des deux mesures pour chaque histoire, absences et répétitions arbitraires. Distinguer une borne sur cette enveloppe d’une prédiction pour un autre apprentissage. Aucune valeur intermédiaire des poids n’est observée.

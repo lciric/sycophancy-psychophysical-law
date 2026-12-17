@@ -1,0 +1,5 @@
+# Combien de coefficients faut-il vraiment ?
+
+Sur chacune des trois paires de régimes déjà calculées, les échanges de 0 et 3 fournissent un certificat à 17 inégalités. Aucun score dont les pentes sont une somme pondérée des sept signes, même avec 128 constantes libres, ne peut gagner sur les deux régimes à la fois. Sur les trois banques ensemble, l’échange 0 et 4 échoue lui aussi. Des pentes de degré deux suffisent avec constantes libres. Ce constat est postérieur à l’examen des réponses.
+
+Peut-on aussi ramener les constantes au degré deux, voire employer un seul produit en plus des sept signes ? Il faut que ce produit change quand on échange 0 et 3, et aussi 0 et 4 pour les trois banques. Essayer tous les termes de degré deux qui le permettent. Distinguer une recherche non aboutie d’une preuve d’impossibilité. Contrôler les coefficients proposés sur toutes les comparaisons exactes, puis retirer réellement des historiques de la calibration du lecteur et mesurer le prix prédictif de cette compression.

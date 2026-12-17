@@ -1,0 +1,10 @@
+# Contrôles de C212 après sélection
+
+Avec quatorze marges externes et celles des questions 0 et 3, la régression des marges sur les signes, après égalisation du spectre des mesures cibles, suivie d’une correction qui exclut les orphelins de leur propre étalonnage (degree1_loo), donne les 256 listes justes sur les 256 absences simples et les 64 listes de 120 déjà étudiées. C’est une sélection sur archive. Remettre les orphelins dans l’ajustement abîme quatre listes et six listes de ces deux tests vers AdamW.
+
+Garder exactement cette règle. Réaliser les contrôles suivants sur les mêmes réseaux. Aucun n’est une réplication externe.
+
+* Modifier l’ordre des lignes. Essayer tous les couples de deux textes d’apprentissage, même préfixe et même réparation de 0 et 3. Faire aussi le choix sans étiquettes cibles sur la seule source par le plus petit contraste des deux partenaires 0 et 3, en retirant l’effet moyen des cinq signes forts. Compter la sélection redéployée sur de fausses orientations cibles.
+* Retirer 8, 16, 32 ou 64 cibles, 128 masques de chaque taille à graine fixée 212000 plus la taille. Pari risqué de retrouver toutes les listes de 120 dans les deux sens. Essayer les sous-cubes obtenus en fixant un signe et les 32 retraits de tous les membres opposés d’un même sens. Introduire des copies bit à bit et vérifier l’effet de leur fusion avant calcul. La copie d’une sortie exacte n’équivaut pas à un second entraînement.
+* Témoin négatif Pythia. Remplacer une ligne complète par une mesure de cette famille, même historique, et tester toutes les positions. Un lecteur qui connaîtrait le régime aurait une information supplémentaire. Règle de refus simple disponible avant ces résultats, comparer la distance au centre source à deux fois la plus grande distance source à son centre. Déclarer explicitement les échecs. Tester la stabilité face aux changements SGD et AdamW ligne par ligne.
+* La règle n’a le droit d’utiliser aucune vraie identité individuelle cible, ni pour l’étalonnage, ni pour la sélection des lignes exclues. Comptabiliser l’importance du moment d’une dégradation avant ou après transformation.

@@ -1,0 +1,5 @@
+# Un conflit qui résiste aux arrondis ?
+
+Une somme positive nulle de dix-sept vecteurs n’interdit que les classements stricts. Tester si ces vecteurs forment un simplexe de dimension seize dont l’origine est intérieure. Si oui, calculer le plus grand cube centré contenu dans le simplexe par les coordonnées barycentriques. Les erreurs des deux lectures d’un échange s’additionnent. L’application au tableau lui-même demande que les lignes déplacées puissent l’être simultanément. Conserver une distinction stricte entre cette borne sur un certificat, le bruit qui ferait disparaître tous les conflits de la banque et celui qui détruit un lecteur de degré deux déjà appris.
+
+Perturber aussi une seule ligne de calibration source avant le calcul de son facteur polaire. Garder la cible intacte et l’identité des questions. Comparer à l’échange de la même ligne après la transformation. Distinguer une source dont les sept marges d’apprentissage sont déjà correctement attribuées d’une source où cette étape doit aussi être refaite.

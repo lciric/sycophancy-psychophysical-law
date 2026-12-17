@@ -1,0 +1,3 @@
+# Portée de la robustesse au changement d’échelle
+
+Les 76 comparaisons du premier essai ont une marge strictement positive sur toutes les rampes et une inversion possible sur une marche monotone. Voici les contre-épreuves proposées. Mesurer la perturbation directe de chaque marge qui mettrait en défaut la garantie commune, la variation multiplicative du poids de chaque objet, le nombre minimal d’objets enlevés, l’effet d’un gain appliqué après la transformation commune et le sort des autres versions. Conserver les deux bras d’une comparaison et donner aux témoins les mêmes incertitudes. Un contre-exemple pour un seul témoin suffit contre une conclusion simultanée. Rapporter l’intervalle d’incertitude si la coupure continue ne tombe pas sur la grille.

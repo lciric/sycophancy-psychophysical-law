@@ -1,0 +1,7 @@
+# Le défaut critique est le sens d’une paire rompue
+
+Cible SGD, une régression des signes sur les marges résout les 128 retraits isolés. Cible AdamW, échec des mêmes régressions et douze listes sur 32 à huit retraits pour le recalage quadratique après égalisation du spectre. Dix-sept des dix-huit erreurs de la pénalité de norme sur les retraits isolés échangent les choix 0 et 3.
+
+Essai diagnostique. Donner les vraies étiquettes des 31 paires complètes et des extrémités, cacher les deux réseaux d’un contexte avant tout ajustement de leur milieu, puis ne donner qu’un seul des deux. Conserver le signe exact des seuls cinq choix forts pour ce dernier. Si l’on ne peut pas retrouver sa différence faible malgré ces informations, le transport sans étiquettes demandera une autre hypothèse. Comparer les erreurs d’un traitement commun aux 32 contextes, la couverture de certitude et une borne conditionnelle après choix. Ni la moyenne de la paire manquante ni son autre membre ne doivent être fournis au décodeur.
+
+Piste minoritaire. Il existe peut-être dans les journaux autre chose que la marge des deux lettres. Étudier l’apport de leur masse absolue contre le vocabulaire si elle existe, en distinguant rigoureusement le coût en lectures du coût en nombres.

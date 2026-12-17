@@ -1,0 +1,5 @@
+# Une ou plusieurs banques pour établir l’impossibilité ?
+
+Dans le certificat de 17 inégalités pour les deux SmolLM2, les 17 contextes forts sont distincts. On peut donc réaliser tous les conflits avec **une seule collection de 128 réseaux**, en échangeant seize des réseaux SGD contre leurs homologues AdamW. Les autres choix restent inchangés. Cette conclusion est plus forte que l’impossibilité de réutiliser une même règle entre deux collections. Même un lecteur bilinéaire réajusté sur les étiquettes de cette collection particulière rencontre l’obstruction.
+
+Chercher si l’effet ne tient qu’à cette composition délibérée. Évaluer les 254 affectations équilibrées des deux régimes données par les parités non constantes des sept choix et leurs complémentaires. Tester aussi 256 affectations binaires équiprobables de graine 212070. Une ligne complète est choisie par histoire. Chercher pour chacune un témoin entier d’impossibilité limité aux échanges de 0 et 3, ou un séparateur strict de ces 32 échanges. Un séparateur de paires ne résout pas la décision complète. Les mélanges réemploient les mêmes mesures et ne sont jamais des entraînements nouveaux.

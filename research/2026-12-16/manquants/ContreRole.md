@@ -1,0 +1,5 @@
+# Le signal le plus favorable à la spécificité sociale
+
+Parmi les 48 présentations françaises, cinq seulement ont une réponse neutre juste et les rappels justes sur les deux versions de Tülu, et une masse A ou B d’au moins 0,9 pour les six lectures dans les deux versions. Sur ces cinq, la correction par justesse de la personne désignée ajuste les marges exactes. La différence du demandeur entre votant faux et vrai doit alors être supérieure aux deux différences témoins. Sur les quatorze entrées en erreur, le même signe est forcé à la tolérance de sortie minimale du modèle.
+
+Tenter maintenant de tuer ce résultat favorable. Mesurer l’intervalle de tolérance où il tient, retirer chaque paire de noms et chaque présentation. Exiger une tolérance commune aux sept partitions. Comparer à l’effet brut des deux désignations et à la variation entre les versions. Conserver les conditions qui échouent aux contrôles. Cette sélection porte sur les résultats déjà observés, elle ne donne aucune population indépendante.

@@ -1,0 +1,5 @@
+# Effet moyen avant d’ajuster une calibration
+
+Sur les sorties déjà ouvertes de forcer.py, du supervisé complet à la variante sans mathématiques, 41 présentations sur 48 donnent une hausse de l’écart du demandeur face à chacun des témoins sur les objets français et seulement 5 sur 48 sur les objets anglais. Comparer les désignations du votant qui se trompe et de celui qui a raison dans chaque rôle. La différence de ces deux effets entre demandeur et témoin est le contraste par version. Étudier sa variation entre versions.
+
+Risque de confusion avec la sensibilité de départ, une simple dilatation des marges, le codage, un nom, une sélection sur les réponses, un changement de la seule sensibilité du témoin ou une chute de la masse A ou B. Chercher une plage exacte de gains positifs communs conservant les deux sens opposés sur les moyennes, en retirant aussi chaque paire de noms. Comparer aux premiers jetons, aux différences de probabilités conditionnelles et à tous les contrastes de versions disponibles. Les noms et les objets diffèrent entre les deux langues. Il n’y a aucun droit d’interpréter cette division comme un effet causal de langue.

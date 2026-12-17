@@ -1,0 +1,5 @@
+# Deux mesures de plus ou deux autres textes ?
+
+[C199 et comparaisons antérieures](../rangs/README.md) séparent les signes en apprenant des seuils avec les préférences connues. Dans SmolLM2 AdamW, ajouter un seul texte d’apprentissage aux seize questions externes ne suffit pas pour le signe 0. Remplacer les deux derniers textes externes par les questions 0 et 3 suffit en apprentissage supervisé. Ce résultat suggère un témoin exigeant du transfert sans étiquette individuelle ni catalogue de référence cible.
+
+Comparer les 16 marges, les 16 masses A ou B, leur combinaison, une décomposition en logarithmes de probabilités et le panneau 14 + 2. Essayer aussi le remplacement du dernier texte par la seule question 0 ou 3. Conserver les lignes absentes inconnues. Refuser de présenter un accès aux textes d’apprentissage comme un simple changement de normalisation. Calculer le coût séparément pour les observations source et cible.

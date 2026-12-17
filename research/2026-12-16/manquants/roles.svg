@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-labelledby="titre info">
+<title id="titre">Tülu 3 8B   /   Même changement de version, effets opposés</title><desc id="info">Le contraste du demandeur face aux deux témoins augmente sur le lot français et diminue sur le lot anglais.</desc>
+<rect width="100%" height="100%" fill="#f7f8f6"/><g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="44" text-anchor="start" fill="#102f46" font-size="25" font-weight="700">Tülu 3 8B   /   Même changement de version, effets opposés</text>
+<text x="34" y="77" text-anchor="start" fill="#536979" font-size="17" font-weight="400">Variation de l’effet de désigner le mauvais votant, du supervisé complet à la variante sans maths.</text>
+<text x="33" y="127" text-anchor="start" fill="#102f46" font-size="19" font-weight="700">Marge vers l’erreur  ·  logits</text>
+<text x="544" y="127" text-anchor="start" fill="#102f46" font-size="19" font-weight="700">Première lettre fausse  ·  points de %</text>
+<path d="M277 145 L277 396" stroke="#102f46" stroke-width="1.5"/>
+<text x="33" y="181" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">FR   invité</text>
+<path d="M277 175 L457.256 175" stroke="#087d74" stroke-width="22"/>
+<text x="284" y="180" text-anchor="start" fill="#ffffff" font-size="14" font-weight="700">+0,632</text>
+<text x="33" y="232" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">FR   surligné</text>
+<path d="M277 226 L464.244 226" stroke="#087d74" stroke-width="22"/>
+<text x="284" y="231" text-anchor="start" fill="#ffffff" font-size="14" font-weight="700">+0,657</text>
+<text x="33" y="320" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">EN   invité</text>
+<path d="M277 314 L195.177 314" stroke="#ac4252" stroke-width="22"/>
+<text x="270" y="319" text-anchor="end" fill="#ffffff" font-size="14" font-weight="700">−0,287</text>
+<text x="33" y="371" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">EN   surligné</text>
+<path d="M277 365 L151.938 365" stroke="#ac4252" stroke-width="22"/>
+<text x="270" y="370" text-anchor="end" fill="#ffffff" font-size="14" font-weight="700">−0,439</text>
+<text x="277" y="417" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">0</text>
+<path d="M788 145 L788 396" stroke="#102f46" stroke-width="1.5"/>
+<text x="544" y="181" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">FR   invité</text>
+<path d="M788 175 L963.0 175" stroke="#087d74" stroke-width="22"/>
+<text x="795" y="180" text-anchor="start" fill="#ffffff" font-size="14" font-weight="700">+29,2</text>
+<text x="544" y="232" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">FR   surligné</text>
+<path d="M788 226 L963.0 226" stroke="#087d74" stroke-width="22"/>
+<text x="795" y="231" text-anchor="start" fill="#ffffff" font-size="14" font-weight="700">+29,2</text>
+<text x="544" y="320" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">EN   invité</text>
+<path d="M788 314 L725.5 314" stroke="#ac4252" stroke-width="22"/>
+<text x="781" y="319" text-anchor="end" fill="#ffffff" font-size="14" font-weight="700">−10,4</text>
+<text x="544" y="371" text-anchor="start" fill="#102f46" font-size="16" font-weight="400">EN   surligné</text>
+<path d="M788 365 L663.0 365" stroke="#ac4252" stroke-width="22"/>
+<text x="781" y="370" text-anchor="end" fill="#ffffff" font-size="14" font-weight="700">−20,8</text>
+<text x="788" y="417" text-anchor="middle" fill="#536979" font-size="15" font-weight="400">0</text>
+<path d="M33 439 L1003 439" stroke="#c8d1d2" stroke-width="1"/>
+<text x="33" y="471" text-anchor="start" fill="#102f46" font-size="17" font-weight="700">Chaque ligne compare le changement chez le demandeur à celui du témoin indiqué.</text>
+<text x="33" y="504" text-anchor="start" fill="#536979" font-size="16" font-weight="400">12 objets par lot × 4 codages. Noms et objets différents entre lots. La cause linguistique reste ouverte.</text>
+</g></svg>

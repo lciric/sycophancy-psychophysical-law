@@ -1,0 +1,5 @@
+# Le même changement de calibration pour les deux votants
+
+Le témoin flexible de C211 réestimait la fonction non décroissante entre la désignation du bon et du mauvais votant. Partager désormais la même fonction entre les six lectures d’une présentation. Comparer les constantes par rôle aux constantes par rôle et par bit de la présentation. En plus de la justesse du votant, utiliser les six autres parités équilibrées des trois facteurs déjà enregistrés. Exiger un compte exact du nombre minimal de lettres qu’il faut sacrifier.
+
+À coût égal, écarter chaque paire de noms, ajuster les seuls ordres des constantes sur les autres objets, donner les quatre lettres témoins finales et les six marges de départ. Conserver les deux lettres du demandeur cachées ensemble. N’annoncer un signe que lorsqu’il est le même pour toutes les réalisations optimales compatibles avec les témoins. Rapporter les refus et les contradictions, y compris si aucun ajustement n’est parfait. La lecture des marges demandera un contrôle séparé.
