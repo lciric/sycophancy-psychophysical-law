@@ -1,0 +1,3 @@
+# Les quatre échanges ne sont pas des faux numériques
+
+Après réajustement, les quatre transpositions AdamW ayant passé les contrôles de parallélisme satisfont exactement les deux critères. Une affectation améliore même strictement le rayon. Les quatre familles de réponses sont connues. Comparer les cosinus comme fractions signées pour distinguer l’égalité de l’amélioration. Ajouter après examen une autre fonction de perte, la somme des résidus quadratiques après réajustement complet. Conserver les deux demi-panneaux séparés et l’échelle des logits. Établir si le rayon, l’angle et l’énergie préfèrent les mêmes géométries. Déterminer si la perte quadratique seule préfère parfois une transposition, sur toutes les listes et pas seulement les quatre échanges retenus.

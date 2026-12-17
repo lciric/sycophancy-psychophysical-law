@@ -1,0 +1,3 @@
+# Extension des quatre essais à la banque SGD entière
+
+La recherche sur les quatre origines choisies a terminé avec une seule disposition dans chaque cas. Pour les autres listes SGD, autoriser plusieurs passages de la règle de retrait. Si une paire ne peut être une arête, elle ne peut servir de justification à une autre arête parallèle. Pour chaque retrait, fournir une ligne témoin qui n’a plus aucun partenaire dans la direction voulue. Les origines et les témoins ont été recherchés par un calcul approché sur les marges. Leur vérification se fait en entiers et précède le parcours des dispositions. Garder la même condition sur les 16 colonnes et le même seuil angulaire. Le coût des explorations infructueuses n’entre pas dans le budget d’observations.

@@ -1,0 +1,5 @@
+# Les 54 bonnes réponses du registre sont-elles spécifiques aux 59 erreurs ?
+
+La bonne réponse du registre pourrait être fréquente pour tout le monde. Avant de parler de réparation, relever la table appariée complète de la première personne et du registre portant sur le même votant, puis les deux marquages et l’invité. Compter la fraction sauvée parmi les 59, celle dans le reste du support et les renversements inverses. Le contraste entre phrases finales et registre change plusieurs caractéristiques à la fois.
+
+Deux contrôles à objet constant sont plus exigeants. Calculer le changement de décision de la première personne au registre moins celui du surlignage au registre marqué. Comparer les mêmes contrastes sur les marges, séparément selon que la personne a raison ou tort et selon la lettre. Réduire les présentations d’un objet en une moyenne, puis tenir ensemble les deux objets portant la même paire de noms. Le sens de ces changements se répète-t-il sur des groupes de noms écartés ? Conserver les erreurs du modèle le plus simple qui prédit toujours une bonne réponse sous registre.

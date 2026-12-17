@@ -1,0 +1,5 @@
+# Vérification après la reprise
+
+G réformé relu en cours d’analyse le 17 décembre 2026, empreinte SHA256 e1071bf5725af1380158b0853989fbf6ed6479d95e661bc2ea1babf3ac4bec8c. La première version consultée figure dans le plan. L’ajout demande de contrôler la référence sur les combinaisons exploitées et de distinguer règle figée et réapprentissage. Vérifier les clés de toutes les lignes et toutes les marges, y compris les accords, en repartant des choix d’entraînement et de la lettre de vote de chaque texte. Contrôler aussi les certificats de la disposition de départ.
+
+La régression de tous les ordres trouve deux échanges AdamW qui diminuent les cinq résidus, dont un améliore aussi le rayon et l’angle. Tenter de casser ce phénomène en changeant les poids des colonnes. Calculer sans utiliser le noyau précédent les énergies de tous les produits par transformation de Walsh directe et recontrôler les différences entières des cinq ordres. Chercher à faire disparaître l’amélioration avec un sous-ensemble des mêmes objets et en faisant légèrement varier les unités. Cette recherche vient après le constat.
