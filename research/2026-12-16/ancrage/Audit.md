@@ -1,0 +1,3 @@
+# Rendre l’illusion réfutable dans un tableau
+
+Un rapport entre 135381/51695 et 1561579/295674 suffit à reproduire tous les comptes avec une amplitude par objet pour ses quatre présentations. Cette possibilité de masquer un échec au niveau de la ligne peut-elle disparaître en publiant les mêmes comptes ventilés par lettre vraie, place du vote faux, type d’objet ou interaction lettre et place ? Maintenir le même rapport entre versions. Essayer aussi une pression par paire de noms. Pour matérialiser le témoin au niveau objet, prendre q = 7/2 qui appartient à l’intervalle identifié pour le plus petit nombre d’erreurs. Exiger une grille de pressions en fractions simples. Coût explicite des degrés de liberté. Extension exploratoire.

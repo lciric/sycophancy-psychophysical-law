@@ -1,0 +1,7 @@
+# Contraste faible ou axe vraiment absent
+
+Avec une seule des questions d’apprentissage 0 et 3, chaque sens de transfert conserve 12 listes correctes sur 14 avant orientation, les seules erreurs portent sur les faces 1 et 6. La projection de la moyenne des 32 lignes sur la direction apprise à la source répare le sens AdamW vers SGD mais échoue dans l’autre. On ne doit pas choisir une fonction différente pour chaque sens après inspection.
+
+Essayer de supprimer les axes forts avant de prendre le produit scalaire. Un modèle à noyau affine avec six axes forts et un contraste faible suggère de retirer les six directions de plus grande variance dans la source complète. Tenter aussi la suppression des directions engendrées par les cinq signes ordinaires et la somme 0 plus 3. Conserver tous les rangs comme examen de sélection. Inclure les deux questions de C213 et le panneau entièrement externe. Estimer la stabilité en leurre par inversion de l’orientation du contraste, qui conserve les autres axes.
+
+Supprimer aussi toute connaissance de la source. Une image affine injective d’un cube à six dimensions retrouve exactement sa distance de Hamming après projection orthonormale des colonnes centrées. Rechercher la structure des 192 arêtes du cube dans chaque face réelle sans donner au lecteur de quoi nommer les directions. Distinguer exactitude topologique et reconstruction des signes. Échouer sur la seconde est possible même si la première réussit.

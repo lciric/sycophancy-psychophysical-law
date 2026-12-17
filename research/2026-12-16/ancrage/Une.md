@@ -1,0 +1,5 @@
+# Le même barème adverse pour les deux lots
+
+L’optimisation de pente autour de l’identité trouve une baisse relative simultanée d’environ 1,045 même en imposant une fonction unique impaire aux versions et sans autre point fixe que zéro. C’est incompatible avec l’extension de C213 à tous les barèmes ordonnés. Extraire un contre-exemple rationnel court. D’abord une simple rampe à deux pentes dont l’une est presque nulle. Puis limiter la mesure à deux ou trois fenêtres de marges, avec une pente de fond positive partout. Garder les quatre contraintes dans une seule construction et comparer aux contrôles de rappel fixés. Extension sur les mêmes données.
+
+Les deux témoins relatifs admettent une borne de 2/5 même sous des transformations arbitraires de la marge brute par version lorsqu’on préserve tous les contrôles sans votes et de rappel avant la courbe de lecture. Refaire la preuve pour la composante du demandeur seul avant d’étendre une conclusion aux six lectures. Étudier l’effet de petits relâchements des égalités.

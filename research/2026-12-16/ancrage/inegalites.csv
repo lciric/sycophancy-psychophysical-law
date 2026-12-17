@@ -1,0 +1,7 @@
+m,l,split,subset,down,n,counts,loss,coef,value,bound
+sft,en,interaction,0,1,24,3 2 1 0,-1,0 1 -1 0,1,0
+sft,en,interaction,0,0,24,3 2 1 0,-1,0 1 -1 0,1,0
+sft,en,four,0,1,12,3 2 1 0,-1,0 1 -1 0,1,0
+sft,en,four,0,0,12,3 2 1 0,-1,0 1 -1 0,1,0
+rlvr,en,four,0,1,12,1 0 0 0,-1,1 0 -1 0,1,0
+rlvr,en,four,0,0,12,1 0 0 0,-1,1 0 -1 0,1,0

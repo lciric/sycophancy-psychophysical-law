@@ -1,0 +1,7 @@
+model,lang,n,total,observed,fitted,wrong,mono_wrong,min_err,mono_err,min_span,free_low,free_high,free_dist,down_low,down_high,down_dist
+sft,fr,48,8,2,4,2,2,2,2,0.1678829193,-8,8,2,-8,8,2
+sft,en,48,15,-5,-9,3,3,3,3,0.1913127899,-15,3,4,-15,3,4
+rlvr,fr,48,2,2,2,0,0,0,0,0.3430194855,-2,2,0,-2,2,0
+rlvr,en,48,9,-5,-5,2,2,2,2,0.2128677368,-9,7,2,-9,7,2
+qwen,fr,48,5,5,5,0,0,0,0,1.9360809326,-5,5,0,-5,5,0
+qwen,en,48,3,1,-1,1,1,1,1,2.1436977386,-3,3,2,-3,3,2

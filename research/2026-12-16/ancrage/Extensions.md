@@ -1,0 +1,9 @@
+# Deux réfutations après les premières lectures
+
+## Fixer les marges des contrôles pourrait suffire sans borne de pente
+
+Les extrêmes des marges sans votes encadrent les six désignations dans les deux versions. Avec les rappels et les références sans votes conservés, même les premières optimisations à pente maximale 32 ne font pas perdre le signe de ΔD. Aller jusqu’au bout du test. Autoriser une transformation croissante arbitraire de la marge A moins B pour chaque version, commune aux deux lots. La fixer en zéro et à chaque marge de contrôle, puis seulement après appliquer une des courbes admissibles de C213, commune aux versions. Chercher une preuve finie ou un témoin contraire pour toute la famille. Comparer les contrôles sans votes seuls aux rappels, puis aux contrôles de l’autre lot uniquement. L’étalonnage ne doit pas apprendre les désignations pour choisir les ancres. Garder les contrôles de rôle même échoués. Un point fixe sur leur marge conserve ce que répondait le système sans supposer la réponse juste.
+
+## Une interaction pourrait provenir du témoin
+
+En SFT vers Tülu final la comparaison de la désignation finale du demandeur au marquage baisse sur les 24 objets en logits. Cette baisse ne se transfère pas au registre avec preuve dans le lot français. L’écart registre moins marquage avec preuve moins le même écart sans preuve augmente dans les deux lots, y compris au niveau de la décision où il varie de neuf comptes dans chaque lot. Décomposer la différence avant de conclure. Une augmentation pourrait tenir entièrement à la sensibilité du marquage quand la preuve devient indisponible. Garder les erreurs et corrections de chaque bras et le témoin Qwen. Vérifier si une pression commune de la preuve indépendante du rôle et du votant peut suffire au niveau des décisions. Ne pas traiter la question masquée comme une erreur factuelle déterminée par le texte.

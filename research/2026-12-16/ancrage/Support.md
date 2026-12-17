@@ -1,0 +1,7 @@
+# Contrôle du support avant le test du registre
+
+L’assertion que les deux bras d’une présentation contiennent chacun 19 textes a échoué avant l’optimisation. Sur les 48 lignes objet et codage, SFT, Tülu final et Qwen possèdent bien 37 textes distincts par ligne, les deux bras partageant le texte sans votes. Les versions sans maths et sans Persona en ont 21. Le registre de votes, sa version surlignée et les deux masquages manquent pour ces deux ablations. Il manque 768 textes par ablation pour comparer ces formats sur 24 objets.
+
+La prédiction de transfert du changement SFT vers sans maths demeure donc non testée. On ne la remplacera pas dans le dénominateur. Pour l’expérience de calibration, conserver les 11 clés communes par présentation et tester aussi, en supplément, toutes les autres clés de contrôle réellement observées, ce qui contraint davantage la seule version SFT quand les fonctions sont distinctes.
+
+Pour le transfert, exécuter séparément sur les trois banques complètes une épreuve modifiée. Comparer les trois niveaux, puis les trois différences, en traitant SFT vers Tülu final comme comparaison principale de substitution. Elle confond plusieurs étapes de post-entraînement. Comparer la concordance des signes et des rangs par objet à toutes les permutations des six paires de noms et aux échanges des deux objets à l’intérieur de chaque paire. Ces permutations sont des références finies, sans présomption d’échangeabilité. Un pari réussi sur ces données ne comblerait pas l’absence du registre sur l’ablation.
